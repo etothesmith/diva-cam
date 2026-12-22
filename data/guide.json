@@ -26,7 +26,8 @@
   "village": "The Friends Village! You can play games with our animal friends.",
   "workout": "Move and Groove! We dance, jump, and do fun moves to music.",
   "chill": "The Chill Lounge! A calm, cozy place with soft lights and gentle sounds.",
-  "glam": "The Glam Studio! Do your makeup, pick your outfit, and walk the runway in a fashion show."
+  "glam": "The Glam Studio! Do your makeup, pick your outfit, and walk the runway in a fashion show.",
+  "maker": "My Song Studio! Make your very own song. Pick a beat, pick your words, make a tune, and sing it!"
  },
  "acts": {
   "abc:sounds": "Letter sounds! Listen to a sound, and find the letter that makes it.",
@@ -59,6 +60,9 @@
   "stage:songs": "Sing-along songs! Songs with music and pictures.",
   "glam:makeup": "Makeup! Put on lipstick, blush, eye shadow, glitter, and sparkly gems.",
   "glam:dress": "Dress up! Pick a color, a pattern, and a hat for the fashion show.",
-  "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!"
+  "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!",
+  "maker:new": "New song! Let's make a brand new song, step by step.",
+  "maker:songs": "My songs! Listen to the songs you made, on the big stage.",
+  "maker:surprise": "Surprise song! I pick the music and the words, and you sing!"
  }
 }
