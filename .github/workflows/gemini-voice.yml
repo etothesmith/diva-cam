@@ -1,0 +1,43 @@
+name: Gemini narrator voice
+
+# Two jobs in one:
+#  1. Copy the clips Princess Cam shares with etothesmith/princess-genesis (no key needed).
+#  2. Make the lines that say "Cam" with Gemini. This needs a repository secret named GEMINI_API_KEY
+#     (Settings → Secrets and variables → Actions). Without it, step 2 is skipped.
+on:
+  schedule:
+    - cron: '3 8 * * *'   # just after the daily Gemini quota reset
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build the list of lines
+        run: node tools/build_voice_lines.js
+      - name: Copy shared clips from Princess Genesis
+        run: |
+          git clone --depth 1 https://github.com/etothesmith/princess-genesis "$RUNNER_TEMP/shared"
+          python3 tools/sync_shared_voice.py "$RUNNER_TEMP/shared"
+      - name: Install ffmpeg (prebuilt, fast)
+        if: env.GEMINI_API_KEY != ''
+        uses: FedericoCarboni/setup-ffmpeg@v3
+      - name: Make the lines that say Cam
+        if: env.GEMINI_API_KEY != ''
+        run: python3 tools/gemini_voice.py --mode full --voice Leda --pitch 1.06 --containing Cam --delay 1.5 --max-minutes 100
+      - name: Save to the repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add assets/audio/voice
+          git diff --cached --quiet && echo "nothing new" && exit 0
+          git commit -m "Narrator voice update"
+          git pull --rebase && git push
