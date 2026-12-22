@@ -32,7 +32,7 @@
     const g2 = k => r => PG.games2[k](r, () => menu(r));
     const go = { count: counting, numbers, shapes, colors, pattern, memory, shadow: g2('shadow'), homes: g2('homes'), odd: g2('odd') };
     $$('.sub-btn', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); go[b.dataset.a](root); });
-    PG.app.instruct('Welcome to the Counting Castle! Tap the basket to count, the numbers to find a number, the triangle for shapes, the paint for colors, the star and heart for patterns, the cards to play memory, the butterfly for shadows, the bee for animal homes, or the apple to find the odd one out!', 'count_menu');
+    PG.app.instruct('Welcome to the Counting Closet! Tap the basket to count, the numbers to find a number, the triangle for shapes, the paint for colors, the star and heart for patterns, the cards to play memory, the butterfly for shadows, the bee for animal homes, or the apple to find the odd one out!', 'count_menu');
   }
 
   /* ---------------- COUNTING 1–10 ---------------- */
@@ -44,7 +44,7 @@
     const things = shuffle(THINGS);
     for (let r = 0; r < targets.length && alive; r++) await countRound(root, targets[r], things[r], r, targets.length);
     if (!alive) return;
-    await PG.ui.celebrate('count_counting', { line: 'You are a royal counting champion!' });
+    await PG.ui.celebrate('count_counting', { line: 'You are a superstar counting champion!' });
     alive && menu(root);
   }
   function countRound(root, n, thing, r, total) {
@@ -61,7 +61,7 @@
       </div>`;
       const basket = $('.basket', root), num = $('.basket-count', root);
       let c = 0;
-      const instr = `Let's count ${n} ${thing.n}! Put them in the royal basket, one at a time!`;
+      const instr = `Let's count ${n} ${thing.n}! Put them in the star basket, one at a time!`;
       PG.app.setInstruction(instr, `count_${thing.k}_${n}`); A.say(instr, { id: `count_${thing.k}_${n}` });
       const add = async (el) => {
         if (el.classList.contains('used')) return true;
@@ -174,7 +174,7 @@
     const kinds = lvl === 1 ? ['AB', 'AB', 'AB'] : lvl === 2 ? ['AB', 'AAB', 'ABB'] : ['AAB', 'ABC', 'ABC'];
     for (let r = 0; r < order.length && alive; r++) await patternRound(root, order[r], r, order.length, kinds[r]);
     if (!alive) return;
-    await PG.ui.celebrate('count_patterns', { line: 'You are a pattern princess!' });
+    await PG.ui.celebrate('count_patterns', { line: 'You are a pattern superstar!' });
     alive && menu(root);
   }
   const THIRD = PG.content.list('games.count.third');
@@ -264,7 +264,7 @@
       const cards = shuffle([...set, ...set]);
       root.innerHTML = `<div class="activity">
         ${PG.progressDots(r, total)}
-        <div class="mem-grid p${pairs}">${cards.map((c, i) => `<button class="mem-card" data-i="${i}" data-n="${c.n}" aria-label="card"><span class="back">👑</span><span class="front">${PG.prop(c.k || ({ bunny: 'bunny', butterfly: 'butterfly', crown: 'crown', kitty: 'kitty', flower: 'flower', star: 'star', unicorn: 'unicorn', cupcake: 'cupcake' })[c.n], c.e)}</span></button>`).join('')}</div>
+        <div class="mem-grid p${pairs}">${cards.map((c, i) => `<button class="mem-card" data-i="${i}" data-n="${c.n}" aria-label="card"><span class="back">⭐</span><span class="front">${PG.prop(c.k || ({ bunny: 'bunny', butterfly: 'butterfly', handbag: 'handbag', kitty: 'kitty', flower: 'flower', star: 'star', unicorn: 'unicorn', cupcake: 'cupcake' })[c.n], c.e)}</span></button>`).join('')}</div>
         <div class="act-hero small">${PG.char('thinking', { cls: 'cam-sm bob' })}</div>
       </div>`;
       const els = $$('.mem-card', root); let open = [], matched = 0, busy = false;

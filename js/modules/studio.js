@@ -22,11 +22,11 @@
     root.innerHTML = `<div class="sub-menu">
       <div class="sub-hero">${PG.char('celebrate', { cls: 'cam-lg bob' })}</div>
       <div class="sub-grid">
-        <button class="sub-btn" data-a="stickers" style="--c:var(--butter)" aria-label="Sticker castle"><span>🖼️</span><small>${PG.prop('star', '⭐')}</small></button>
-        <button class="sub-btn" data-a="dress" style="--c:var(--lav)" aria-label="Dress up"><span>👗</span><small>${PG.prop('crown', '👑')}</small></button>
+        <button class="sub-btn" data-a="stickers" style="--c:var(--butter)" aria-label="Sticker studio"><span>🖼️</span><small>${PG.prop('star', '⭐')}</small></button>
+        <button class="sub-btn" data-a="dress" style="--c:var(--lav)" aria-label="Dress up"><span>👗</span><small>${PG.prop('handbag', '👜')}</small></button>
       </div></div>`;
     $$('.sub-btn', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); (b.dataset.a === 'stickers' ? stickers : dress)(root); });
-    PG.app.instruct("It's the Creation Castle! Tap the picture frame to play with your stickers, or the dress to dress up Princess Cam!", 'studio_menu');
+    PG.app.instruct("It's the Design Studio! Tap the picture frame to play with your stickers, or the dress to dress up Diva Cam!", 'studio_menu');
   }
 
   /* ---------------- STICKER CANVAS ---------------- */
@@ -42,7 +42,7 @@
         <button data-t="big" aria-label="Bigger">➕</button><button data-t="small" aria-label="Smaller">➖</button>
         <button data-t="spin" aria-label="Spin">🔄</button><button data-t="del" aria-label="Put away">🧺</button>
       </div>
-      <div class="tray-tabs"><button class="tray-tab ${trayTab === 'stickers' ? 'on' : ''}" data-tab="stickers" aria-label="My stickers">⭐</button><button class="tray-tab ${trayTab === 'decor' ? 'on' : ''}" data-tab="decor" aria-label="Castle things">🏰</button></div>
+      <div class="tray-tabs"><button class="tray-tab ${trayTab === 'stickers' ? 'on' : ''}" data-tab="stickers" aria-label="My stickers">⭐</button><button class="tray-tab ${trayTab === 'decor' ? 'on' : ''}" data-tab="decor" aria-label="Fashion things">🛍️</button></div>
       <div class="tray">${trayTab === 'decor' ? DECOR.map(d => `<button class="tray-st castle-thing" data-id="d:${d.id}" aria-label="${d.name}">${decorArt(d)}</button>`).join('') : PG.STICKERS.map(s => {
         const own = st.stickers.includes(s.id);
         return `<button class="tray-st ${own ? '' : 'locked'}" data-id="${s.id}" aria-label="${s.name}">${PG.prop(s.prop || s.id, s.e)}${own ? '' : '<span class="lock">🔒</span>'}</button>`;
@@ -52,7 +52,7 @@
     st.studioItems.forEach(it => addItem(area, it));
 
     $$('.scene-btn', root).forEach(b => b.onclick = () => { st.studioScene = b.dataset.k; PG.store.save(); A.whoosh(); stickers(root); A.say(SCENES.find(s => s.k === b.dataset.k).say); });
-    $$('.tray-tab', root).forEach(b => b.onclick = () => { trayTab = b.dataset.tab; A.pop(); stickers(root); A.say(trayTab === 'decor' ? 'Castle things! Thrones, beds, slides and more!' : 'Your stickers!'); });
+    $$('.tray-tab', root).forEach(b => b.onclick = () => { trayTab = b.dataset.tab; A.pop(); stickers(root); A.say(trayTab === 'decor' ? 'Fashion things! Dresses, lights, cameras and more!' : 'Your stickers!'); });
     $$('.tray-st', root).forEach(b => b.onclick = () => {
       const s = itemInfo(b.dataset.id);
       if (b.classList.contains('locked')) { A.boop(); A.say(`That sticker is still a surprise! Play a game to earn ${s.name}!`); return; }
@@ -105,9 +105,9 @@
   const DRESS_SWATCH = { lavender: '#C9B6F2', yellow: '#FFE08A', blue: '#A9D6F5', mint: '#B6EBD3', peach: '#FFC9A8', pink: '#F9C6D8' };
   // crowns + patterns: data/studio.json
   const crownOf = k => PG.CROWN_DATA.find(c => c.k === k) || {};
-  const CROWN_SAY = k => crownOf(k).say || 'A pretty crown!';
+  const CROWN_SAY = k => crownOf(k).say || 'A pretty hat!';
   const PATTERN_SAY = k => (PG.PATTERN_DATA.find(p => p.k === k) || {}).say || 'So pretty!';
-  const crownIcon = k => PG.CROWN_ART[k] ? `<img src="assets/crowns/${k}.png" alt="" draggable="false" onerror="this.outerHTML='👑'">` : (crownOf(k).icon || '👑');
+  const crownIcon = k => PG.CROWN_ART[k] ? `<img src="assets/crowns/${k}.png" alt="" draggable="false" onerror="this.outerHTML='👒'">` : (crownOf(k).icon || '🕶️');
   function dress(root) {
     const o = PG.store.get().outfit;
     root.innerHTML = `<div class="dressup">
@@ -133,9 +133,9 @@
     $('.mirror-btn', root).onclick = () => {
       refresh('dancing'); const h = $('.dress-hero', root); h.classList.remove('twirl'); void h.offsetWidth; h.classList.add('twirl');
       A.playMelody([['C5', .5], ['E5', .5], ['G5', .5], ['C6', .5], ['G5', .5], ['E5', .5], ['C5', 1]], { bpm: 150, inst: 'harp' });
-      A.say('Twirl, twirl, twirl! You look like a real princess!');
+      A.say('Twirl, twirl, twirl! You look like a real superstar!');
     };
-    PG.app.instruct('Dress up time! Tap a color to change the dress, and a pattern to decorate it. Tap a crown to change the crown. Tap the sparkles to twirl!', 'studio_dress');
+    PG.app.instruct('Dress up time! Tap a color to change the outfit, and a pattern to decorate it. Tap a hat to try it on. Tap the sparkles to twirl!', 'studio_dress');
   }
   PG.voiceData = PG.voiceData || {};
   PG.voiceData.studio = { SCENES, DECOR, DRESS: Object.keys(DRESS_SWATCH) };

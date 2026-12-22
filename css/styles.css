@@ -1,4 +1,4 @@
-/* Princess Cam: Sing & Learn — soft pastel royal theme, low-stimulation motion */
+/* Diva Cam: Sing & Learn — soft pastel royal theme, low-stimulation motion */
 @font-face { font-family: 'Fredoka'; src: url('../fonts/fredoka-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; }
 @font-face { font-family: 'Fredoka'; src: url('../fonts/fredoka-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; }
 @font-face { font-family: 'Fredoka'; src: url('../fonts/fredoka-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; }
@@ -841,3 +841,10 @@ body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-in
 .gp-model { position: absolute; right: -34px; bottom: -14px; width: 42%; }
 .gp-model .cam-sm { width: 100%; }
 .glam-photo > b { font-size: 30px; color: #fff; text-shadow: 0 3px 0 #8A5CC9; }
+
+/* ---------- Diva Cam: live model on the home screen ---------- */
+.live-model.wiggle { animation: aTwirl .8s ease-in-out 1; }
+.live-model { position: relative; display: grid; }
+.live-model .lm-f { grid-area: 1 / 1; visibility: hidden; }
+.live-model .lm-f.on { visibility: visible; }
+.celebrate-card .cam { margin-top: 30px; }

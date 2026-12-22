@@ -13,6 +13,8 @@
   try { data = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); }
   catch (e) { data = defaults(); }
   data.settings = Object.assign(defaults().settings, data.settings);
+  // the old crowns became hats: anything saved from before goes back to her star sunglasses
+  if (data.outfit && data.outfit.crown !== 'tiara' && !/^hat_/.test(data.outfit.crown || '')) data.outfit.crown = 'tiara';
 
   PG.store = {
     get: () => data,
@@ -33,5 +35,5 @@
   PG.STICKERS = PG.content.list('studio.stickers');
   if (!data.stickers.includes('cam_wave')) data.stickers.unshift('cam_wave');
   PG.level = id => PG.store.level(id);
-  PG.levelBadge = id => { const l = PG.store.level(id); return `<span class="lvl" aria-hidden="true">${'👑'.repeat(l)}</span>`; };
+  PG.levelBadge = id => { const l = PG.store.level(id); return `<span class="lvl" aria-hidden="true">${'⭐'.repeat(l)}</span>`; };
 })();

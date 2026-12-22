@@ -14,18 +14,18 @@
  "remind": "Tap the green check to play, or the red X to go back.",
  "menuTour": "Let me show you the buttons here!",
  "menuTourEnd": "Now tap the one you want!",
- "back": "Tap the castle to go back home.",
+ "back": "Tap the house to go back home.",
  "idle": "Need help? Tap a big picture to choose. Tap the speaker to hear me again.",
  "worlds": {
   "story": "Storytime! I will read you a story. You can pick fairy tales, or true stories about amazing women.",
   "stage": "Sing-Along! We sing songs together, with music and dancing.",
   "abc": "Sparkle ABCs! We play with letters and the sounds they make.",
   "count": "Count and Sort! We count, match colors, find shapes, and play memory games.",
-  "studio": "The Creation Castle! You can dress me up, and decorate a castle with stickers.",
+  "studio": "The Design Studio! You can dress me up, and decorate pictures with stickers.",
   "color": "Coloring! You can color beautiful pictures with magic crayons.",
   "village": "The Friends Village! You can play games with our animal friends.",
   "workout": "Move and Groove! We dance, jump, and do fun moves to music.",
-  "chill": "The Chill Castle! A calm, cozy place with soft lights and gentle sounds.",
+  "chill": "The Chill Lounge! A calm, cozy place with soft lights and gentle sounds.",
   "glam": "The Glam Studio! Do your makeup, pick your outfit, and walk the runway in a fashion show."
  },
  "acts": {
@@ -41,11 +41,11 @@
   "count:shadow": "Shadow match! Find the picture that makes the shadow.",
   "count:homes": "Animal homes! Help each animal find where it lives.",
   "count:odd": "Odd one out! Find the one that does not belong.",
-  "studio:stickers": "Sticker castle! Put your stickers and castle things anywhere you like.",
-  "studio:dress": "Dress up! Pick dresses, crowns, and patterns for me.",
+  "studio:stickers": "Sticker studio! Put your stickers and fashion things anywhere you like.",
+  "studio:dress": "Dress up! Pick outfits, hats, and patterns for me.",
   "workout:warmup": "Wake-Up Wiggle! We stretch, wiggle, and twirl to wake up our bodies.",
   "workout:jump": "Jump Jump Jamboree! We jump and hop like kangaroos, bunnies, and frogs.",
-  "workout:parade": "Royal Parade March! We march, tiptoe, and clap like a royal parade.",
+  "workout:parade": "Superstar Parade March! We march, tiptoe, and clap like a superstar parade.",
   "workout:freeze": "Freeze Dance Party! Dance to the music, and freeze when it stops.",
   "workout:cooldown": "Cloud Cool-Down! We stretch slowly and breathe, soft as a cloud.",
   "workout:echo": "Copy My Beat! Listen to my drums, then play them back.",
@@ -58,7 +58,7 @@
   "chill:breathe": "Breathe! We breathe in and out slowly together.",
   "stage:songs": "Sing-along songs! Songs with music and pictures.",
   "glam:makeup": "Makeup! Put on lipstick, blush, eye shadow, glitter, and sparkly gems.",
-  "glam:dress": "Dress up! Pick a dress color, a pattern, and a crown for the fashion show.",
+  "glam:dress": "Dress up! Pick a color, a pattern, and a hat for the fashion show.",
   "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!"
  }
 }

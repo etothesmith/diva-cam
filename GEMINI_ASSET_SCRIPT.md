@@ -1,27 +1,10 @@
 # GEMINI_ASSET_SCRIPT.md: what to ask Gemini for next
 
-**Status (Dec 21, 2026):** all 9 Princess Cam poses, the title picture, the icon and her coloring page are made from her own Gemini art and in the app. Use the prompts below only to add or redo something.
+**Status (Dec 22, 2026):** Cam is now **Diva Cam**. Poses, runway walk, cover, Glam House scenes, hats, fashion things and 4 coloring pages are done and in the app.
 
-Best results: attach `assets/cam/cam_idle_wave.png` and ask for "this exact same princess".
+**To add more:** attach `assets/cam/diva_idle_wave.png` and start with this:
 
-**How to use it**
-1. Start a Gemini chat. Attach `assets/cam/cam_idle_wave.png` as the character and style example.
-2. Paste the **Style anchor**, then one prompt at a time.
-3. Send the results back to Claude, sheets and all. Claude cuts them out, removes the magenta, builds the dress-color layers, names the files and pushes them live. You don't have to crop or rename anything.
-
----
-
-## Style anchor (paste this first in every chat)
-
-> Draw this exact same storybook cartoon princess: same face, bright eyes, big joyful smile, deep brown skin tone, coily dark hair in one big puff on top and a small puff at the back, with a big purple ribbon bow, small sparkly earrings, a small gold tiara, and a lavender princess dress with white trim and gold shoes. Match the art style and body proportions of the attached cartoon exactly. Soft 2D storybook cartoon style, clean dark outlines, flat pastel colors with one soft shade tone, gentle and calm, nothing scary. Palette: lavender #C9B6F2, sky blue #A9D6F5, butter yellow #FFE08A, mint #B6EBD3, peach #FFC9A8, soft pink #F9C6D8, gold #F7D774. Never put any text, letters, numbers, logos or watermarks in the image.
-
-## Prompt A: Princess Cam, main poses (one sheet)
-
-> Using the style anchor, create a sprite sheet of Princess Cam in 6 poses, full body, all the same scale, in 2 rows of 3 on flat #FF00FF magenta: 1. waving hello, 2. singing into a gold microphone, 3. celebrating with a happy clap, 4. thinking with a finger on her chin, 5. reading a lavender storybook, 6. dancing with arms out.
-
-## Prompt B: title picture
-
-> Using the style anchor, paint a square storybook illustration of Princess Cam singing into a gold microphone on a garden path in front of a pastel castle at sunset, with roses and floating music notes. Keep her in the middle of the picture. No text.
+> Draw this exact same Diva Cam, a joyful little fashion superstar: same face, deep brown skin, one big fluffy coily puff on top and a small puff at the back, large purple ribbon bow, gold star sunglasses on top of her head, sparkly lavender bomber jacket with a gold star, lavender tutu skirt to her knees, white leggings, gold high-top sneakers. Soft 2D storybook cartoon, clean dark outlines, flat pastel colors, preschool-age and age-appropriate. No crown, no tiara, no castle, no text or logos.
 
 Rule for **every sprite or prop sheet**: *"Place everything on a completely flat pure #FF00FF magenta background, with lots of empty space between items, no shadows on the background, no grid lines, and never use magenta or hot pink inside the artwork."*
 

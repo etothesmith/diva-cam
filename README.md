@@ -1,4 +1,4 @@
-# Princess Cam: Sing & Learn!
+# Diva Cam: Sing & Shine!
 
 Play: https://etothesmith.github.io/princess-cam/
 
@@ -19,7 +19,7 @@ css/styles.css        pastel theme, animations, layout (phone + tablet)
 fonts/                Fredoka (OFL), bundled for offline use
 js/assetManifest.js   ★ asset registry: drop files in, no code changes
 js/audio.js           narrator (Web Speech + MP3 override), synth instruments, melodies, mic level
-js/cam.js         Animated Princess Cam component (6 poses, outfits, crowns, SVG fallback)
+js/cam.js         Animated Diva Cam component (6 poses, outfits, crowns, SVG fallback)
 js/ui.js              confetti, drag-or-tap, gentle hints, celebrations, parent gate
 js/store.js           localStorage save: stickers, progress, outfit, settings
 js/app.js             router, Castle Map hub, grown-up settings
@@ -33,7 +33,7 @@ GEMINI_ASSET_SCRIPT.md copy-paste prompts for the remaining Gemini art
 ## What's in it
 - **6 worlds:** Storytime (6 stories), Sing-Along Stage (4 songs), Sparkle ABCs (sounds, A–Z and 1–5 tracing, word builder), Count & Sort (counting, number find, shapes, colors, patterns, memory match), Creation Castle (stickers and dress-up), and the Coloring Castle (10 pages).
 - **Levels:** each activity gets a little harder every time it's finished, up to level 3, shown as 👑 crowns on its button. Level 1 has fewer choices and smaller numbers; level 3 adds more letters, 4-letter words, ABC patterns, new shapes and 8-card memory.
-- **Art:** Princess Cam is Gemini's art everywhere. Dress-up recolors her gown live and swaps crowns over the tiara.
+- **Art:** Diva Cam is Gemini's art everywhere. Dress-up recolors her gown live and swaps crowns over the tiara.
 
 ## Toddler rules built in
 - Every screen speaks its own instructions. The big glowing 🔊 button repeats them.
@@ -67,4 +67,7 @@ Poses: idle_wave, thinking, singing, dancing, reading, celebrate, detective, hug
 After editing, run `node tools/build_voice_lines.js` so new lines show up in Voice Studio and the Gemini voice generator.
 
 ## Narrator voice
-The "Gemini narrator voice" workflow copies the shared clips from princess-genesis every day. Lines that say "Cam" are made only when this repo has its own `GEMINI_API_KEY` secret; until then the device voice reads them.
+The "Gemini narrator voice" workflow copies the clips both apps share from princess-genesis every day, then makes the lines only Diva Cam says with this repo's `GEMINI_API_KEY` secret. Lines without a clip use the device voice.
+
+## Diva Cam's world
+Cam is a little fashion superstar, not a princess. Her home is the Glam House: Story Lounge, Counting Closet, Design Studio, Coloring Studio, Chill Lounge, Glam Studio. Instead of crowns she has star sunglasses and hats (`assets/crowns/hat_*.png`). Her poses are `assets/cam/diva_*.png` and the home screen plays them as a short strut loop (`PG.liveModel` in `js/cam.js`). Saved data and the web address keep their old names on purpose, so nobody loses progress.

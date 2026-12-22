@@ -68,8 +68,8 @@
  },
 
  "puzzles": [
-  { "scene": "castle_hub", "n": "the castle" }, { "scene": "garden", "n": "the garden" }, { "scene": "stage", "n": "the stage" },
-  { "scene": "rainbow", "n": "the rainbow" }, { "scene": "winter", "n": "the snowy castle" }, { "scene": "sea", "n": "under the sea" },
+  { "scene": "castle_hub", "n": "the Glam House" }, { "scene": "garden", "n": "the garden" }, { "scene": "stage", "n": "the stage" },
+  { "scene": "rainbow", "n": "the rainbow" }, { "scene": "winter", "n": "the snowy Glam House" }, { "scene": "sea", "n": "under the sea" },
   { "scene": "space", "n": "outer space" }, { "scene": "beach", "n": "the beach" }, { "scene": "petroom", "n": "the pet room" }, { "scene": "village", "n": "the friends village" }
  ],
 
@@ -96,7 +96,7 @@
 
  "missing": [
   { "e": "🍎", "n": "apple" }, { "e": "🐶", "n": "puppy" }, { "e": "⭐", "n": "star" }, { "e": "🚗", "n": "car" }, { "e": "🎈", "n": "balloon" },
-  { "e": "🧸", "n": "teddy bear" }, { "e": "🌸", "n": "flower" }, { "e": "🐟", "n": "fish" }, { "e": "👑", "n": "crown" }, { "e": "🍌", "n": "banana" },
+  { "e": "🧸", "n": "teddy bear" }, { "e": "🌸", "n": "flower" }, { "e": "🐟", "n": "fish" }, { "e": "👜", "n": "handbag" }, { "e": "🍌", "n": "banana" },
   { "e": "🦋", "n": "butterfly" }, { "e": "⚽", "n": "ball" }, { "e": "🧁", "n": "cupcake" }, { "e": "🐱", "n": "kitty" }, { "e": "🌙", "n": "moon" }
  ],
 

@@ -51,7 +51,7 @@
       </div>
       <div class="shelf-hero">${PG.char('reading', { cls: 'cam-lg bob' })}</div>
       <div class="book-row">${list.map((s, i) => `<button class="book-btn ${s.true ? 'true-book' : ''}" data-i="${i}" style="--c:${s.color}" aria-label="${s.title}">
-        <span class="book-cover">${s.cover}</span><span class="book-crown">${s.true ? '🌟' : '👑'}</span>${PG.store.get().completed[s.id] ? '<span class="book-star">⭐</span>' : ''}
+        <span class="book-cover">${s.cover}</span><span class="book-crown">${s.true ? '🌟' : '💜'}</span>${PG.store.get().completed[s.id] ? '<span class="book-star">⭐</span>' : ''}
         <span class="book-title">${s.title}</span></button>`).join('')}</div></div>`;
     $$('.shelf-tab', root).forEach(b => b.onclick = () => {
       if (b.dataset.t === tab) return;
@@ -65,7 +65,7 @@
       A.say(story.title + '!', { id: story.id + '_title' }).then(() => alive && renderPage(root));
     });
     if (tab === 'heroes') PG.app.instruct(HERO_SHELF.intro || 'These are true stories about amazing women in history! Pick a book, and I will read it to you!', 'story_shelf_heroes');
-    else PG.app.instruct('Welcome to the royal library! Pick a storybook, and I will read it to you!', 'story_shelf');
+    else PG.app.instruct('Welcome to the Story Lounge! Pick a storybook, and I will read it to you!', 'story_shelf');
   }
 
   function wordsHTML(text) {

@@ -5,7 +5,7 @@
    "e": "🥁",
    "name": "March",
    "anim": "march",
-   "say": "March like a royal guard! Knees up high!"
+   "say": "March like a superstar! Knees up high!"
   },
   "jump": {
    "e": "🦘",
@@ -74,10 +74,10 @@
    "say": "Swim with your arms, like a fish in the sea!"
   },
   "tiptoe": {
-   "e": "👑",
+   "e": "🐭",
    "name": "Tiptoe",
    "anim": "reach",
-   "say": "Walk on your tiptoes, quiet as a princess!"
+   "say": "Walk on your tiptoes, quiet as a mouse!"
   },
   "shake": {
    "e": "🎉",
@@ -143,13 +143,13 @@
   },
   {
    "id": "parade",
-   "title": "Royal Parade March",
+   "title": "Superstar Parade March",
    "icon": "🥁",
    "color": "var(--lav)",
    "file": "royal_parade_march.mp3",
    "bpm": 110,
    "counts": 8,
-   "intro": "Royal Parade March! Line up for the royal parade!",
+   "intro": "Superstar Parade March! Line up for the superstar parade!",
    "moves": [
     "march",
     "tiptoe",

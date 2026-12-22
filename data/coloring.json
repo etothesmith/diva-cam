@@ -1,10 +1,10 @@
 {
- "_about": "Coloring Castle pages. Pages 01-10 have built-in drawings (js/modules/coloring.js); file: true pages appear once their Gemini line art is in assets/coloring/.",
+ "_about": "Coloring Studio pages. Pages 01-10 have built-in drawings (js/modules/coloring.js); file: true pages appear once their Gemini line art is in assets/coloring/.",
  "pages": [
-  {"id": "page01", "name": "Princess Cam", "icon": "👸"},
-  {"id": "page02", "name": "the castle", "icon": "🏰"},
+  {"id": "page01", "name": "Diva Cam", "icon": "💃"},
+  {"id": "page02", "name": "the Glam House", "icon": "🏬"},
   {"id": "page03", "name": "the little songbird", "icon": "🐦"},
-  {"id": "page04", "name": "the royal crown", "icon": "👑"},
+  {"id": "page04", "name": "star sunglasses", "icon": "🕶️"},
   {"id": "page05", "name": "the butterfly garden", "icon": "🦋"},
   {"id": "page06", "name": "the tea party cupcake", "icon": "🧁"},
   {"id": "page07", "name": "the rainbow", "icon": "🌈"},

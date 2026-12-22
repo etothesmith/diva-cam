@@ -616,9 +616,9 @@
    ],
    [
     {
-     "e": "👑",
-     "n": "crown",
-     "k": "crown",
+     "e": "👜",
+     "n": "handbag",
+     "k": "handbag",
      "note": "E5"
     },
     {
@@ -782,8 +782,8 @@
     "n": "butterfly"
    },
    {
-    "e": "👑",
-    "n": "crown"
+    "e": "👜",
+    "n": "handbag"
    },
    {
     "e": "🐱",
@@ -889,19 +889,54 @@
  },
  "decor": [
   {
-   "id": "throne",
-   "name": "a royal throne",
+   "id": "director_chair",
+   "name": "a star's chair",
    "e": "🪑"
   },
   {
-   "id": "canopy_bed",
-   "name": "a princess bed",
-   "e": "🛏️"
+   "id": "limo",
+   "name": "a fancy limousine",
+   "e": "🚗"
   },
   {
-   "id": "tower",
-   "name": "a castle tower",
-   "e": "🏰"
+   "id": "vanity",
+   "name": "a makeup table",
+   "e": "🪞"
+  },
+  {
+   "id": "dress_rack",
+   "name": "a rack of sparkly dresses",
+   "e": "👗"
+  },
+  {
+   "id": "shoe_shelf",
+   "name": "a shelf of shoes and bags",
+   "e": "👠"
+  },
+  {
+   "id": "camera",
+   "name": "a big camera",
+   "e": "📷"
+  },
+  {
+   "id": "spotlight",
+   "name": "a bright spotlight",
+   "e": "💡"
+  },
+  {
+   "id": "lav_carpet",
+   "name": "a purple carpet",
+   "e": "🟪"
+  },
+  {
+   "id": "handbag",
+   "name": "a sparkly star bag",
+   "e": "👜"
+  },
+  {
+   "id": "canopy_bed",
+   "name": "a fancy bed",
+   "e": "🛏️"
   },
   {
    "id": "chandelier",
@@ -914,24 +949,9 @@
    "e": "🟣"
   },
   {
-   "id": "window",
-   "name": "a castle window",
-   "e": "🪟"
-  },
-  {
    "id": "fountain",
    "name": "a fountain",
    "e": "⛲"
-  },
-  {
-   "id": "carriage",
-   "name": "a royal carriage",
-   "e": "🎠"
-  },
-  {
-   "id": "harp",
-   "name": "a golden harp",
-   "e": "🎼"
   },
   {
    "id": "slide",

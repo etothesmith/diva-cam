@@ -1,5 +1,5 @@
 /* =====================================================================
-   ANIMATED PRINCESS CAM COMPONENT
+   ANIMATED DIVA CAM COMPONENT
    PG.char(pose, opts) -> HTML string
    - Uses the Gemini PNG from the manifest when it exists
    - Otherwise draws the built-in SVG princess (6 poses, outfits, crowns)
@@ -168,7 +168,7 @@
     const legR = P === 'dancing' ? 'M110 232 L124 246' : 'M110 232 L110 252';
     const shoeL = P === 'dancing' ? [80, 256] : [87, 256]; const shoeR = P === 'dancing' ? [128, 248] : [113, 256];
 
-    return `<svg class="cam-svg pose-${P}" viewBox="-10 -10 220 280" xmlns="http://www.w3.org/2000/svg" aria-label="Princess Cam">
+    return `<svg class="cam-svg pose-${P}" viewBox="-10 -10 220 280" xmlns="http://www.w3.org/2000/svg" aria-label="Diva Cam">
       <g class="g-body" transform="translate(0 ${jump}) rotate(${tilt} 100 200)">
         ${capeSvg}
         ${back}
@@ -204,11 +204,12 @@
   /* Main component: <div class="cam ..."> with Gemini PNG (layered for dress color + crown) or SVG fallback */
   const DRESS_HEX = { lavender: null, yellow: '#FFE08A', blue: '#A9D6F5', mint: '#B6EBD3', peach: '#FFC9A8', pink: '#F9C6D8' };
   PG.DRESS_HEX = DRESS_HEX;
-  const DRESS_LAYER = 'assets/cam/cam_POSE_dress.png';
+  const DRESS_LAYER = 'assets/cam/diva_POSE_dress.png';
   function crownOverlay(pose, type) {
     const m = PG.POSE_META && PG.POSE_META[pose]; if (!m || !m.tiara || type === 'tiara') return '';
     const [x, y, w, h] = m.tiara; const cw = Math.max(w, 16) * 1.45, cx = x + w / 2, cy = y + h / 2;
-    if (PG.CROWN_ART[type]) return `<img class="g-crown g-crown-img" src="assets/crowns/${type}.png" alt="" draggable="false" style="left:${cx - cw * 0.55}%;top:${y + h * 0.92}%;width:${cw * 1.1}%" onerror="this.remove()">`;
+    const big = /starcap|snow/.test(type) ? .8 : 1, dy = big < 1 ? 1.6 : 0;   // tall hats sit a little lower and smaller
+    if (PG.CROWN_ART[type]) return `<img class="g-crown g-crown-img" src="assets/crowns/${type}.png" alt="" draggable="false" style="left:${cx - w * .72 * big}%;top:${y + h * 1.02 + dy}%;width:${w * 1.44 * big}%" onerror="this.remove()">`;
     return `<svg class="g-crown" viewBox="66 8 68 46" style="left:${cx - cw / 2}%;top:${cy - cw * 0.42}%;width:${cw}%">${crown(type)}</svg>`;
   }
   // new poses fall back to the nearest existing one until their art is added
@@ -221,7 +222,7 @@
     if (src && !opts.forceSvg) {
       const hex = DRESS_HEX[outfit.dress];
       const layer = DRESS_LAYER.replace('POSE', pose);
-      inner = `<div class="g-img"><img src="${src}" alt="Princess Cam" draggable="false">` +
+      inner = `<div class="g-img"><img src="${src}" alt="Diva Cam" draggable="false">` +
         (hex && PG.POSE_META && PG.POSE_META[pose] ? `<div class="g-dress" style="background:${hex};-webkit-mask-image:url(${layer});mask-image:url(${layer})"></div>` : '') +
         (outfit.pattern && outfit.pattern !== 'none' && PG.POSE_META && PG.POSE_META[pose] ? `<div class="g-dress g-pattern pat-${outfit.pattern}" style="-webkit-mask-image:url(${layer});mask-image:url(${layer})"></div>` : '') +
         (hex && PG.POSE_META && PG.POSE_META[pose] ? `<img class="g-shade" src="${layer}" alt="" draggable="false">` : '') +
@@ -237,6 +238,24 @@
     if (!wrap) return;
     const fresh = document.createElement('div'); fresh.innerHTML = PG.char(pose, Object.assign({ cls: wrap.className.replace('cam', '').trim() }, opts));
     wrap.replaceWith(fresh.firstElementChild);
+  };
+
+  /* Live model: Cam waves, struts in place, poses and jumps on a loop (stacked frames, so nothing flickers).
+     Stops by itself when the element leaves the page. */
+  const STRUT = [['idle_wave', 3600], ['walk1', 230], ['walk2', 200], ['walk3', 230], ['walk2', 200], ['walk1', 230], ['walk2', 200], ['walk3', 230], ['walk2', 200],
+    ['hip', 2200], ['point', 1900], ['idle_wave', 3200], ['jump', 420], ['idle_wave', 1400], ['twirl', 700], ['shades', 2600]];
+  PG.liveModel = function (el, cls) {
+    const names = [...new Set(STRUT.map(s => s[0]))];
+    if (!el || names.some(n => !PG.assetOk['cam.' + n]) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    el.innerHTML = `<div class="live-model">${names.map(n => `<div class="lm-f" data-p="${n}">${PG.char(n, { cls })}</div>`).join('')}</div>`;
+    let i = 0;
+    const step = () => {
+      if (!el.isConnected || !el.querySelector('.live-model')) return;
+      const [p, ms] = STRUT[i++ % STRUT.length];
+      el.querySelectorAll('.lm-f').forEach(f => f.classList.toggle('on', f.dataset.p === p));
+      setTimeout(step, ms);
+    };
+    step();
   };
 
   // Sparkle burst around an element

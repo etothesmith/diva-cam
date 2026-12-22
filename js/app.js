@@ -12,15 +12,15 @@
   app.instruct = (text, id) => { app.setInstruction(text, id); return PG.audio.say(text, { id }); };
 
   const WORLDS = [
-    { id: 'story', prop: 'songbird', subProp: null, icon: '📖', sub: '🐦', label: 'Storytime', color: 'var(--lav)', say: "Royal Storytime! Let's read a magic story!" },
+    { id: 'story', prop: 'songbird', subProp: null, icon: '📖', sub: '🐦', label: 'Storytime', color: 'var(--lav)', say: "Superstar Storytime! Let's read a magic story!" },
     { id: 'stage', prop: 'microphone', subProp: 'note', icon: '🎤', sub: '🎵', label: 'Sing-Along', color: 'var(--peach)', say: "The Sing-Along Stage! Let's sing together!" },
     { id: 'abc', prop: 'butterfly', subProp: null, icon: '🔤', sub: '🌸', label: 'Sparkle ABCs', color: 'var(--mint)', say: "The Letter Garden! Let's play with letters!" },
-    { id: 'count', prop: 'gem', subProp: 'star', icon: '💎', sub: '🔺', label: 'Count & Sort', color: 'var(--sky)', say: "The Counting Castle! Let's count and sort!" },
-    { id: 'studio', prop: 'crown', subProp: 'wand', icon: '👑', sub: '🎨', label: 'Creation Castle', color: 'var(--butter)', say: "The Creation Castle! Let's make something beautiful!" },
-    { id: 'color', prop: 'rainbow', subProp: 'flower', icon: '🖍️', sub: '🌈', label: 'Coloring', color: 'var(--pink)', say: "The Coloring Castle! Let's color a picture!" },
+    { id: 'count', prop: 'gem', subProp: 'star', icon: '💎', sub: '🔺', label: 'Count & Sort', color: 'var(--sky)', say: "The Counting Closet! Let's count and sort!" },
+    { id: 'studio', prop: 'handbag', subProp: 'wand', icon: '👗', sub: '🎨', label: 'Design Studio', color: 'var(--butter)', say: "The Design Studio! Let's make something beautiful!" },
+    { id: 'color', prop: 'rainbow', subProp: 'flower', icon: '🖍️', sub: '🌈', label: 'Coloring', color: 'var(--pink)', say: "The Coloring Studio! Let's color a picture!" },
     { id: 'village', prop: 'f_fifi', subProp: 'f_pip', icon: '🦊', sub: '🐧', label: 'Friends Village', color: 'var(--mint)', say: "The Friends Village! Let's go play with our animal friends!" },
     { id: 'workout', prop: null, subProp: null, icon: '🤸', sub: '🎵', label: 'Move & Groove', color: 'var(--peach)', say: "Move and Groove! Let's dance and move our bodies!" },
-    { id: 'chill', prop: null, subProp: null, icon: '🫧', sub: '🌙', label: 'Chill Castle', color: 'var(--lav)', say: "The Chill Castle! A calm and cozy place." },
+    { id: 'chill', prop: null, subProp: null, icon: '🫧', sub: '🌙', label: 'Chill Lounge', color: 'var(--lav)', say: "The Chill Lounge! A calm and cozy place." },
     { id: 'glam', prop: null, subProp: null, icon: '💄', sub: '👗', label: 'Glam Studio', color: 'var(--pink)', say: "The Glam Studio! Makeup, outfits, and a fashion show!", wide: true }
   ];
 
@@ -73,8 +73,9 @@
       const CRIT = { butterfly: ['sparkle', 'Flutter, flutter! Hello, butterfly!'], bird: ['tweet', 'Tweet tweet! I love to sing with you!'], bunny: ['giggle', 'Hop, hop, hop! Hee hee!'] };
       $$('.critter', root).forEach(c => c.onclick = () => { const [fx, line] = CRIT[c.dataset.c]; PG.audio[fx](); PG.burst(c, 8); c.classList.remove('happy'); void c.offsetWidth; c.classList.add('happy'); PG.audio.say(line); });
       seasonal(root);
+      PG.liveModel($('.hub-hero', root), 'cam-xl bob tappable');
       $('.hub-hero', root).onclick = () => {
-        const g = $('.cam', root); g.classList.remove('wiggle'); void g.offsetWidth; g.classList.add('wiggle');
+        const g = $('.hub-hero .live-model', root) || $('.cam', root); g.classList.remove('wiggle'); void g.offsetWidth; g.classList.add('wiggle');
         PG.audio.giggle(); PG.burst(g, 10);
         PG.audio.say(PG.ui.pick(['Hee hee! That tickles!', 'Hello, friend! I love to sing!', 'La la laaa! Pick a magic place to play!']));
       };
@@ -88,28 +89,28 @@
 
   app.tour = (root, steps) => tour(root, steps);
   app.endTour = () => endTour();
-  const WELCOME = "Hi! I'm Princess Cam! Welcome to my magic castle! Tap a sparkly picture to play with me!";
+  const WELCOME = "Hi! I'm Diva Cam! Welcome to my Glam House! Tap a sparkly picture to play with me!";
 
   /* ------------------------- BUTTON TOUR -------------------------
      After ▶ (and from the ❓ button on the castle), Cam points at each button and says what it does.
      A tap anywhere moves to the next button; "Skip" ends the tour. Grown-ups can turn the start tour off in Settings. */
   const TOUR = [
-    { sel: '.hub-hero', id: 'tour_hello', say: "Hi! I'm Princess Cam! Let me show you what every button does!" },
+    { sel: '.hub-hero', id: 'tour_hello', say: "Hi! I'm Diva Cam! Let me show you what every button does!" },
     { sel: '.world-btn[data-w=story]', id: 'tour_story', say: "Storytime! Tap here, and I will read you fairy tales, and true stories about amazing women." },
     { sel: '.world-btn[data-w=stage]', id: 'tour_stage', say: "Sing-Along! Tap here to sing songs with me." },
     { sel: '.world-btn[data-w=abc]', id: 'tour_abc', say: "Sparkle ABCs! Tap here to play with letters and their sounds." },
     { sel: '.world-btn[data-w=count]', id: 'tour_count', say: "Count and Sort! Tap here to count, match colors, and sort shapes." },
-    { sel: '.world-btn[data-w=studio]', id: 'tour_studio', say: "Creation Castle! Tap here to dress me up, build a castle, and play with your stickers." },
+    { sel: '.world-btn[data-w=studio]', id: 'tour_studio', say: "Design Studio! Tap here to dress me up, decorate, and play with your stickers." },
     { sel: '.world-btn[data-w=color]', id: 'tour_color', say: "Coloring! Tap here to color beautiful pictures." },
     { sel: '.world-btn[data-w=village]', id: 'tour_village', say: "Friends Village! Tap here to play games with our animal friends." },
     { sel: '.world-btn[data-w=workout]', id: 'tour_workout', say: "Move and Groove! Tap here to dance, jump, and do fun moves to music." },
     { sel: '.world-btn[data-w=glam]', id: 'tour_glam', say: "The Glam Studio! Tap here to do your makeup, pick an outfit, and walk the runway in a fashion show." },
-    { sel: '.world-btn[data-w=chill]', id: 'tour_chill', say: "Chill Castle! Tap here when you want to feel calm, with soft lights and gentle sounds." },
+    { sel: '.world-btn[data-w=chill]', id: 'tour_chill', say: "Chill Lounge! Tap here when you want to feel calm, with soft lights and gentle sounds." },
     { sel: '.hub-pet', id: 'tour_pet', say: "This is your pet! Tap here to feed, hug, and play with your pet every day.",
       noPet: { id: 'tour_pet_new', say: "There is a surprise in this basket! Tap here to meet your very own pet." } },
     { sel: '.sticker-meter', id: 'tour_stickers', say: "This star counts your stickers. Finish a game to earn a new sticker!" },
     { sel: '#replayBtn', id: 'tour_replay', say: "Tap the speaker any time, and I will say it again!" },
-    { sel: '#homeBtn', id: 'tour_home', say: "When you are playing, tap the castle to come back home.", show: true },
+    { sel: '#homeBtn', id: 'tour_home', say: "When you are playing, tap the house to come back home.", show: true },
     { sel: '#tourBtn', id: 'tour_again', say: "Tap the question mark, and I will show you the buttons again." },
     { sel: '#gearBtn', id: 'tour_gear', say: "The little gear is just for grown-ups." },
     { sel: '.world-grid', id: 'tour_bye', say: "Now you know all the buttons! Pick a sparkly picture to play!" }
@@ -215,7 +216,7 @@
         <button class="adult-btn" id="sTest">Test narrator voice</button>
         <button class="adult-btn" id="sPet">${st.pet ? `Choose a new pet (now: ${st.pet.name})` : 'My Pet: not chosen yet'}</button>
         <button class="adult-btn danger" id="sReset">Reset all progress</button>
-        <button class="adult-btn" id="sBack">Back to the castle</button>
+        <button class="adult-btn" id="sBack">Back to the Glam House</button>
       </div>`;
       const save = () => { PG.store.save(); PG.audio.applyVolumes(); };
       $('#sVoice').onchange = e => { s.voiceOn = e.target.checked; save(); };

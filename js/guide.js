@@ -91,7 +91,7 @@
     const steps = [{ el: items[0].closest('.sub-grid, .book-row, .song-menu, .fr-grid, .cg-grid, .shelf, .sub-menu') || items[0], id: 'guide_menu_tour', say: G.menuTour || 'Let me show you the buttons here!' }];
     items.forEach(el => { const d = describe(el); steps.push({ el, id: d.id, say: d.say }); });
     const home = $('#homeBtn');
-    if (home && !home.classList.contains('hidden')) steps.push({ el: home, id: 'guide_back', say: G.back || 'Tap the castle to go back home.' });
+    if (home && !home.classList.contains('hidden')) steps.push({ el: home, id: 'guide_back', say: G.back || 'Tap the house to go back home.' });
     steps.push({ el: items[0].parentElement, id: 'guide_menu_tour_end', say: G.menuTourEnd || 'Now tap the one you want!' });
     return PG.app.tour(root, steps);
   }

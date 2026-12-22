@@ -55,7 +55,7 @@
     $$('.vs-play', root).forEach(b => b.onclick = () => { A.stopSpeech(); new Audio(b.dataset.src).play().catch(() => {}); });
     $('#vPitch').oninput = e => { s.voicePitch = +e.target.value; PG.store.save(); };
     $('#vRate').oninput = e => { s.voiceRate = +e.target.value; PG.store.save(); };
-    $('#vTest').onclick = () => A.say("Hi! I'm Princess Cam! Let's play and learn together!", { pitch: s.voicePitch });
+    $('#vTest').onclick = () => A.say("Hi! I'm Diva Cam! Let's play and learn together!", { pitch: s.voicePitch });
     $$('.vs-tab', root).forEach(b => b.onclick = () => { group = b.dataset.g; shown = 40; $$('.vs-tab', root).forEach(x => x.classList.toggle('on', x === b)); list(root); });
     $('#vSearch').oninput = e => { query = e.target.value; shown = 40; list(root); };
     $('#vBack').onclick = () => PG.app.go('settings');

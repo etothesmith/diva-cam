@@ -29,19 +29,19 @@ for (const f of ['js/app.js', 'js/ui.js', ...fs.readdirSync(path.join(ROOT, 'js/
 
 // 2) home + rewards
 PG.voiceData.app.WORLDS.forEach(w => add('Home & rewards', w.say));
-add('Home & rewards', "Hi! I'm Princess Cam! Welcome to my magic castle! Tap a sparkly picture to play with me!");
+add('Home & rewards', "Hi! I'm Diva Cam! Welcome to my Glam House! Tap a sparkly picture to play with me!");
 PG.voiceData.glam.lines().forEach(t => add('Studio & coloring', t));
 PG.voiceData.guide.lines().forEach(t => add('Home & rewards', t));
 PG.voiceData.games2.lines().forEach(t => add('Counting & sorting', t));
 PG.voiceData.workout.lines().forEach(t => add('Home & rewards', t));
 PG.voiceData.chill.ACTS.forEach(a => add('Home & rewards', a.say)); PG.voiceData.chill.extra.forEach(t => add('Home & rewards', t));
 PG.voiceData.app.TOUR.forEach(t => { add('Home & rewards', t.say); if (t.noPet) add('Home & rewards', t.noPet.say); });
-add('Home & rewards', 'Hooray! You did it, Princess Cam!');
+add('Home & rewards', 'Hooray! You did it, Diva Cam!');
 add('Home & rewards', 'You are a superstar!');
 ['Flutter, flutter! Hello, butterfly!', 'Tweet tweet! I love to sing with you!', 'Hop, hop, hop! Hee hee!'].forEach(t => add('Home & rewards', t));
 for (let n = 1; n <= PG.STICKERS.length; n++) add('Home & rewards', `You have ${n} stickers! Let's play with them!`);
-PG.STICKERS.forEach(s => { add('Home & rewards', `You earned ${s.name} sticker!`); add('Home & rewards', `You earned ${s.name} sticker! Tap the castle to keep playing!`); });
-add('Home & rewards', 'You are a superstar! Tap the castle to keep playing!');
+PG.STICKERS.forEach(s => { add('Home & rewards', `You earned ${s.name} sticker!`); add('Home & rewards', `You earned ${s.name} sticker! Tap the house to keep playing!`); });
+add('Home & rewards', 'You are a superstar! Tap the house to keep playing!');
 add('Stories', 'Tap the big arrow to turn the page!');
 
 // 3) stories
@@ -131,7 +131,7 @@ PG.WORDS.forEach(({ w }) => {
 const C = PG.voiceData.count, NUM = C.NUM;
 for (let n = 1; n <= 10; n++) {
   add('Counting & sorting', NUM[n] + '!');
-  C.THINGS.forEach(t => { add('Counting & sorting', `Let's count ${n} ${t.n}! Put them in the royal basket, one at a time!`); add('Counting & sorting', `${n} ${t.n}! You counted ${n}! Hooray!`); });
+  C.THINGS.forEach(t => { add('Counting & sorting', `Let's count ${n} ${t.n}! Put them in the star basket, one at a time!`); add('Counting & sorting', `${n} ${t.n}! You counted ${n}! Hooray!`); });
   const w = NUM[n].toLowerCase();
   add('Counting & sorting', `Can you find the number ${w}? Tap ${w}!`);
   add('Counting & sorting', `${NUM[n]}! You found ${w}!`);

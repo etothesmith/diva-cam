@@ -132,7 +132,7 @@
       <div class="cg-grid">${shown().map((p, i) => `<button class="cg-page" data-i="${i}" aria-label="Color ${p.name}">
         <span class="cg-thumb">${thumb(p)}</span>${done['color_' + p.id] ? '<span class="book-star">⭐</span>' : (saves[p.id] && saves[p.id].length ? '<span class="book-star">🖍️</span>' : '')}</button>`).join('')}</div></div>`;
     $$('.cg-page', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); page(root, shown()[+b.dataset.i]); });
-    PG.app.instruct("Welcome to the Coloring Castle! Pick a picture, and let's color it together!", 'color_gallery');
+    PG.app.instruct("Welcome to the Coloring Studio! Pick a picture, and let's color it together!", 'color_gallery');
   }
   function thumb(p) {
     const png = PG.assetOk['coloring.' + p.id];

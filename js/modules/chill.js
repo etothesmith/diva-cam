@@ -71,12 +71,12 @@
       <div class="sub-hero">${PG.char('sleepy', { cls: 'cam-lg bob' })}</div>
       <div class="sub-grid six chill-grid">${ACTS.map(a => `<button class="sub-btn" data-a="${a.k}" style="--c:${a.c}" aria-label="${a.name}"><span>${a.icon}</span><small>${a.name}</small></button>`).join('')}</div></div>`;
     $$('.sub-btn', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); open(root, b.dataset.a); });
-    PG.app.instruct('Welcome to the Chill Castle! This is a calm, cozy place. Pick something soft and sparkly.', 'chill_welcome');
+    PG.app.instruct('Welcome to the Chill Lounge! This is a calm, cozy place. Pick something soft and sparkly.', 'chill_welcome');
   }
 
   function open(root, k) {
     const act = ACTS.find(a => a.k === k);
-    root.innerHTML = `<div class="chill-screen"><div class="chill-stage"></div><button class="chill-back" aria-label="Back to the Chill Castle">↩</button></div>`;
+    root.innerHTML = `<div class="chill-screen"><div class="chill-stage"></div><button class="chill-back" aria-label="Back to the Chill Lounge">↩</button></div>`;
     $('.chill-back', root).onclick = () => { A.whoosh(); menu(root); };
     const stage = $('.chill-stage', root);
     stopper = PLAY[k](stage) || null;
@@ -178,5 +178,5 @@
     }
   };
   PG.voiceData = PG.voiceData || {};
-  PG.voiceData.chill = { ACTS, extra: ['Breathe in', 'And out', 'Welcome to the Chill Castle! This is a calm, cozy place. Pick something soft and sparkly.'] };
+  PG.voiceData.chill = { ACTS, extra: ['Breathe in', 'And out', 'Welcome to the Chill Lounge! This is a calm, cozy place. Pick something soft and sparkly.'] };
 })();

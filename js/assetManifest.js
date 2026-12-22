@@ -1,5 +1,5 @@
 /* =====================================================================
-   Princess Cam: Sing & Learn — ASSET MANIFEST
+   Diva Cam: Sing & Learn — ASSET MANIFEST
    ---------------------------------------------------------------------
    Drop your Gemini PNGs / WebPs / GIFs / MP3s into the matching folder
    with the EXACT filename below. No code changes needed: the app tries
@@ -16,40 +16,42 @@ window.PG = window.PG || {};
 PG.assetManifest = {
   // Character poses — assets/cam/
   cam: {
-    idle_wave:  'assets/cam/cam_idle_wave.png',
-    singing:    'assets/cam/cam_singing.png',
-    celebrate:  'assets/cam/cam_celebrate.png',
-    thinking:   'assets/cam/cam_thinking.png',
-    reading:    'assets/cam/cam_reading.png',
-    dancing:    'assets/cam/cam_dancing.png',
-    idle_loop:  'assets/cam/cam_idle_loop.gif',  // optional animated home clip
-    sleepy:     'assets/cam/cam_sleepy.png',     // bedtime story (falls back to reading)
-    detective:  'assets/cam/cam_detective.png',  // crown hunt story (falls back to thinking)
-    hug:        'assets/cam/cam_hug.png',        // friendship moments (falls back to celebrate)
+    idle_wave:  'assets/cam/diva_idle_wave.png',
+    singing:    'assets/cam/diva_singing.png',
+    celebrate:  'assets/cam/diva_celebrate.png',
+    thinking:   'assets/cam/diva_thinking.png',
+    reading:    'assets/cam/diva_reading.png',
+    dancing:    'assets/cam/diva_dancing.png',
+    sleepy:     'assets/cam/diva_sleepy.png',     // bedtime story (falls back to reading)
+    detective:  'assets/cam/diva_detective.png',  // crown hunt story (falls back to thinking)
+    hug:        'assets/cam/diva_hug.png',        // friendship moments (falls back to celebrate)
     // Glam Studio fashion show (runway walk cycle + model poses)
-    walk1:      'assets/cam/cam_walk1.png',
-    walk2:      'assets/cam/cam_walk2.png',
-    walk3:      'assets/cam/cam_walk3.png',
-    hip:        'assets/cam/cam_hip.png',
-    kiss:       'assets/cam/cam_kiss.png',
-    twirl:      'assets/cam/cam_twirl.png'
+    walk1:      'assets/cam/diva_walk1.png',
+    walk2:      'assets/cam/diva_walk2.png',
+    walk3:      'assets/cam/diva_walk3.png',
+    hip:        'assets/cam/diva_hip.png',
+    kiss:       'assets/cam/diva_kiss.png',
+    twirl:      'assets/cam/diva_twirl.png',
+    point:      'assets/cam/diva_point.png',    // superstar point
+    shades:     'assets/cam/diva_shades.png',   // sunglasses on, arms crossed
+    jump:       'assets/cam/diva_jump.png'
   },
 
   // Backgrounds — assets/scenes/  (used as CSS cover backgrounds)
   scenes: {
     runway:     'assets/scenes/runway.jpg',
-    castle_hub:  'assets/scenes/castle_hub.jpg',
+    castle_hub:  'assets/scenes/glam_house.jpg',
     garden:      'assets/scenes/enchanted_garden.jpg',
     stage:       'assets/scenes/starlight_stage.jpg',
-    library:     'assets/scenes/royal_library.jpg',
-    counting:    'assets/scenes/counting_castle.jpg',
-    studio:      'assets/scenes/creation_castle.jpg',
+    library:     'assets/scenes/story_lounge.jpg',
+    counting:    'assets/scenes/counting_closet.jpg',
+    studio:      'assets/scenes/design_studio.jpg',
     forest:      'assets/scenes/story_forest.jpg',
     tea_party:   'assets/scenes/story_tea_party.jpg',
-    hero:        'assets/scenes/cam_hero_illustration.jpg',   // splash / title art
+    hero:        'assets/scenes/diva_cover.jpg',   // splash / title art
     rainbow:     'assets/scenes/story_rainbow_bridge.jpg',
     bedroom:     'assets/scenes/story_bedroom_night.jpg',
-    winter:      'assets/scenes/winter_castle.jpg',     // home screen Dec–Feb + sticker scene
+    winter:      'assets/scenes/glam_house_winter.jpg',     // home screen Dec–Feb + sticker scene
     sea:         'assets/scenes/under_the_sea.jpg',
     space:       'assets/scenes/outer_space.jpg',
     beach:       'assets/scenes/sunny_beach.jpg',
@@ -76,7 +78,7 @@ PG.assetManifest = {
     tambourine:   'assets/props/tambourine.png',
     harp:         'assets/props/harp.png',
     drum:         'assets/props/drum.png',
-    crown:        'assets/props/crown.png',
+    handbag:      'assets/decor/handbag.png',
     gem:          'assets/props/gem.png',
     cupcake:      'assets/props/cupcake.png',
     star:         'assets/props/star.png',
@@ -129,14 +131,14 @@ PG.assetManifest = {
 
   // Coloring pages — assets/coloring/  (black line art on white, 1024x1024 PNG). Missing pages use built-in line art.
   coloring: {
-    page01: 'assets/coloring/coloring_01_princess.png',
-    page02: 'assets/coloring/coloring_02_castle.png',
+    page01: 'assets/coloring/coloring_diva_cam.png',
+    page02: 'assets/coloring/coloring_glam_house.png',
     page03: 'assets/coloring/coloring_03_songbird.png',
-    page04: 'assets/coloring/coloring_04_crown.png',
+    page04: 'assets/coloring/coloring_star_shades.png',
     page05: 'assets/coloring/coloring_05_butterfly.png',
     page06: 'assets/coloring/coloring_06_cupcake.png',
     page07: 'assets/coloring/coloring_07_rainbow.png',
-    page08: 'assets/coloring/coloring_08_microphone.png',
+    page08: 'assets/coloring/coloring_star_mic.png',
     page09: 'assets/coloring/coloring_09_bunny.png',
     page10: 'assets/coloring/coloring_10_unicorn.png',
     page11: 'assets/coloring/coloring_11_ollie.png',

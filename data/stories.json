@@ -4,7 +4,7 @@
    "asset": "castle_hub",
    "cls": "scene-castle",
    "decor": [
-    "🏰",
+    "💜",
     "☁️",
     "🌈"
    ]
@@ -184,14 +184,14 @@
  "stories": [
   {
    "id": "story1",
-   "title": "Princess Cam and the Lost Songbird",
+   "title": "Diva Cam and the Lost Songbird",
    "cover": "🐦",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "castle",
      "pose": "idle_wave",
-     "text": "Once upon a time, Princess Cam woke up in her sunny castle. She stretched up high and sang, la la la!",
+     "text": "Once upon a time, Diva Cam woke up in her sunny Glam House. She stretched up high and sang, la la la!",
      "taps": [
       [
        "☀️",
@@ -217,7 +217,7 @@
        80,
        72,
        "giggle",
-       "Meow! Good morning, Princess!"
+       "Meow! Good morning, Superstar!"
       ]
      ]
     },
@@ -225,32 +225,32 @@
      "scene": "castle",
      "pose": "thinking",
      "choice": {
-      "q": "Today is a special day! Should Princess Cam wear the sunny yellow gown, or the starry blue gown?",
+      "q": "Today is a special day! Should Diva Cam wear the sunny yellow outfit, or the starry blue outfit?",
       "key": "dress",
       "opts": [
        {
         "v": "yellow",
         "icon": "🌞",
         "color": "#FFE08A",
-        "say": "The sunny yellow gown! So bright and happy!"
+        "say": "The sunny yellow outfit! So bright and happy!"
        },
        {
         "v": "blue",
         "icon": "✨",
         "color": "#86BDE6",
-        "say": "The starry blue gown! It twinkles like the night sky!"
+        "say": "The starry blue outfit! It twinkles like the night sky!"
        }
       ]
      },
-     "text": "Today is a special day! Which gown should Princess Cam wear?",
+     "text": "Today is a special day! Which outfit should Diva Cam wear?",
      "taps": [
       [
-       "👑",
-       "crown",
+       "👜",
+       "handbag",
        16,
        20,
        "chime",
-       "A shiny crown!"
+       "A shiny star bag!"
       ]
      ]
     },
@@ -314,7 +314,7 @@
        84,
        52,
        "hoot",
-       "Hoo hoo! This way, Princess!"
+       "Hoo hoo! This way, Superstar!"
       ],
       [
        "🐰",
@@ -403,7 +403,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "All the forest friends came to dance! The songbird found her song, because Princess Cam was kind and brave.",
+     "text": "All the forest friends came to dance! The songbird found her song, because Diva Cam was kind and brave.",
      "taps": [
       [
        "🐰",
@@ -427,7 +427,7 @@
        80,
        64,
        "tweet",
-       "Thank you, Princess Cam!",
+       "Thank you, Diva Cam!",
        1.2,
        "hop"
       ],
@@ -458,7 +458,7 @@
     {
      "scene": "tea",
      "pose": "idle_wave",
-     "text": "When the stars came out, Princess Cam made a starlight tea party for her friends!",
+     "text": "When the stars came out, Diva Cam made a starlight tea party for her friends!",
      "taps": [
       [
        "🌙",
@@ -601,14 +601,14 @@
   },
   {
    "id": "story3",
-   "title": "Princess Cam Finds Her Singing Voice",
+   "title": "Diva Cam Finds Her Singing Voice",
    "cover": "🎤",
    "color": "var(--peach)",
    "pages": [
     {
      "scene": "stage",
      "pose": "thinking",
-     "text": "The royal music show was today! But Princess Cam felt a little bit nervous. Her tummy felt wiggly.",
+     "text": "The big music show was today! But Diva Cam felt a little bit nervous. Her tummy felt wiggly.",
      "taps": [
       [
        "🎤",
@@ -631,7 +631,7 @@
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "Owl said, \"Take a big breath, Princess. Smell the flower... and blow out the candle.\" Cam took a big, slow breath.",
+     "text": "Owl said, \"Take a big breath, superstar. Smell the flower... and blow out the candle.\" Cam took a big, slow breath.",
      "taps": [
       [
        "🌸",
@@ -736,14 +736,14 @@
   },
   {
    "id": "story4",
-   "title": "Princess Cam and the Rainbow Bridge",
+   "title": "Diva Cam and the Rainbow Bridge",
    "cover": "🌈",
    "color": "var(--mint)",
    "pages": [
     {
      "scene": "rainbow",
      "pose": "idle_wave",
-     "text": "After the rain, Princess Cam looked up at the sky. The rainbow bridge was there, but all of its colors were gone!",
+     "text": "After the rain, Diva Cam looked up at the sky. The rainbow bridge was there, but all of its colors were gone!",
      "taps": [
       [
        "☁️",
@@ -851,7 +851,7 @@
        50,
        18,
        "twinkle",
-       "Thank you, Princess Cam!",
+       "Thank you, Diva Cam!",
        1.6,
        "spin"
       ],
@@ -925,14 +925,14 @@
   },
   {
    "id": "story5",
-   "title": "Cam and the Missing Crown",
-   "cover": "👑",
+   "title": "Cam and the Missing Star Glasses",
+   "cover": "🕶️",
    "color": "var(--butter)",
    "pages": [
     {
      "scene": "castle",
      "pose": "detective",
-     "text": "Oh no! Princess Cam woke up, and her sparkly tiara was gone! Where could it be? Let us be detectives!",
+     "text": "Oh no! Diva Cam woke up, and her star sunglasses were gone! Where could they be? Let us be detectives!",
      "taps": [
       [
        "🔍",
@@ -982,7 +982,7 @@
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "The star footprints went to the garden. \"Bunny, have you seen my tiara?\" asked Cam. \"Hop hop! Look by the flowers!\"",
+     "text": "The star footprints went to the garden. \"Bunny, have you seen my star sunglasses?\" asked Cam. \"Hop hop! Look by the flowers!\"",
      "taps": [
       [
        "🐰",
@@ -1025,7 +1025,7 @@
         "badge": "✨"
        }
       ],
-      "yes": "Peek! Behind the pink flower was... Kitty! Wearing the tiara!",
+      "yes": "Peek! Behind the pink flower was... Kitty! Wearing the star sunglasses!",
       "hint": "Look for the flower with the little sparkle!"
      },
      "text": "Find the sparkly flower!"
@@ -1034,7 +1034,7 @@
      "scene": "garden",
      "pose": "thinking",
      "choice": {
-      "q": "Kitty was playing dress up! Should Cam take turns with the tiara, or make Kitty a flower crown?",
+      "q": "Kitty was playing dress up! Should Cam take turns with the sunglasses, or make Kitty a flower hat?",
       "key": "share",
       "opts": [
        {
@@ -1047,7 +1047,7 @@
         "v": "make",
         "icon": "🌼",
         "color": "#FFE08A",
-        "say": "A flower crown for Kitty! What a kind idea!"
+        "say": "A flower hat for Kitty! What a kind idea!"
        }
       ]
      },
@@ -1058,8 +1058,8 @@
      "pose": "hug",
      "text": {
       "if": "share",
-      "turns": "Cam and Kitty took turns wearing the tiara. Taking turns makes playing even more fun!",
-      "make": "Cam made the prettiest flower crown for Kitty. Now they both looked like royal princesses!"
+      "turns": "Cam and Kitty took turns wearing the star sunglasses. Taking turns makes playing even more fun!",
+      "make": "Cam made the prettiest flower hat for Kitty. Now they both looked like superstars!"
      },
      "taps": [
       [
@@ -1068,13 +1068,13 @@
        80,
        68,
        "giggle",
-       "Thank you, Princess! Purrrr!",
+       "Thank you, Superstar! Purrrr!",
        1.2,
        "hop"
       ],
       [
-       "👑",
-       "crown",
+       "👜",
+       "handbag",
        18,
        22,
        "chime",
@@ -1092,14 +1092,14 @@
   },
   {
    "id": "story6",
-   "title": "Princess Cam and the Sleepy Moon",
+   "title": "Diva Cam and the Sleepy Moon",
    "cover": "🌙",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "bedroom",
      "pose": "idle_wave",
-     "text": "The stars were twinkling over the castle. Yawn! It was almost bedtime for Princess Cam.",
+     "text": "The stars were twinkling over the Glam House. Yawn! It was almost bedtime for Diva Cam.",
      "taps": [
       [
        "🌙",
@@ -1107,7 +1107,7 @@
        80,
        16,
        "chime",
-       "Goodnight, little princess!",
+       "Goodnight, little superstar!",
        1.3,
        "spin"
       ],
@@ -1231,7 +1231,7 @@
     {
      "scene": "bedroom",
      "pose": "singing",
-     "text": "Then she sang a soft lullaby. Goodnight moon. Goodnight stars. Goodnight castle. Goodnight, everyone.",
+     "text": "Then she sang a soft lullaby. Goodnight moon. Goodnight stars. Goodnight, Glam House. Goodnight, everyone.",
      "taps": [
       [
        "🌙",
@@ -1278,14 +1278,14 @@
   },
   {
    "id": "story7",
-   "title": "Princess Cam Under the Sea",
+   "title": "Diva Cam Under the Sea",
    "cover": "🐬",
    "color": "var(--sky)",
    "pages": [
     {
      "scene": "sea",
      "pose": "idle_wave",
-     "text": "Splash! Princess Cam put on her bubble crown and swam down, down, down under the sea.",
+     "text": "Splash! Diva Cam put on her bubble helmet and swam down, down, down under the sea.",
      "taps": [
       [
        "🐬",
@@ -1293,7 +1293,7 @@
        80,
        22,
        "sparkle",
-       "Hello, Princess! Come swim with me!",
+       "Hello, Superstar! Come swim with me!",
        1.3,
        "hop"
       ],
@@ -1326,7 +1326,7 @@
        80,
        26,
        "sparkle",
-       "Thank you, Princess!",
+       "Thank you, Superstar!",
        1.2,
        "hop"
       ],
@@ -1468,14 +1468,14 @@
   },
   {
    "id": "story8",
-   "title": "Princess Cam Blasts Off to Space",
+   "title": "Diva Cam Blasts Off to Space",
    "cover": "🚀",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "space",
      "pose": "idle_wave",
-     "text": "Princess Cam climbed into her sparkly rocket. Seat belt on! Helmet on! Ready to fly to the stars!",
+     "text": "Diva Cam climbed into her sparkly rocket. Seat belt on! Helmet on! Ready to fly to the stars!",
      "taps": [
       [
        "🚀",
@@ -1647,7 +1647,7 @@
        80,
        60,
        "chime",
-       "Bye bye, Princess Cam!",
+       "Bye bye, Diva Cam!",
        1.2,
        "hop"
       ],
@@ -1694,7 +1694,7 @@
     {
      "scene": "winter",
      "pose": "idle_wave",
-     "text": "Princess Cam looked out the window. Snow! Soft, white snow was everywhere! She put on her warm coat and ran outside.",
+     "text": "Diva Cam looked out the window. Snow! Soft, white snow was everywhere! She put on her warm coat and ran outside.",
      "taps": [
       [
        "❄️",
@@ -1771,8 +1771,8 @@
      "pose": "celebrate",
      "text": {
       "if": "warm",
-      "hat": "Cam put the fuzzy hat on the snowman. He smiled a big smile! \"Thank you, Princess!\"",
-      "mittens": "Cam put the cozy mittens on the snowman. He waved hello! \"Thank you, Princess!\""
+      "hat": "Cam put the fuzzy hat on the snowman. He smiled a big smile! \"Thank you, Superstar!\"",
+      "mittens": "Cam put the cozy mittens on the snowman. He waved hello! \"Thank you, Superstar!\""
      },
      "taps": [
       [
@@ -1889,14 +1889,14 @@
   },
   {
    "id": "story10",
-   "title": "Beach Day with Princess Cam",
+   "title": "Beach Day with Diva Cam",
    "cover": "🏖️",
    "color": "var(--butter)",
    "pages": [
     {
      "scene": "beach",
      "pose": "idle_wave",
-     "text": "The sun was shining! Princess Cam put on her sun hat and walked on the warm sand. Swish, swash, went the waves.",
+     "text": "The sun was shining! Diva Cam put on her sun hat and walked on the warm sand. Swish, swash, went the waves.",
      "taps": [
       [
        "☀️",
@@ -1937,7 +1937,7 @@
         "v": "castle",
         "icon": "🏰",
         "color": "#FFE08A",
-        "say": "A tall sand castle! Fit for a princess!"
+        "say": "A tall sand castle! Fit for a superstar!"
        },
        {
         "v": "turtle",
@@ -2059,7 +2059,7 @@
        16,
        70,
        "clap",
-       "Thank you, Princess!",
+       "Thank you, Superstar!",
        1.2,
        "hop"
       ]
@@ -2075,14 +2075,14 @@
   },
   {
    "id": "story11",
-   "title": "The Royal Library Letter Mix-Up",
+   "title": "The Story Lounge Letter Mix-Up",
    "cover": "📚",
    "color": "var(--peach)",
    "pages": [
     {
      "scene": "library",
      "pose": "reading",
-     "text": "Princess Cam loved the royal library. So many books! Owl the librarian waved hello. \"Hoo hoo! Welcome, Princess!\"",
+     "text": "Diva Cam loved the Story Lounge. So many books! Owl the book helper waved hello. \"Hoo hoo! Welcome, Superstar!\"",
      "taps": [
       [
        "🦉",
@@ -2472,14 +2472,14 @@
   },
   {
    "id": "story13",
-   "title": "Princess Cam's Big Birthday Party",
+   "title": "Diva Cam's Big Birthday Party",
    "cover": "🎂",
    "color": "var(--peach)",
    "pages": [
     {
      "scene": "stage",
      "pose": "celebrate",
-     "text": "Today was a very special day. It was Kitty's birthday! Princess Cam wanted to throw the best party ever.",
+     "text": "Today was a very special day. It was Kitty's birthday! Diva Cam wanted to throw the best party ever.",
      "taps": [
       [
        "🐱",
@@ -2678,14 +2678,14 @@
   },
   {
    "id": "story14",
-   "title": "Princess Cam Plants a Garden",
+   "title": "Diva Cam Plants a Garden",
    "cover": "🌻",
    "color": "var(--mint)",
    "pages": [
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "Princess Cam found a tiny seed. \"I'm going to plant a flower!\" she said. She dug a little hole and put the seed inside.",
+     "text": "Diva Cam found a tiny seed. \"I'm going to plant a flower!\" she said. She dug a little hole and put the seed inside.",
      "taps": [
       [
        "🌱",
@@ -2873,7 +2873,7 @@
     {
      "scene": "castle",
      "pose": "idle_wave",
-     "text": "Princess Cam found a sparkly paintbrush in the castle. Whatever she painted came to life! Swish, swish, sparkle!",
+     "text": "Diva Cam found a sparkly paintbrush in the Design Studio. Whatever she painted came to life! Swish, swish, sparkle!",
      "taps": [
       [
        "🖌️",
@@ -2998,7 +2998,7 @@
        50,
        18,
        "twinkle",
-       "Thank you, Princess Cam!",
+       "Thank you, Diva Cam!",
        1.6,
        "spin"
       ],
@@ -3060,7 +3060,7 @@
        80,
        26,
        "sparkle",
-       "Hello, Princess!",
+       "Hello, Superstar!",
        1.4,
        "hop"
       ]
@@ -3083,7 +3083,7 @@
     {
      "scene": "forest",
      "pose": "idle_wave",
-     "text": "Princess Cam was walking in the forest when she heard a little voice. \"Hoo, hoo! Oh no! I can't see!\" It was Ollie the Owl.",
+     "text": "Diva Cam was walking in the forest when she heard a little voice. \"Hoo, hoo! Oh no! I can't see!\" It was Ollie the Owl.",
      "taps": [
       [
        "🦉",
@@ -3116,7 +3116,7 @@
        80,
        30,
        "hoot",
-       "Thank you, Princess!",
+       "Thank you, Superstar!",
        1.3,
        "hop"
       ]
@@ -3198,7 +3198,7 @@
     {
      "scene": "library",
      "pose": "reading",
-     "text": "\"Hoo hoo! I can see!\" Ollie laughed and laughed. \"Thank you, Princess Cam! Let's read a book together!\"",
+     "text": "\"Hoo hoo! I can see!\" Ollie laughed and laughed. \"Thank you, Diva Cam! Let's read a book together!\"",
      "taps": [
       [
        "🦉",
@@ -3237,7 +3237,7 @@
     {
      "scene": "winter",
      "pose": "idle_wave",
-     "text": "It snowed all night! Princess Cam and Pip the Penguin ran outside. \"Let's make the biggest snowball ever!\" said Pip.",
+     "text": "It snowed all night! Diva Cam and Pip the Penguin ran outside. \"Let's make the biggest snowball ever!\" said Pip.",
      "taps": [
       [
        "🐧",
@@ -3339,7 +3339,7 @@
         "v": "castle",
         "icon": "🏰",
         "color": "#A9D6F5",
-        "say": "A snow castle! Fit for a princess!"
+        "say": "A snow castle! Fit for a superstar!"
        },
        {
         "v": "penguin",
@@ -3466,7 +3466,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "Princess Cam sat with Leo. \"How do you think Benny feels?\" Leo looked at Benny. \"Sad,\" said Leo quietly.",
+     "text": "Diva Cam sat with Leo. \"How do you think Benny feels?\" Leo looked at Benny. \"Sad,\" said Leo quietly.",
      "taps": [
       [
        "🦁",
@@ -3599,7 +3599,7 @@
     {
      "scene": "castle",
      "pose": "idle_wave",
-     "text": "The friends were getting ready for a party at the castle. Ellie the Elephant helped hang the balloons and the streamers.",
+     "text": "The friends were getting ready for a party at the Glam House. Ellie the Elephant helped hang the balloons and the streamers.",
      "taps": [
       [
        "🐘",
@@ -3956,7 +3956,7 @@
     {
      "scene": "stage",
      "pose": "idle_wave",
-     "text": "Music was playing on the royal stage! Everyone was dancing. But Daisy the Duck hid behind the curtain.",
+     "text": "Music was playing on the big stage! Everyone was dancing. But Daisy the Duck hid behind the curtain.",
      "taps": [
       [
        "🐥",
@@ -3982,7 +3982,7 @@
     {
      "scene": "stage",
      "pose": "thinking",
-     "text": "\"I don't know how to dance,\" said Daisy. Princess Cam smiled. \"Dancing is just moving to the music. Any way you like!\"",
+     "text": "\"I don't know how to dance,\" said Daisy. Diva Cam smiled. \"Dancing is just moving to the music. Any way you like!\"",
      "taps": [
       [
        "🐥",
@@ -4185,15 +4185,15 @@
     {
      "scene": "bedroom",
      "pose": "hug",
-     "text": "\"It's okay to feel grumpy,\" said Princess Cam. \"Let's go to the Chill Castle, where it is calm and cozy.\"",
+     "text": "\"It's okay to feel grumpy,\" said Diva Cam. \"Let's go to the Chill Lounge, where it is calm and cozy.\"",
      "taps": [
       [
-       "🏰",
+       "🛋️",
        null,
        82,
        24,
        "chime",
-       "The Chill Castle.",
+       "The Chill Lounge.",
        1.2
       ]
      ]
@@ -4227,7 +4227,7 @@
      "text": {
       "if": "calm",
       "breathe": "Fifi breathed in slowly, like smelling a flower. Then she breathed out slowly, like blowing a bubble. In, and out.",
-      "hug": "Princess Cam gave Fifi a big, cozy hug. Squeeze! Fifi felt warm and safe."
+      "hug": "Diva Cam gave Fifi a big, cozy hug. Squeeze! Fifi felt warm and safe."
      },
      "taps": [
       [
@@ -4309,7 +4309,7 @@
     {
      "scene": "tea",
      "pose": "idle_wave",
-     "text": "One night, Princess Cam looked up at the sky. \"One little star is missing!\" she said. \"Where did it go?\"",
+     "text": "One night, Diva Cam looked up at the sky. \"One little star is missing!\" she said. \"Where did it go?\"",
      "taps": [
       [
        "🌙",
@@ -4375,7 +4375,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "The little star was sleepy and a bit scared. \"I want to go home to the sky,\" it whispered. \"We will help you!\" said Princess Cam.",
+     "text": "The little star was sleepy and a bit scared. \"I want to go home to the sky,\" it whispered. \"We will help you!\" said Diva Cam.",
      "taps": [
       [
        "⭐",
@@ -4444,7 +4444,7 @@
     {
      "scene": "bedroom",
      "pose": "sleepy",
-     "text": "The little star twinkled brighter than ever. \"Goodnight, Princess Cam!\" Goodnight, little star.",
+     "text": "The little star twinkled brighter than ever. \"Goodnight, Diva Cam!\" Goodnight, little star.",
      "taps": [
       [
        "⭐",
@@ -4516,7 +4516,7 @@
     {
      "scene": "beach",
      "pose": "thinking",
-     "text": "\"Time for a bath!\" said Princess Cam. Ellie filled her long trunk with water and sprayed it, whoosh!",
+     "text": "\"Time for a bath!\" said Diva Cam. Ellie filled her long trunk with water and sprayed it, whoosh!",
      "taps": [
       [
        "💦",

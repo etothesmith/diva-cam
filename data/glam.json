@@ -1,43 +1,43 @@
 {
  "_about": "Glam Studio (Cam): makeup on a face close-up, dress up, then a runway fashion show. face.* boxes are % of the face picture (x, y, w, h); cheeks are circles (x, y, r).",
  "face": {
-  "img": "assets/glam/face.png",
+  "img": "assets/glam/diva_face.png",
   "lips": [
-   44,
-   69.4,
-   12.5,
-   4.6
+   43.6,
+   66.4,
+   12.9,
+   4.4
   ],
   "cheeks": [
    [
-    35.5,
-    65,
-    6.5
+    36.5,
+    64.5,
+    6.3
    ],
    [
-    64,
-    65,
-    6.5
+    63.5,
+    64.5,
+    6.3
    ]
   ],
   "lids": [
    [
-    34,
-    53.4,
-    11.5,
-    3.6
+    35.2,
+    52.7,
+    10.2,
+    3.3
    ],
    [
-    55,
-    53.4,
-    11.5,
-    3.6
+    55.0,
+    52.7,
+    10.2,
+    3.3
    ]
   ],
   "glasses": [
-   27,
-   47.5,
-   46
+   28.5,
+   48.5,
+   43
   ]
  },
  "tools": [
@@ -191,9 +191,9 @@
  "lines": {
   "welcome": "Welcome to the Glam Studio! First do your makeup, then pick your outfit, then walk the runway in a fashion show!",
   "makeup": "Makeup time! Tap a makeup tool, then pick a color.",
-  "dress": "Pick your outfit for the fashion show! Choose a dress color, a pattern, and a crown.",
+  "dress": "Pick your outfit for the fashion show! Choose a color, a pattern, and a hat.",
   "showReady": "You look amazing! Are you ready for the fashion show? Tap the star!",
-  "intro": "Ladies and gentlemen, welcome to the fashion show! Here comes Princess Cam!",
+  "intro": "Ladies and gentlemen, welcome to the fashion show! Here comes Diva Cam!",
   "walk": "Walk, walk, walk down the runway!",
   "hip": "Strike a pose!",
   "kiss": "Blow a kiss to the crowd!",

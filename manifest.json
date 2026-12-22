@@ -1,7 +1,7 @@
 {
-  "name": "Princess Cam: Sing & Learn!",
-  "short_name": "Cam",
-  "description": "A gentle, ad-free singing and learning castle for little princesses.",
+  "name": "Diva Cam: Sing & Shine!",
+  "short_name": "Diva Cam",
+  "description": "A gentle, ad-free singing, learning and fashion world for little superstars.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "fullscreen",
@@ -9,7 +9,7 @@
   "background_color": "#F3E9FF",
   "theme_color": "#C9B6F2",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icons/diva-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/diva-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }

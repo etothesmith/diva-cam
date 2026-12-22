@@ -1,4 +1,4 @@
-/* MODULE 2 — SING-ALONG STAGE: "Sing with Princess Cam!"
+/* MODULE 2 — SING-ALONG STAGE: "Sing with Diva Cam!"
    Call-and-response songs (Cam sings a line, then "Your turn!"), Web Audio melodies,
    tappable instruments, and optional Mic Mode that reacts to loudness only (nothing recorded). */
 (function () {
@@ -118,7 +118,7 @@
     const lyric = $('.lyric', root), badge = $('.turn-badge', root), vis = $('.song-visual', root), hero = $('.stage-hero', root);
     const words = line.text.split(/\s+/);
     lyric.innerHTML = words.map(w => `<span class="w">${w}</span>`).join(' ');
-    badge.innerHTML = who === 'cam' ? '👑 Cam sings' : '🎤 Your turn!';
+    badge.innerHTML = who === 'cam' ? '⭐ Cam sings' : '🎤 Your turn!';
     badge.className = 'turn-badge ' + who;
     PG.setPose(hero, who === 'cam' ? 'singing' : 'thinking', { cls: 'cam-lg bob tappable' });
     $('.stage-hero', root).onclick = () => heroTap(root);

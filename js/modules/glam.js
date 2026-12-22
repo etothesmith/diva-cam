@@ -1,5 +1,5 @@
-/* MODULE — GLAM STUDIO (Princess Cam): 1 makeup on a face close-up, 2 dress up, 3 a runway fashion show.
-   Content: data/glam.json. Art: assets/glam/ (face, makeup items), assets/cam/cam_walk1-3/hip/kiss/twirl.png
+/* MODULE — GLAM STUDIO (Diva Cam): 1 makeup on a face close-up, 2 dress up, 3 a runway fashion show.
+   Content: data/glam.json. Art: assets/glam/ (face, makeup items), assets/cam/diva_walk1-3/hip/kiss/twirl.png
    (dress color, pattern and crown are layered on by PG.char), assets/scenes/runway.jpg.
    Makeup is drawn on a canvas over the face and kept in the store, so it shows again in the fashion photo. */
 (function () {
@@ -39,7 +39,7 @@
   };
 
   /* ================= 1. MAKEUP ================= */
-  function faceSVG() { return `<img class="glam-face-img" src="${(G.face || {}).img}" alt="Princess Cam" draggable="false">`; }
+  function faceSVG() { return `<img class="glam-face-img" src="${(G.face || {}).img}" alt="Diva Cam" draggable="false">`; }
   function drawLook(cv, g) {
     const c = cv.getContext('2d'), W = cv.width, H = cv.height, F = G.face || {};
     const P = (x, y) => [x / 100 * W, y / 100 * H];
@@ -140,7 +140,7 @@
       <div class="glam-model">${PG.char('hip', { cls: 'cam-lg' })}</div>
       <div class="glam-row" data-r="dress">${DRESS.map(d => `<button class="glam-swatch big" data-v="${d}" style="--c:${SW[d] || '#C9B6F2'}" aria-label="${d} dress"></button>`).join('')}</div>
       <div class="glam-row" data-r="pattern">${(PG.PATTERNS || []).map(p => `<button class="glam-pat pat-${p}" data-v="${p}" aria-label="${p}">${p === 'none' ? '⚪' : ''}</button>`).join('')}</div>
-      <div class="glam-row" data-r="crown">${(PG.CROWNS || []).map(k => { const c = (PG.CROWN_DATA || []).find(x => x.k === k) || {}; return `<button class="glam-crown" data-v="${k}" aria-label="${k}">${PG.CROWN_ART[k] ? `<img src="assets/crowns/${k}.png" alt="" onerror="this.replaceWith(document.createTextNode('👑'))">` : (c.icon || '👑')}</button>`; }).join('')}</div>
+      <div class="glam-row" data-r="crown">${(PG.CROWNS || []).map(k => { const c = (PG.CROWN_DATA || []).find(x => x.k === k) || {}; return `<button class="glam-crown" data-v="${k}" aria-label="${k}">${PG.CROWN_ART[k] ? `<img src="assets/crowns/${k}.png" alt="" onerror="this.replaceWith(document.createTextNode('👒'))">` : (c.icon || '👒')}</button>`; }).join('')}</div>
     </div>`;
     const sel = () => { $$('.glam-row', root).forEach(r => $$('button', r).forEach(b => b.classList.toggle('on', o[r.dataset.r] === b.dataset.v || (!o[r.dataset.r] && b.dataset.v === 'none')))); };
     const refresh = () => { $('.glam-model', root).innerHTML = PG.char('hip', { cls: 'cam-lg pop-in' }); sel(); PG.store.save(); };
@@ -159,7 +159,7 @@
     root.setAttribute('style', PG.sceneBg('runway') || PG.sceneBg('stage'));
     const frames = ['walk1', 'walk2', 'walk3', 'walk2'];
     root.innerHTML = `<div class="runway">
-      <div class="rw-model">${['walk1', 'walk2', 'walk3', 'hip', 'kiss', 'twirl'].map(p => `<div class="rw-f" data-p="${p}">${PG.char(p, { cls: 'cam-lg' })}</div>`).join('')}</div>
+      <div class="rw-model">${['walk1', 'walk2', 'walk3', 'hip', 'kiss', 'twirl', 'point', 'shades'].map(p => `<div class="rw-f" data-p="${p}">${PG.char(p, { cls: 'cam-lg' })}</div>`).join('')}</div>
       <div class="rw-flash"></div><div class="rw-say"></div></div>`;
     const model = $('.rw-model', root), flash = $('.rw-flash', root), cap = $('.rw-say', root);
     const showF = p => $$('.rw-f', root).forEach(f => f.classList.toggle('on', f.dataset.p === p));
@@ -186,7 +186,7 @@
       showF(p); if (p === 'twirl') model.classList.add('spin'); flashes(4); PG.burst(model, 12);
       await line(k); await wait(900); if (!alive) return;
     }
-    model.classList.remove('spin'); showF('hip');
+    model.classList.remove('spin'); showF('shades');
     for (let i = 0; i < 6; i++) setTimeout(() => A.clap ? A.clap() : A.chime(), i * 180);
     PG.burst(model, 30, ['🎉', '✨', '💖', '⭐']); flashes(6);
     await line('cheer'); await wait(600); if (!alive) return;
@@ -201,7 +201,7 @@
     const g = look();
     const card = document.createElement('div'); card.className = 'glam-photo pop-in';
     card.innerHTML = `<div class="gp-frame"><div class="gp-face"><img src="${(G.face || {}).img}" alt=""><canvas width="720" height="720"></canvas><div class="glam-gems"></div>
-      ${g.glasses ? `<img class="glam-glasses" src="assets/glam/glasses.png" alt="" style="${glassStyle()}">` : ''}</div><div class="gp-model">${PG.char('kiss', { cls: 'cam-sm' })}</div></div><b>⭐ Superstar! ⭐</b>`;
+      ${g.glasses ? `<img class="glam-glasses" src="assets/glam/glasses.png" alt="" style="${glassStyle()}">` : ''}</div><div class="gp-model">${PG.char('point', { cls: 'cam-sm' })}</div></div><b>⭐ Superstar! ⭐</b>`;
     $('.runway', root).appendChild(card);
     const cv = $('canvas', card);
     if (g.paint && !drawLook._paint) { const im = new Image(); im._src = g.paint; im.src = g.paint; await new Promise(r => { im.onload = r; im.onerror = r; }); drawLook._paint = im; }

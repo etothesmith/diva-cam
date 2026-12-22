@@ -28,12 +28,12 @@
     drum: '🥁', trumpet: '🎺', flag: '🚩', clap: '👏', hand_five: '🖐️', balloon: '🎈', confetti: '🎊', marcher: '🎖️',
     microphone: '🎤', block_a: '🅰️', block_b: '🅱️', block_c: '©️', disco: '🪩', headphones: '🎧', sparkle_clap: '👏', record: '💿',
     apple: '🍎', bear: '🐻', cat: '🐱', dog: '🐶', egg: '🥚', fish: '🐟', goat: '🐐', hat: '🎩', igloo: '🛖', jam: '🍓', kite: '🪁', lion: '🦁',
-    boot: '🥾', barn: '🏡', sun: '☀️', sound_wave: '〰️', flower: '🌸', crown: '👑', cape: '🦸', rainbow: '🌈', trophy: '🏆', lightbulb: '💡', hug: '🤗',
+    boot: '🥾', barn: '🏡', sun: '☀️', sound_wave: '〰️', flower: '🌸', crown: '⭐', cape: '🦸', rainbow: '🌈', trophy: '🏆', lightbulb: '💡', hug: '🤗',
     soccer: '⚽', basketball: '🏀', baseball: '⚾', sneaker: '👟', goggles: '🥽', whistle: '📯', foam_finger: '☝️', high_five: '🙌',
     play: '▶️', pause: '⏸️', replay: '🔁', next: '⏭️', mic: '🎤', home: '🎶'
   };
   // existing app props that make nicer fallbacks than emoji
-  const PROPS = { star: 'star', heart: 'heart', crown: 'crown', rainbow: 'rainbow', microphone: 'microphone', mic: 'microphone', note: 'note', drum: 'drum', fish: 'fish', flower: 'flower' };
+  const PROPS = { star: 'star', heart: 'heart', crown: 'star', rainbow: 'rainbow', microphone: 'microphone', mic: 'microphone', note: 'note', drum: 'drum', fish: 'fish', flower: 'flower' };
   // smiling SVG shapes for the Shapes song (used until Gemini art arrives)
   const SHAPE_SVG = {
     circle: '<circle cx="50" cy="52" r="40" fill="#A9D6F5"/>',
@@ -413,7 +413,7 @@
     P.el.notes.appendChild(s); setTimeout(() => s.remove(), 2600);
   }
 
-  const BADGE = { leader: ['👑 Listen!', 'singing'], kids: ['🎤 Your turn! Sing!', 'dancing'], all: ['🎶 Sing together!', 'celebrate'] };
+  const BADGE = { leader: ['⭐ Listen!', 'singing'], kids: ['🎤 Your turn! Sing!', 'dancing'], all: ['🎶 Sing together!', 'celebrate'] };
   function showLine(P, i, silent) {
     if (i === P.idx && !silent) return;
     P.idx = i;

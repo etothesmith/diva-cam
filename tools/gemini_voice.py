@@ -87,6 +87,7 @@ def main():
     ap.add_argument('--pitch', type=float, default=1.06)
     ap.add_argument('--model', default='auto')
     ap.add_argument('--group', default='all', help='only lines in this group, e.g. Stories')
+    ap.add_argument('--not-in', dest='not_in', default='', help='skip lines another app also speaks: path to its lines.json (those clips get copied instead)')
     ap.add_argument('--containing', default='', help='only lines with this word, e.g. Cam (the rest are shared with Princess Genesis)')
     ap.add_argument('--limit', type=int, default=0, help='stop after this many new clips (0 = no limit)')
     ap.add_argument('--max-minutes', type=float, default=0, help='stop cleanly (and save) after this many minutes')
@@ -117,7 +118,8 @@ def main():
     idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {'keys': []}
     if a.force or idx.get('voice') not in (None, a.voice): idx['keys'] = []
     have = set(idx['keys'])
-    todo = [l for l in lines if (a.group == 'all' or l['g'] == a.group) and l['k'] not in have
+    shared = {l['k'] for l in json.load(open(a.not_in))['lines']} if a.not_in else set()
+    todo = [l for l in lines if (a.group == 'all' or l['g'] == a.group) and l['k'] not in have and l['k'] not in shared
             and (not a.containing or re.search(rf'\b{re.escape(a.containing)}\b', l['t']))]
     # most-heard lines first: home screen + button tour, then stories, then the games
     ORDER = ['Home & rewards', 'Stories', 'Letters', 'Counting & sorting', 'Studio & coloring', 'Songs']
