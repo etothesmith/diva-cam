@@ -1,6 +1,6 @@
 # Diva Cam: Sing & Shine!
 
-Play: https://etothesmith.github.io/princess-cam/
+Play: https://etothesmith.github.io/diva-cam/
 
 Sister app of Princess Genesis. Saves, stickers and offline files are kept separate, so both can live on one device.
 
@@ -70,4 +70,4 @@ After editing, run `node tools/build_voice_lines.js` so new lines show up in Voi
 The "Gemini narrator voice" workflow copies the clips both apps share from princess-genesis every day, then makes the lines only Diva Cam says with this repo's `GEMINI_API_KEY` secret. Lines without a clip use the device voice.
 
 ## Diva Cam's world
-Cam is a little fashion superstar, not a princess. Her home is the Glam House: Story Lounge, Counting Closet, Design Studio, Coloring Studio, Chill Lounge, Glam Studio. Instead of crowns she has star sunglasses and hats (`assets/crowns/hat_*.png`). Her poses are `assets/cam/diva_*.png` and the home screen plays them as a short strut loop (`PG.liveModel` in `js/cam.js`). Saved data and the web address keep their old names on purpose, so nobody loses progress.
+Cam is a little fashion superstar, not a princess. Her home is the Glam House: Story Lounge, Counting Closet, Design Studio, Coloring Studio, Chill Lounge, Glam Studio. Instead of crowns she has star sunglasses and hats (`assets/crowns/hat_*.png`). Her poses are `assets/cam/diva_*.png` and the home screen plays them as a short strut loop (`PG.liveModel` in `js/cam.js`). Saved data keeps its old name (princessCam.v1) on purpose, so nobody loses progress. The app moved from /princess-cam/ to /diva-cam/ on Dec 22, 2026.
