@@ -1,9 +1,11 @@
 # GEMINI_ASSET_SCRIPT.md: what to ask Gemini for next
 
-**Status:** Princess Cam currently uses the shared princess drawing with Cam's purple bows added. The prompts just below replace it with art drawn from Cam's own photo. Props, scenes and coloring pages are all done.
+**Status (Dec 21, 2026):** all 9 Princess Cam poses, the title picture, the icon and her coloring page are made from her own Gemini art and in the app. Use the prompts below only to add or redo something.
+
+Best results: attach `assets/cam/cam_idle_wave.png` and ask for "this exact same princess".
 
 **How to use it**
-1. Start a Gemini chat. Attach Cam's photo, plus `assets/cam/cam_idle_wave.png` as the style example.
+1. Start a Gemini chat. Attach `assets/cam/cam_idle_wave.png` as the character and style example.
 2. Paste the **Style anchor**, then one prompt at a time.
 3. Send the results back to Claude, sheets and all. Claude cuts them out, removes the magenta, builds the dress-color layers, names the files and pushes them live. You don't have to crop or rename anything.
 
@@ -11,7 +13,7 @@
 
 ## Style anchor (paste this first in every chat)
 
-> Draw a storybook cartoon princess based on the little girl in the attached photo: same face shape, bright eyes, big joyful smile, deep brown skin tone and natural coily dark hair in puffs, with a big purple ribbon bow, small sparkly earrings, a small gold tiara, and a lavender princess dress with white trim and gold shoes. Match the art style and body proportions of the attached cartoon exactly, but the face and hair should be hers. Soft 2D storybook cartoon style, clean dark outlines, flat pastel colors with one soft shade tone, gentle and calm, nothing scary. Palette: lavender #C9B6F2, sky blue #A9D6F5, butter yellow #FFE08A, mint #B6EBD3, peach #FFC9A8, soft pink #F9C6D8, gold #F7D774. Never put any text, letters, numbers, logos or watermarks in the image.
+> Draw this exact same storybook cartoon princess: same face, bright eyes, big joyful smile, deep brown skin tone, coily dark hair in one big puff on top and a small puff at the back, with a big purple ribbon bow, small sparkly earrings, a small gold tiara, and a lavender princess dress with white trim and gold shoes. Match the art style and body proportions of the attached cartoon exactly. Soft 2D storybook cartoon style, clean dark outlines, flat pastel colors with one soft shade tone, gentle and calm, nothing scary. Palette: lavender #C9B6F2, sky blue #A9D6F5, butter yellow #FFE08A, mint #B6EBD3, peach #FFC9A8, soft pink #F9C6D8, gold #F7D774. Never put any text, letters, numbers, logos or watermarks in the image.
 
 ## Prompt A: Princess Cam, main poses (one sheet)
 
