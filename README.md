@@ -71,3 +71,10 @@ The "Gemini narrator voice" workflow copies the clips both apps share from princ
 
 ## Diva Cam's world
 Cam is a little fashion superstar, not a princess. Her home is the Glam House: Story Lounge, Counting Closet, Design Studio, Coloring Studio, Chill Lounge, Glam Studio. Instead of crowns she has star sunglasses and hats (`assets/crowns/hat_*.png`). Her poses are `assets/cam/diva_*.png` and the home screen plays them as a short strut loop (`PG.liveModel` in `js/cam.js`). Saved data keeps its old name (princessCam.v1) on purpose, so nobody loses progress. The app moved from /princess-cam/ to /diva-cam/ on Dec 22, 2026.
+
+## Letters, words, numbers and sprites
+
+- `js/modules/learn.js` + `data/learn.json`: Word Cards, Big & Little, Letter Hunt, Letter Train, Rhyme Time, Read It, Number Board (to 100), Count to 20, More or Less, Add & Take Away, Missing Number. Add words in the JSON file.
+- `js/sprites.js`: character animation. A trick is a list of `[pose, milliseconds]`; frames live with the other poses.
+- `js/looks.js`: wings, sparkle trails and scene weather.
+- `data/games.json` `decor`: things to place in a room. `anim` can be sway, float, glow, rock, spin or breathe.

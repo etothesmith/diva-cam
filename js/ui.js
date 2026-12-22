@@ -114,12 +114,12 @@
     const ov = document.createElement('div'); ov.className = 'overlay celebrate-overlay';
     ov.innerHTML = `
       <div class="celebrate-card pop-in">
-        ${PG.char(Math.random() < .5 && PG.assetOk['cam.jump'] ? 'jump' : 'celebrate', { cls: 'cam-lg bounce' })}
+        <div class="cele-hero">${PG.char('celebrate', { cls: 'cam-lg' })}</div>
         ${s ? `<div class="reward-sticker spin-in">${PG.prop(s.prop || s.id, s.e)}</div>` : '<div class="reward-sticker spin-in">🌟</div>'}
         <button class="big-btn btn-go" aria-label="Yay! Keep playing">🏠</button>
       </div>`;
     document.body.appendChild(ov);
-    UI.confetti(); PG.audio.fanfare();
+    UI.confetti(); PG.audio.fanfare(); if (PG.spr) (async () => { const h = $('.cele-hero', ov); while (h && h.isConnected && await PG.spr.play(h, PG.ui.shuffle(['jump', 'clap', 'twirl', 'dance']))) await UI.wait(500); })();
     const opener = line || 'Hooray! You did it, Diva Cam!';
     const prize = s ? `You earned ${s.name} sticker!` : 'You are a superstar!';
     PG.app.setInstruction(prize + ' Tap the house to keep playing!', 'celebrate_generic');

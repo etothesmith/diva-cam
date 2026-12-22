@@ -59,6 +59,19 @@
   "stage:songs": "Sing-along songs! Songs with music and pictures.",
   "glam:makeup": "Makeup! Put on lipstick, blush, eye shadow, glitter, and sparkly gems.",
   "glam:dress": "Dress up! Pick a color, a pattern, and a hat for the fashion show.",
-  "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!"
+  "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!",
+  "abc:learn_cards": "Word cards! Tap a picture to hear its name.",
+  "abc:learn_bigsmall": "Big and little! Match the big letter with the little letter.",
+  "abc:learn_hunt": "Letter hunt! Find all the letters that are the same.",
+  "abc:learn_train": "Letter train! Find the letter that is missing.",
+  "abc:learn_rhyme": "Rhyme time! Find words that sound the same at the end.",
+  "abc:learn_read": "Read it! Look at the word, and find the picture.",
+  "count:learn_board": "Number board! Count all the way to one hundred.",
+  "count:learn_teens": "Count to twenty! Count big groups of things.",
+  "count:learn_more": "More or less! Find which one has more.",
+  "count:learn_add": "Add and take away! Put things together and count them.",
+  "count:learn_missing": "Missing number! Find the number that is hiding.",
+  "glam:nails": "Nail salon! Paint each nail a pretty color.",
+  "glam:photo": "Photo shoot! Pick a pose and take a picture."
  }
 }

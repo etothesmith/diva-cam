@@ -16,6 +16,16 @@ window.PG = window.PG || {};
 PG.assetManifest = {
   // Character poses — assets/cam/
   cam: {
+    // animation frames (js/sprites.js)
+    clap1: 'assets/cam/diva_clap1.webp',
+    clap2: 'assets/cam/diva_clap2.webp',
+    twirl_back: 'assets/cam/diva_twirl_back.webp',
+    dance_l: 'assets/cam/diva_dance_l.webp',
+    dance_r: 'assets/cam/diva_dance_r.webp',
+    sit: 'assets/cam/diva_sit.webp',
+    peace: 'assets/cam/diva_peace.webp',
+    blink: 'assets/cam/diva_blink.webp',
+
     idle_wave:  'assets/cam/diva_idle_wave.png',
     singing:    'assets/cam/diva_singing.png',
     celebrate:  'assets/cam/diva_celebrate.png',
