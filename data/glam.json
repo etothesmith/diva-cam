@@ -1,0 +1,204 @@
+{
+ "_about": "Glam Studio (Cam): makeup on a face close-up, dress up, then a runway fashion show. face.* boxes are % of the face picture (x, y, w, h); cheeks are circles (x, y, r).",
+ "face": {
+  "img": "assets/glam/face.png",
+  "lips": [
+   44,
+   69.4,
+   12.5,
+   4.6
+  ],
+  "cheeks": [
+   [
+    35.5,
+    65,
+    6.5
+   ],
+   [
+    64,
+    65,
+    6.5
+   ]
+  ],
+  "lids": [
+   [
+    34,
+    53.4,
+    11.5,
+    3.6
+   ],
+   [
+    55,
+    53.4,
+    11.5,
+    3.6
+   ]
+  ],
+  "glasses": [
+   27,
+   47.5,
+   46
+  ]
+ },
+ "tools": [
+  {
+   "k": "lip",
+   "item": "lipstick",
+   "e": "💄",
+   "name": "Lipstick",
+   "say": "Lipstick! Pick a color.",
+   "colors": [
+    [
+     "rose",
+     "#C95C74"
+    ],
+    [
+     "coral",
+     "#EE7B62"
+    ],
+    [
+     "berry",
+     "#9C3F72"
+    ],
+    [
+     "plum",
+     "#7C4F9E"
+    ],
+    [
+     "peach",
+     "#F1A07E"
+    ]
+   ]
+  },
+  {
+   "k": "blush",
+   "item": "blush",
+   "e": "🌸",
+   "name": "Blush",
+   "say": "Rosy cheeks! Pick a blush color.",
+   "colors": [
+    [
+     "pink",
+     "#F49AB0"
+    ],
+    [
+     "peach",
+     "#F5A982"
+    ],
+    [
+     "lilac",
+     "#D3A2EA"
+    ]
+   ]
+  },
+  {
+   "k": "shadow",
+   "item": "palette",
+   "e": "🎨",
+   "name": "Eye Shadow",
+   "say": "Eye shadow! Pick a sparkly color.",
+   "colors": [
+    [
+     "lavender",
+     "#B597E8"
+    ],
+    [
+     "sky",
+     "#86BFEF"
+    ],
+    [
+     "gold",
+     "#E5BD52"
+    ],
+    [
+     "mint",
+     "#86D9BC"
+    ]
+   ]
+  },
+  {
+   "k": "paint",
+   "item": "brush",
+   "e": "🖌️",
+   "name": "Face Paint",
+   "say": "Face paint! Draw on your face with your finger.",
+   "colors": [
+    [
+     "purple",
+     "#A77BE0"
+    ],
+    [
+     "blue",
+     "#6FB3EE"
+    ],
+    [
+     "pink",
+     "#F29BBF"
+    ],
+    [
+     "gold",
+     "#EBC04D"
+    ],
+    [
+     "white",
+     "#FFFFFF"
+    ]
+   ]
+  },
+  {
+   "k": "glitter",
+   "item": "wand",
+   "e": "✨",
+   "name": "Glitter",
+   "say": "Magic glitter! Tap your face to add sparkles."
+  },
+  {
+   "k": "gem",
+   "item": "gem",
+   "e": "💜",
+   "name": "Face Gems",
+   "say": "Face gems! Tap where you want a gem."
+  },
+  {
+   "k": "glasses",
+   "item": "glasses",
+   "e": "🕶️",
+   "name": "Sunglasses",
+   "say": "Cool heart sunglasses!"
+  },
+  {
+   "k": "mirror",
+   "item": "mirror",
+   "e": "🪞",
+   "name": "Mirror",
+   "say": "Look in the mirror. You look beautiful!"
+  },
+  {
+   "k": "surprise",
+   "item": "polish",
+   "e": "💅",
+   "name": "Surprise!",
+   "say": "Surprise makeover! Ta-da!"
+  },
+  {
+   "k": "wash",
+   "item": null,
+   "e": "🫧",
+   "name": "Wash",
+   "say": "Splish, splash! A clean face."
+  }
+ ],
+ "lines": {
+  "welcome": "Welcome to the Glam Studio! First do your makeup, then pick your outfit, then walk the runway in a fashion show!",
+  "makeup": "Makeup time! Tap a makeup tool, then pick a color.",
+  "dress": "Pick your outfit for the fashion show! Choose a dress color, a pattern, and a crown.",
+  "showReady": "You look amazing! Are you ready for the fashion show? Tap the star!",
+  "intro": "Ladies and gentlemen, welcome to the fashion show! Here comes Princess Cam!",
+  "walk": "Walk, walk, walk down the runway!",
+  "hip": "Strike a pose!",
+  "kiss": "Blow a kiss to the crowd!",
+  "twirl": "And twirl!",
+  "cheer": "Everyone is cheering! What a superstar!",
+  "photo": "Say cheese! Here is your fashion photo!"
+ }
+}

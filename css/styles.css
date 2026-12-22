@@ -791,3 +791,53 @@ body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-in
 .guide-no { background: #F06A6A; box-shadow: 0 8px 0 #B84848 !important; }
 .guide-btns .nudge { animation: guideNudge 1s ease-in-out 3; }
 @keyframes guideNudge { 0%,100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+
+/* ---------- GLAM STUDIO (makeup, dress up, fashion show) ---------- */
+.glam-steps .sub-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.glam-steps .sub-btn span img { width: 70%; max-height: 90px; object-fit: contain; }
+.glam-steps .sub-btn > small { position: static; display: block; font-size: clamp(14px, 3.6vw, 18px); font-weight: 900; color: #3B2F63; }
+.glam { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; height: 100%; padding: 6px 10px 96px; }
+.glam-mirror { padding: 12px; border-radius: 50%; background: radial-gradient(circle, #FFF6D6, #F2C96B); box-shadow: 0 0 0 6px #fff, 0 10px 0 rgba(0,0,0,.15); }
+.glam-face { position: relative; width: min(74vw, 42vh, 380px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: #F6E8FF; touch-action: none; }
+.glam-face-img, .glam-cv, .gp-face img, .gp-face canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.glam-cv { pointer-events: none; }
+.glam-gems { position: absolute; inset: 0; pointer-events: none; }
+.glam-gem { position: absolute; transform: translate(-50%, -50%); font-size: clamp(18px, 5vw, 28px); }
+.glam-gem img { width: clamp(22px, 6vw, 34px); }
+.glam-glasses { position: absolute; left: 20%; top: 40%; width: 60%; pointer-events: none; }
+.glam-face.admire { animation: admire 1.2s ease-in-out; }
+@keyframes admire { 30% { transform: scale(1.06) rotate(-3deg); } 60% { transform: scale(1.06) rotate(3deg); } }
+.glam-colors, .glam-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; min-height: 56px; }
+.glam-row { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; width: 100%; max-width: 560px; padding: 6px 4px; flex: none; scrollbar-width: none; }
+.glam-row > button { flex: none; }
+.glam-swatch { width: 56px; height: 56px; border-radius: 50%; background: var(--c); border: 4px solid #fff; box-shadow: 0 4px 0 rgba(0,0,0,.18); }
+.glam-swatch.big { width: 62px; height: 62px; }
+.glam-swatch.on, .glam-pat.on, .glam-crown.on, .glam-tool.on { outline: 5px solid var(--gold, #F7D774); outline-offset: 2px; transform: scale(1.08); }
+.glam-tools { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 560px; }
+.glam-tool { aspect-ratio: 1; border-radius: 22px; border: 4px solid #fff; background: rgba(255,255,255,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 34px; padding: 4px; box-shadow: 0 5px 0 rgba(0,0,0,.14); }
+.glam-tool img { width: 78%; max-height: 62%; object-fit: contain; }
+.glam-tool small { font-size: 11px; font-weight: 800; color: #3B2F63; line-height: 1.05; }
+.glam-next { position: absolute; right: 12px; bottom: 14px; min-width: 150px; min-height: 76px; border-radius: 38px; border: 5px solid #fff; background: #43B864; color: #fff; display: flex; align-items: center; gap: 8px; padding: 0 18px; font-size: 20px; box-shadow: 0 7px 0 #2E8A48; }
+.glam-next span { font-size: 34px; }
+.glam-dress .glam-model { flex: 1; min-height: 0; display: flex; align-items: flex-end; justify-content: center; }
+.glam-dress .glam-model .cam-lg { width: min(56vw, 30vh, 260px); }
+.glam-pat { width: 56px; height: 56px; border-radius: 16px; border: 4px solid #fff; background-color: #C9B6F2; font-size: 26px; box-shadow: 0 4px 0 rgba(0,0,0,.18); }
+.glam-crown { width: 60px; height: 60px; border-radius: 16px; border: 4px solid #fff; background: rgba(255,255,255,.9); font-size: 30px; display: grid; place-items: center; }
+.glam-crown img { width: 88%; }
+.runway { position: relative; height: 100%; overflow: hidden; }
+.rw-model { --t: 0; position: absolute; left: 50%; bottom: calc(46% - var(--t) * 42%); height: 62%; aspect-ratio: 4 / 5; transform-origin: 50% 100%; transform: translateX(-50%) scale(calc(.32 + var(--t) * .68)); }
+.rw-model .rw-f { position: absolute; inset: 0; display: none; }
+.rw-model .rw-f.on { display: flex; align-items: flex-end; justify-content: center; }
+.rw-model .cam-lg { width: 100%; max-height: none; }
+.rw-model.spin .rw-f.on { animation: aTwirl 1.2s ease-in-out 1; }
+.rw-flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+.rw-flash.go { animation: rwFlash .25s ease-out; }
+@keyframes rwFlash { 0% { opacity: .75; } 100% { opacity: 0; } }
+.rw-say { position: absolute; left: 0; right: 0; margin: 0 auto; top: 12px; width: min(90vw, 480px); background: rgba(255,255,255,.94); border: 4px solid #F7D774; border-radius: 24px; padding: 10px 16px; text-align: center; font-size: 21px; font-weight: 800; color: #3B2F63; }
+.rw-say.pop { animation: woPop .45s ease-out; }
+.glam-photo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: rgba(40,24,80,.45); }
+.gp-frame { position: relative; background: #fff; padding: 16px 16px 60px; border-radius: 10px; transform: rotate(-3deg); box-shadow: 0 14px 30px rgba(0,0,0,.3); }
+.gp-face { position: relative; width: min(64vw, 36vh, 320px); aspect-ratio: 1; overflow: hidden; border-radius: 6px; }
+.gp-model { position: absolute; right: -34px; bottom: -14px; width: 42%; }
+.gp-model .cam-sm { width: 100%; }
+.glam-photo > b { font-size: 30px; color: #fff; text-shadow: 0 3px 0 #8A5CC9; }

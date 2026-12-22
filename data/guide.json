@@ -25,7 +25,8 @@
   "color": "Coloring! You can color beautiful pictures with magic crayons.",
   "village": "The Friends Village! You can play games with our animal friends.",
   "workout": "Move and Groove! We dance, jump, and do fun moves to music.",
-  "chill": "The Chill Castle! A calm, cozy place with soft lights and gentle sounds."
+  "chill": "The Chill Castle! A calm, cozy place with soft lights and gentle sounds.",
+  "glam": "The Glam Studio! Do your makeup, pick your outfit, and walk the runway in a fashion show."
  },
  "acts": {
   "abc:sounds": "Letter sounds! Listen to a sound, and find the letter that makes it.",
@@ -55,6 +56,9 @@
   "chill:rain": "Rain! Touch the sky to make it rain.",
   "chill:switches": "Light switches! Flip switches and press buttons.",
   "chill:breathe": "Breathe! We breathe in and out slowly together.",
-  "stage:songs": "Sing-along songs! Songs with music and pictures."
+  "stage:songs": "Sing-along songs! Songs with music and pictures.",
+  "glam:makeup": "Makeup! Put on lipstick, blush, eye shadow, glitter, and sparkly gems.",
+  "glam:dress": "Dress up! Pick a dress color, a pattern, and a crown for the fashion show.",
+  "glam:show": "The fashion show! Walk down the runway, strike a pose, and everyone cheers!"
  }
 }

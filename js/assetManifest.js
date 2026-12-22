@@ -25,11 +25,19 @@ PG.assetManifest = {
     idle_loop:  'assets/cam/cam_idle_loop.gif',  // optional animated home clip
     sleepy:     'assets/cam/cam_sleepy.png',     // bedtime story (falls back to reading)
     detective:  'assets/cam/cam_detective.png',  // crown hunt story (falls back to thinking)
-    hug:        'assets/cam/cam_hug.png'         // friendship moments (falls back to celebrate)
+    hug:        'assets/cam/cam_hug.png',        // friendship moments (falls back to celebrate)
+    // Glam Studio fashion show (runway walk cycle + model poses)
+    walk1:      'assets/cam/cam_walk1.png',
+    walk2:      'assets/cam/cam_walk2.png',
+    walk3:      'assets/cam/cam_walk3.png',
+    hip:        'assets/cam/cam_hip.png',
+    kiss:       'assets/cam/cam_kiss.png',
+    twirl:      'assets/cam/cam_twirl.png'
   },
 
   // Backgrounds — assets/scenes/  (used as CSS cover backgrounds)
   scenes: {
+    runway:     'assets/scenes/runway.jpg',
     castle_hub:  'assets/scenes/castle_hub.jpg',
     garden:      'assets/scenes/enchanted_garden.jpg',
     stage:       'assets/scenes/starlight_stage.jpg',

@@ -20,7 +20,8 @@
     { id: 'color', prop: 'rainbow', subProp: 'flower', icon: '🖍️', sub: '🌈', label: 'Coloring', color: 'var(--pink)', say: "The Coloring Castle! Let's color a picture!" },
     { id: 'village', prop: 'f_fifi', subProp: 'f_pip', icon: '🦊', sub: '🐧', label: 'Friends Village', color: 'var(--mint)', say: "The Friends Village! Let's go play with our animal friends!" },
     { id: 'workout', prop: null, subProp: null, icon: '🤸', sub: '🎵', label: 'Move & Groove', color: 'var(--peach)', say: "Move and Groove! Let's dance and move our bodies!" },
-    { id: 'chill', prop: null, subProp: null, icon: '🫧', sub: '🌙', label: 'Chill Castle', color: 'var(--lav)', say: "The Chill Castle! A calm and cozy place." }
+    { id: 'chill', prop: null, subProp: null, icon: '🫧', sub: '🌙', label: 'Chill Castle', color: 'var(--lav)', say: "The Chill Castle! A calm and cozy place." },
+    { id: 'glam', prop: null, subProp: null, icon: '💄', sub: '👗', label: 'Glam Studio', color: 'var(--pink)', say: "The Glam Studio! Makeup, outfits, and a fashion show!", wide: true }
   ];
 
   app.go = function (name, params = {}) {
@@ -102,6 +103,7 @@
     { sel: '.world-btn[data-w=color]', id: 'tour_color', say: "Coloring! Tap here to color beautiful pictures." },
     { sel: '.world-btn[data-w=village]', id: 'tour_village', say: "Friends Village! Tap here to play games with our animal friends." },
     { sel: '.world-btn[data-w=workout]', id: 'tour_workout', say: "Move and Groove! Tap here to dance, jump, and do fun moves to music." },
+    { sel: '.world-btn[data-w=glam]', id: 'tour_glam', say: "The Glam Studio! Tap here to do your makeup, pick an outfit, and walk the runway in a fashion show." },
     { sel: '.world-btn[data-w=chill]', id: 'tour_chill', say: "Chill Castle! Tap here when you want to feel calm, with soft lights and gentle sounds." },
     { sel: '.hub-pet', id: 'tour_pet', say: "This is your pet! Tap here to feed, hug, and play with your pet every day.",
       noPet: { id: 'tour_pet_new', say: "There is a surprise in this basket! Tap here to meet your very own pet." } },

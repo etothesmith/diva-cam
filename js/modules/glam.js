@@ -1,0 +1,216 @@
+/* MODULE — GLAM STUDIO (Princess Cam): 1 makeup on a face close-up, 2 dress up, 3 a runway fashion show.
+   Content: data/glam.json. Art: assets/glam/ (face, makeup items), assets/cam/cam_walk1-3/hip/kiss/twirl.png
+   (dress color, pattern and crown are layered on by PG.char), assets/scenes/runway.jpg.
+   Makeup is drawn on a canvas over the face and kept in the store, so it shows again in the fashion photo. */
+(function () {
+  const { $, $$, wait, pick } = PG.ui;
+  const A = PG.audio;
+  const G = PG.content.map('glam');
+  let alive = true, music = null;
+  const L = k => (G.lines || {})[k] || '';
+  const say = (k, opts) => A.say(L(k), { id: 'glam_' + k, ...opts });
+  const look = () => { const s = PG.store.get(); s.glam = s.glam || { lip: null, blush: null, shadow: null, glitter: [], gems: [], glasses: false, paint: null }; return s.glam; };
+  const glassStyle = () => { const [x, y, w] = (G.face || {}).glasses || [27, 47.5, 46]; return `left:${x}%;top:${y}%;width:${w}%`; };
+  const itemArt = (k, e) => k ? `<img src="assets/glam/${k}.png" alt="" draggable="false" onerror="this.replaceWith(document.createTextNode('${e}'))">` : e;
+
+  PG.modules.glam = {
+    render(root) { alive = true; menu(root); },
+    leave() { alive = false; stopMusic(); }
+  };
+  function stopMusic() { if (music) { music.pause(); music.src = ''; music = null; } }
+
+  function menu(root) {
+    stopMusic();
+    root.setAttribute('style', PG.sceneBg('runway') || PG.sceneBg('stage'));
+    root.classList.add('scene-glam');
+    root.innerHTML = `<div class="sub-menu">
+      <div class="sub-hero">${PG.char('hip', { cls: 'cam-lg bob' })}</div>
+      <div class="sub-grid glam-steps">
+        <button class="sub-btn" data-a="makeup" style="--c:var(--pink)" aria-label="Makeup"><span>${itemArt('lipstick', '💄')}</span><small>1 · Makeup</small></button>
+        <button class="sub-btn" data-a="dress" style="--c:var(--lav)" aria-label="Dress up"><span>👗</span><small>2 · Dress Up</small></button>
+        <button class="sub-btn" data-a="show" style="--c:var(--butter)" aria-label="Fashion show"><span>🌟</span><small>3 · Fashion Show</small></button>
+      </div></div>`;
+    $$('.sub-btn', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); ({ makeup, dress, show })[b.dataset.a](root); });
+    PG.app.instruct(L('welcome'), 'glam_welcome');
+  }
+  const nextBtn = (root, label, icon, go) => {
+    const b = document.createElement('button'); b.className = 'glam-next pop-in'; b.innerHTML = `<span>${icon}</span><b>${label}</b>`;
+    b.onclick = () => { A.sparkle(); PG.burst(b); go(); }; $('.glam', root).appendChild(b);
+  };
+
+  /* ================= 1. MAKEUP ================= */
+  function faceSVG() { return `<img class="glam-face-img" src="${(G.face || {}).img}" alt="Princess Cam" draggable="false">`; }
+  function drawLook(cv, g) {
+    const c = cv.getContext('2d'), W = cv.width, H = cv.height, F = G.face || {};
+    const P = (x, y) => [x / 100 * W, y / 100 * H];
+    c.clearRect(0, 0, W, H);
+    if (g.paint) { const im = drawLook._paint; if (im && im._src === g.paint) c.drawImage(im, 0, 0, W, H); }
+    if (g.shadow) (F.lids || []).forEach(([x, y, w, h]) => {
+      const [cx, cy] = P(x + w / 2, y + h / 2), rx = w / 100 * W / 2, ry = h / 100 * H / 2 * 1.4;
+      const gr = c.createRadialGradient(cx, cy + ry * .4, 1, cx, cy + ry * .4, rx * 1.1); gr.addColorStop(0, g.shadow + 'cc'); gr.addColorStop(1, g.shadow + '00');
+      c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = gr; c.beginPath(); c.ellipse(cx, cy, rx * 1.05, ry, 0, Math.PI, 0); c.fill(); c.restore();
+    });
+    if (g.blush) (F.cheeks || []).forEach(([x, y, r]) => {
+      const [cx, cy] = P(x, y), R = r / 100 * W, gr = c.createRadialGradient(cx, cy, 0, cx, cy, R);
+      gr.addColorStop(0, g.blush + 'aa'); gr.addColorStop(1, g.blush + '00'); c.fillStyle = gr; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill();
+    });
+    if (g.lip && F.lips) {
+      const [x, y, w, h] = F.lips, [cx, cy] = P(x + w / 2, y + h / 2), rx = w / 100 * W / 2, ry = h / 100 * H / 2;
+      c.save(); c.globalCompositeOperation = 'multiply'; c.globalAlpha = .85; c.fillStyle = g.lip;
+      c.beginPath(); c.moveTo(cx - rx, cy); c.quadraticCurveTo(cx - rx * .5, cy - ry * 1.1, cx, cy - ry * .55); c.quadraticCurveTo(cx + rx * .5, cy - ry * 1.1, cx + rx, cy); c.quadraticCurveTo(cx, cy + ry * 1.6, cx - rx, cy); c.fill(); c.restore();
+      c.save(); c.globalAlpha = .45; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(cx + rx * .15, cy + ry * .35, rx * .25, ry * .22, 0, 0, 7); c.fill(); c.restore();
+    }
+    (g.glitter || []).forEach(([x, y, s]) => { const [px, py] = P(x, y), r = s / 100 * W; c.save(); c.fillStyle = '#FFF4C2'; c.shadowColor = '#FFE08A'; c.shadowBlur = r * 2; c.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * .35 : r; c.lineTo(px + Math.cos(a) * rr, py + Math.sin(a) * rr); } c.fill(); c.restore(); });
+  }
+  function makeup(root) {
+    const g = look(), tools = G.tools || [];
+    root.setAttribute('style', PG.sceneBg('runway') || '');
+    root.innerHTML = `<div class="activity glam">
+      <div class="glam-mirror"><div class="glam-face">${faceSVG()}<canvas class="glam-cv" width="720" height="720"></canvas><div class="glam-gems"></div>
+        <img class="glam-glasses" src="assets/glam/glasses.png" alt="" draggable="false" style="${glassStyle()}" ${g.glasses ? '' : 'hidden'} onerror="this.remove()"></div></div>
+      <div class="glam-colors"></div>
+      <div class="glam-tools">${tools.map(t => `<button class="glam-tool" data-k="${t.k}" aria-label="${t.name}">${itemArt(t.item, t.e)}<small>${t.name}</small></button>`).join('')}</div>
+    </div>`;
+    const cv = $('.glam-cv', root), face = $('.glam-face', root), colors = $('.glam-colors', root);
+    let tool = null, color = null, painting = false, paintCv = null;
+    const redraw = () => drawLook(cv, g);
+    const loadPaint = () => { if (!g.paint) return redraw(); const im = new Image(); im.onload = () => { drawLook._paint = im; redraw(); }; im._src = g.paint; im.src = g.paint; };
+    const gems = () => { $('.glam-gems', root).innerHTML = (g.gems || []).map(([x, y, e]) => `<span class="glam-gem" style="left:${x}%;top:${y}%">${e === 'gem' ? itemArt('gem', '💜') : e}</span>`).join(''); };
+    loadPaint(); gems();
+    const save = () => PG.store.save();
+    const sparkleAt = (x, y) => { const s = document.createElement('span'); s.className = 'burst'; s.textContent = '✦'; s.style.left = x + 'px'; s.style.top = y + 'px'; document.body.appendChild(s); setTimeout(() => s.remove(), 900); };
+    function pickTool(t, btn) {
+      tool = t; $$('.glam-tool', root).forEach(b => b.classList.toggle('on', b === btn));
+      colors.innerHTML = (t.colors || []).map(([n, c]) => `<button class="glam-swatch" data-c="${c}" style="--c:${c}" aria-label="${n}"></button>`).join('');
+      color = t.colors ? t.colors[0][1] : null;
+      $$('.glam-swatch', colors).forEach((s, i) => { s.classList.toggle('on', i === 0); s.onclick = () => { A.pop && A.pop(); color = s.dataset.c; $$('.glam-swatch', colors).forEach(x => x.classList.toggle('on', x === s)); apply(true); A.say(t.colors[i][0] + '!'); }; });
+      A.say(t.say, { id: 'glam_tool_' + t.k });
+      apply(false);
+    }
+    function apply(fromSwatch) {
+      if (!tool) return;
+      const k = tool.k;
+      if (k === 'lip' || k === 'blush' || k === 'shadow') { g[k] = color; A.chime(); PG.burst(face, 8); }
+      else if (k === 'glasses' && !fromSwatch) { g.glasses = !g.glasses; const gl = $('.glam-glasses', root); if (gl) gl.hidden = !g.glasses; A.sparkle(); }
+      else if (k === 'mirror' && !fromSwatch) { A.sparkle(); PG.burst(face, 18); face.classList.remove('admire'); void face.offsetWidth; face.classList.add('admire'); }
+      else if (k === 'wash' && !fromSwatch) { Object.assign(g, { lip: null, blush: null, shadow: null, glitter: [], gems: [], glasses: false, paint: null }); drawLook._paint = null; const gl = $('.glam-glasses', root); if (gl) gl.hidden = true; gems(); A.whoosh(); for (let i = 0; i < 12; i++) setTimeout(() => PG.burst(face, 3, ['🫧']), i * 60); }
+      else if (k === 'surprise' && !fromSwatch) {
+        const T = n => (tools.find(t => t.k === n) || {}).colors || [['', null]];
+        g.lip = pick(T('lip'))[1]; g.blush = pick(T('blush'))[1]; g.shadow = pick(T('shadow'))[1];
+        g.glitter = Array.from({ length: 6 }, () => [30 + Math.random() * 40, 42 + Math.random() * 25, 1.2 + Math.random()]);
+        g.glasses = false; const gl = $('.glam-glasses', root); if (gl) gl.hidden = true; A.chime(); PG.burst(face, 22);
+      }
+      redraw(); save();
+    }
+    $$('.glam-tool', root).forEach(b => b.onclick = () => { A.pop && A.pop(); pickTool(tools.find(t => t.k === b.dataset.k), b); });
+    // tapping / drawing on the face
+    const pt = e => { const r = face.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 100, (e.clientY - r.top) / r.height * 100]; };
+    face.onpointerdown = e => {
+      if (!tool) { A.say(L('makeup'), { id: 'glam_makeup' }); $$('.glam-tool', root).slice(0, 3).forEach(b => { b.classList.add('glow-hint'); setTimeout(() => b.classList.remove('glow-hint'), 2500); }); return; }
+      const [x, y] = pt(e);
+      if (tool.k === 'glitter') { g.glitter.push([x, y, 1.4 + Math.random() * 1.2]); sparkleAt(e.clientX, e.clientY); A.chime(); redraw(); save(); }
+      else if (tool.k === 'gem') { g.gems.push([x, y, pick(['gem', 'gem', '⭐', '💖'])]); gems(); A.pop && A.pop(); save(); }
+      else if (tool.k === 'paint') {
+        face.setPointerCapture(e.pointerId); painting = true;
+        paintCv = document.createElement('canvas'); paintCv.width = cv.width; paintCv.height = cv.height;
+        if (drawLook._paint) paintCv.getContext('2d').drawImage(drawLook._paint, 0, 0, cv.width, cv.height);
+        const c = paintCv.getContext('2d'); c.lineCap = c.lineJoin = 'round'; c.lineWidth = cv.width * 0.022; c.strokeStyle = color; c.globalAlpha = .8;
+        c.beginPath(); c.moveTo(x / 100 * cv.width, y / 100 * cv.height); paintCv._c = c;
+      } else apply(false);
+    };
+    face.onpointermove = e => {
+      if (!painting || !paintCv) return;
+      const [x, y] = pt(e), c = paintCv._c; c.lineTo(x / 100 * cv.width, y / 100 * cv.height); c.stroke(); c.beginPath(); c.moveTo(x / 100 * cv.width, y / 100 * cv.height);
+      drawLook._paint = paintCv; g.paint = '__live'; paintCv._src = '__live'; redraw();
+    };
+    face.onpointerup = face.onpointercancel = () => {
+      if (!painting) return; painting = false;
+      g.paint = paintCv.toDataURL('image/png'); const im = new Image(); im._src = g.paint; im.onload = () => { drawLook._paint = im; redraw(); }; im.src = g.paint; save();
+    };
+    PG.app.instruct(L('makeup'), 'glam_makeup');
+    nextBtn(root, 'Dress Up', '👗', () => dress(root));
+  }
+
+  /* ================= 2. DRESS UP ================= */
+  function dress(root) {
+    const o = PG.store.get().outfit;
+    const DRESS = Object.keys(PG.DRESS_HEX || {}), SW = { lavender: '#C9B6F2', ...(PG.DRESS_HEX || {}) };
+    root.setAttribute('style', PG.sceneBg('runway') || '');
+    root.innerHTML = `<div class="activity glam glam-dress">
+      <div class="glam-model">${PG.char('hip', { cls: 'cam-lg' })}</div>
+      <div class="glam-row" data-r="dress">${DRESS.map(d => `<button class="glam-swatch big" data-v="${d}" style="--c:${SW[d] || '#C9B6F2'}" aria-label="${d} dress"></button>`).join('')}</div>
+      <div class="glam-row" data-r="pattern">${(PG.PATTERNS || []).map(p => `<button class="glam-pat pat-${p}" data-v="${p}" aria-label="${p}">${p === 'none' ? '⚪' : ''}</button>`).join('')}</div>
+      <div class="glam-row" data-r="crown">${(PG.CROWNS || []).map(k => { const c = (PG.CROWN_DATA || []).find(x => x.k === k) || {}; return `<button class="glam-crown" data-v="${k}" aria-label="${k}">${PG.CROWN_ART[k] ? `<img src="assets/crowns/${k}.png" alt="" onerror="this.replaceWith(document.createTextNode('👑'))">` : (c.icon || '👑')}</button>`; }).join('')}</div>
+    </div>`;
+    const sel = () => { $$('.glam-row', root).forEach(r => $$('button', r).forEach(b => b.classList.toggle('on', o[r.dataset.r] === b.dataset.v || (!o[r.dataset.r] && b.dataset.v === 'none')))); };
+    const refresh = () => { $('.glam-model', root).innerHTML = PG.char('hip', { cls: 'cam-lg pop-in' }); sel(); PG.store.save(); };
+    $$('.glam-row button', root).forEach(b => b.onclick = () => {
+      const r = b.closest('.glam-row').dataset.r; o[r] = b.dataset.v; A.sparkle(); PG.burst(b, 6); refresh();
+      const c = r === 'crown' ? ((PG.CROWN_DATA || []).find(x => x.k === b.dataset.v) || {}).say : r === 'pattern' ? ((PG.PATTERN_DATA || []).find(x => x.k === b.dataset.v) || {}).say : `A ${b.dataset.v} dress!`;
+      if (c) A.say(c);
+    });
+    sel();
+    PG.app.instruct(L('dress'), 'glam_dress');
+    nextBtn(root, 'Fashion Show!', '🌟', () => show(root));
+  }
+
+  /* ================= 3. FASHION SHOW ================= */
+  async function show(root) {
+    root.setAttribute('style', PG.sceneBg('runway') || PG.sceneBg('stage'));
+    const frames = ['walk1', 'walk2', 'walk3', 'walk2'];
+    root.innerHTML = `<div class="runway">
+      <div class="rw-model">${['walk1', 'walk2', 'walk3', 'hip', 'kiss', 'twirl'].map(p => `<div class="rw-f" data-p="${p}">${PG.char(p, { cls: 'cam-lg' })}</div>`).join('')}</div>
+      <div class="rw-flash"></div><div class="rw-say"></div></div>`;
+    const model = $('.rw-model', root), flash = $('.rw-flash', root), cap = $('.rw-say', root);
+    const showF = p => $$('.rw-f', root).forEach(f => f.classList.toggle('on', f.dataset.p === p));
+    const line = async k => { cap.textContent = L(k); cap.classList.remove('pop'); void cap.offsetWidth; cap.classList.add('pop'); await say(k); };
+    const flashes = n => { for (let i = 0; i < n; i++) setTimeout(() => { flash.classList.remove('go'); void flash.offsetWidth; flash.classList.add('go'); A.pop && A.pop(); }, i * 260); };
+    showF('walk2'); model.style.setProperty('--t', 0);
+    music = new Audio('assets/workout/freeze_dance_party.mp3'); music.loop = true;
+    music.volume = Math.min(1, Math.max(.15, PG.store.get().settings.musicVolume)) * .55; music.play().catch(() => {});
+    await line('intro'); if (!alive) return;
+    // walk from the back of the runway to the front: small and high -> big and low
+    line('walk');
+    const T = 6500, t0 = performance.now(); let fi = 0, lastF = 0;
+    await new Promise(res => {
+      const step = n => {
+        if (!alive) return res();
+        const t = Math.min(1, (n - t0) / T); model.style.setProperty('--t', t);
+        if (n - lastF > 220) { lastF = n; showF(frames[fi++ % frames.length]); }
+        if (t < 1) requestAnimationFrame(step); else res();
+      };
+      requestAnimationFrame(step);
+    });
+    if (!alive) return;
+    for (const [p, k] of [['hip', 'hip'], ['kiss', 'kiss'], ['twirl', 'twirl']]) {
+      showF(p); if (p === 'twirl') model.classList.add('spin'); flashes(4); PG.burst(model, 12);
+      await line(k); await wait(900); if (!alive) return;
+    }
+    model.classList.remove('spin'); showF('hip');
+    for (let i = 0; i < 6; i++) setTimeout(() => A.clap ? A.clap() : A.chime(), i * 180);
+    PG.burst(model, 30, ['🎉', '✨', '💖', '⭐']); flashes(6);
+    await line('cheer'); await wait(600); if (!alive) return;
+    // fashion photo: face with makeup + the outfit
+    await photo(root);
+    stopMusic();
+    if (!alive) return;
+    await PG.ui.celebrate('glam_show', { line: 'You are a fashion superstar!' });
+    alive && menu(root);
+  }
+  async function photo(root) {
+    const g = look();
+    const card = document.createElement('div'); card.className = 'glam-photo pop-in';
+    card.innerHTML = `<div class="gp-frame"><div class="gp-face"><img src="${(G.face || {}).img}" alt=""><canvas width="720" height="720"></canvas><div class="glam-gems"></div>
+      ${g.glasses ? `<img class="glam-glasses" src="assets/glam/glasses.png" alt="" style="${glassStyle()}">` : ''}</div><div class="gp-model">${PG.char('kiss', { cls: 'cam-sm' })}</div></div><b>⭐ Superstar! ⭐</b>`;
+    $('.runway', root).appendChild(card);
+    const cv = $('canvas', card);
+    if (g.paint && !drawLook._paint) { const im = new Image(); im._src = g.paint; im.src = g.paint; await new Promise(r => { im.onload = r; im.onerror = r; }); drawLook._paint = im; }
+    drawLook(cv, g);
+    $('.glam-gems', card).innerHTML = (g.gems || []).map(([x, y, e]) => `<span class="glam-gem" style="left:${x}%;top:${y}%">${e === 'gem' ? itemArt('gem', '💜') : e}</span>`).join('');
+    const fl = $('.rw-flash', root); fl.classList.remove('go'); void fl.offsetWidth; fl.classList.add('go');
+    await say('photo'); await wait(2200);
+  }
+
+  PG.voiceData = PG.voiceData || {};
+  PG.voiceData.glam = { lines: () => [...Object.values(G.lines || {}), ...(G.tools || []).map(t => t.say), ...(G.tools || []).flatMap(t => (t.colors || []).map(c => c[0] + '!')), 'You are a fashion superstar!'] };
+})();
