@@ -56,11 +56,25 @@
       const [cx, cy] = P(x, y), R = r / 100 * W, gr = c.createRadialGradient(cx, cy, 0, cx, cy, R);
       gr.addColorStop(0, g.blush + 'aa'); gr.addColorStop(1, g.blush + '00'); c.fillStyle = gr; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill();
     });
-    if (g.lip && F.lips) {
+    if (g.lashes) (F.lids || []).forEach(([x, y, w, h], side) => {   // little curly lashes along the top of each eye
+      const [x0, y0] = P(x, y + h), ww = w / 100 * W; c.save(); c.strokeStyle = g.lashes; c.lineWidth = W * 0.0075; c.lineCap = 'round';
+      for (let i = 0; i < 5; i++) { const t = (i + 0.5) / 5, px = x0 + ww * t, py = y0 - Math.sin(t * Math.PI) * ww * 0.16, dir = side ? 1 : -1, lean = (t - 0.5) * 0.9 + dir * 0.35;
+        c.beginPath(); c.moveTo(px, py); c.quadraticCurveTo(px + lean * ww * 0.08, py - ww * 0.12, px + lean * ww * 0.16, py - ww * 0.15); c.stroke(); }
+      c.restore();
+    });
+    if (g.lip && F.lips && F.smile) {   // open-smile face: color the lips around the smile, not the teeth
+      const [x, y, w, h] = F.lips, [lx, ly] = P(x, y + h * .25), [rx2, ry2] = P(x + w, y), [cx, top] = P(x + w / 2, y - h * .08), [, bot] = P(x + w / 2, y + h * 1.15);
+      c.save(); c.globalCompositeOperation = 'multiply'; c.globalAlpha = .8; c.strokeStyle = g.lip; c.lineCap = c.lineJoin = 'round';
+      c.lineWidth = W * 0.016; c.beginPath(); c.moveTo(lx, ly); c.quadraticCurveTo(cx, top - W * .004, rx2, ry2); c.stroke();
+      c.lineWidth = W * 0.024; c.beginPath(); c.moveTo(rx2, ry2); c.quadraticCurveTo(cx, bot + W * .012, lx, ly); c.stroke(); c.restore();
+      if (g.gloss) { c.save(); c.globalAlpha = .7; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(cx + W * .02, bot - W * .004, W * .014, W * .005, 0, 0, 7); c.fill(); c.restore(); }
+    }
+    if (g.lip && F.lips && !F.smile) {
       const [x, y, w, h] = F.lips, [cx, cy] = P(x + w / 2, y + h / 2), rx = w / 100 * W / 2, ry = h / 100 * H / 2;
       c.save(); c.globalCompositeOperation = 'multiply'; c.globalAlpha = .85; c.fillStyle = g.lip;
       c.beginPath(); c.moveTo(cx - rx, cy); c.quadraticCurveTo(cx - rx * .5, cy - ry * 1.1, cx, cy - ry * .55); c.quadraticCurveTo(cx + rx * .5, cy - ry * 1.1, cx + rx, cy); c.quadraticCurveTo(cx, cy + ry * 1.6, cx - rx, cy); c.fill(); c.restore();
-      c.save(); c.globalAlpha = .45; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(cx + rx * .15, cy + ry * .35, rx * .25, ry * .22, 0, 0, 7); c.fill(); c.restore();
+      c.save(); c.globalAlpha = g.gloss ? .8 : .45; c.fillStyle = '#fff'; c.beginPath(); c.ellipse(cx + rx * .15, cy + ry * .35, rx * (g.gloss ? .34 : .25), ry * .22, 0, 0, 7); c.fill(); c.restore();
+      if (g.gloss) [[-.45, .1], [.05, -.25], [.5, .2]].forEach(([dx, dy]) => { c.save(); c.fillStyle = '#FFF8D6'; c.globalAlpha = .9; c.beginPath(); c.arc(cx + rx * dx, cy + ry * dy, W * .004, 0, 7); c.fill(); c.restore(); });
     }
     (g.glitter || []).forEach(([x, y, s]) => { const [px, py] = P(x, y), r = s / 100 * W; c.save(); c.fillStyle = '#FFF4C2'; c.shadowColor = '#FFE08A'; c.shadowBlur = r * 2; c.beginPath(); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4, rr = i % 2 ? r * .35 : r; c.lineTo(px + Math.cos(a) * rr, py + Math.sin(a) * rr); } c.fill(); c.restore(); });
   }
@@ -92,13 +106,14 @@
     function apply(fromSwatch) {
       if (!tool) return;
       const k = tool.k;
-      if (k === 'lip' || k === 'blush' || k === 'shadow') { g[k] = color; A.chime(); PG.burst(face, 8); }
+      if (k === 'gloss' && !fromSwatch) { g.gloss = !g.gloss; if (!g.lip) g.lip = ((tools.find(t => t.k === 'lip') || {}).colors || [['', '#C95C74']])[0][1]; A.sparkle(); PG.burst(face, 10, ['✨', '💋', '✦']); }
+      else if (k === 'lip' || k === 'blush' || k === 'shadow' || k === 'lashes') { g[k] = color; A.chime(); PG.burst(face, 8); }
       else if (k === 'glasses' && !fromSwatch) { g.glasses = !g.glasses; const gl = $('.glam-glasses', root); if (gl) gl.hidden = !g.glasses; A.sparkle(); }
       else if (k === 'mirror' && !fromSwatch) { A.sparkle(); PG.burst(face, 18); face.classList.remove('admire'); void face.offsetWidth; face.classList.add('admire'); }
-      else if (k === 'wash' && !fromSwatch) { Object.assign(g, { lip: null, blush: null, shadow: null, glitter: [], gems: [], glasses: false, paint: null }); drawLook._paint = null; const gl = $('.glam-glasses', root); if (gl) gl.hidden = true; gems(); A.whoosh(); for (let i = 0; i < 12; i++) setTimeout(() => PG.burst(face, 3, ['🫧']), i * 60); }
+      else if (k === 'wash' && !fromSwatch) { Object.assign(g, { lip: null, blush: null, shadow: null, lashes: null, gloss: false, glitter: [], gems: [], glasses: false, paint: null }); drawLook._paint = null; const gl = $('.glam-glasses', root); if (gl) gl.hidden = true; gems(); A.whoosh(); for (let i = 0; i < 12; i++) setTimeout(() => PG.burst(face, 3, ['🫧']), i * 60); }
       else if (k === 'surprise' && !fromSwatch) {
         const T = n => (tools.find(t => t.k === n) || {}).colors || [['', null]];
-        g.lip = pick(T('lip'))[1]; g.blush = pick(T('blush'))[1]; g.shadow = pick(T('shadow'))[1];
+        g.lip = pick(T('lip'))[1]; g.blush = pick(T('blush'))[1]; g.shadow = pick(T('shadow'))[1]; g.lashes = pick(T('lashes'))[1]; g.gloss = Math.random() < .5;
         g.glitter = Array.from({ length: 6 }, () => [30 + Math.random() * 40, 42 + Math.random() * 25, 1.2 + Math.random()]);
         g.glasses = false; const gl = $('.glam-glasses', root); if (gl) gl.hidden = true; A.chime(); PG.burst(face, 22);
       }

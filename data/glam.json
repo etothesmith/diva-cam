@@ -87,6 +87,22 @@
     [
      "gold",
      "#D9A441"
+    ],
+    [
+     "cherry",
+     "#D8344F"
+    ],
+    [
+     "lilac",
+     "#B98ADB"
+    ],
+    [
+     "caramel",
+     "#B5714B"
+    ],
+    [
+     "candy pink",
+     "#FF6FA8"
     ]
    ]
   },
@@ -120,6 +136,18 @@
     [
      "gold",
      "#EBC46A"
+    ],
+    [
+     "berry",
+     "#D1608F"
+    ],
+    [
+     "apricot",
+     "#F7B07A"
+    ],
+    [
+     "bubblegum",
+     "#FF9AC9"
     ]
    ]
   },
@@ -169,8 +197,64 @@
     [
      "emerald",
      "#3FA66B"
+    ],
+    [
+     "ocean",
+     "#3F8FD9"
+    ],
+    [
+     "bronze",
+     "#B57B45"
+    ],
+    [
+     "pink",
+     "#F49AC2"
+    ],
+    [
+     "rainbow",
+     "#C98BF0"
     ]
    ]
+  },
+  {
+   "k": "lashes",
+   "item": null,
+   "e": "👁️",
+   "name": "Lashes",
+   "say": "Long, fluttery eyelashes! Pick a color.",
+   "colors": [
+    [
+     "black",
+     "#1E1420"
+    ],
+    [
+     "brown",
+     "#5A3524"
+    ],
+    [
+     "purple",
+     "#6B3FA0"
+    ],
+    [
+     "blue",
+     "#2F6FC9"
+    ],
+    [
+     "pink",
+     "#E0559A"
+    ],
+    [
+     "gold",
+     "#C9962E"
+    ]
+   ]
+  },
+  {
+   "k": "gloss",
+   "item": null,
+   "e": "💋",
+   "name": "Lip Gloss",
+   "say": "Shiny, sparkly lip gloss! Tap again to take it off."
   },
   {
    "k": "paint",
@@ -218,6 +302,22 @@
     [
      "silver",
      "#CBD3E3"
+    ],
+    [
+     "yellow",
+     "#FFD84A"
+    ],
+    [
+     "sky",
+     "#7CC8F5"
+    ],
+    [
+     "lime",
+     "#9BE15D"
+    ],
+    [
+     "magenta",
+     "#E040A0"
     ]
    ]
   },
@@ -281,6 +381,38 @@
     [
      "music note",
      "🎵"
+    ],
+    [
+     "bow",
+     "🎀"
+    ],
+    [
+     "unicorn",
+     "🦄"
+    ],
+    [
+     "sunflower",
+     "🌻"
+    ],
+    [
+     "ladybug",
+     "🐞"
+    ],
+    [
+     "cupcake",
+     "🧁"
+    ],
+    [
+     "sunshine",
+     "☀️"
+    ],
+    [
+     "diamond",
+     "💎"
+    ],
+    [
+     "lollipop",
+     "🍭"
     ]
    ]
   },

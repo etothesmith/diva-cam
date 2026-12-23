@@ -116,8 +116,8 @@
 
   /* ---------------- DRESS-UP ---------------- */
   const DRESS_SWATCH = { lavender: '#C9B6F2', ...Object.fromEntries(Object.entries(PG.DRESS_HEX).filter(([, v]) => v)) };
-  const WING_SAY = { none: 'No wings today!', butterfly: 'Butterfly wings!', fairy: 'Fairy wings!', angel: 'Soft white wings!', rainbow: 'Rainbow wings!', dragon: 'Dragon wings! Roar!', star: 'Star wings!' };
-  const TRAIL_SAY = { none: 'No sparkles today!', stars: 'Sparkly stars!', hearts: 'Floating hearts!', bubbles: 'Bubbles everywhere!', petals: 'Flower petals!', snow: 'Snow is falling!', notes: 'Music notes!', butterflies: 'So many butterflies!' };
+  const WING_SAY = { none: 'No wings today!', butterfly: 'Butterfly wings!', fairy: 'Fairy wings!', angel: 'Soft white wings!', rainbow: 'Rainbow wings!', dragon: 'Dragon wings! Roar!', star: 'Star wings!', heart: 'Heart wings! Full of love!', bee: 'Busy bee wings! Buzz, buzz!', ice: 'Sparkly ice wings!', leaf: 'Leafy forest wings!', cloud: 'Fluffy cloud wings!' };
+  const TRAIL_SAY = { none: 'No sparkles today!', stars: 'Sparkly stars!', hearts: 'Floating hearts!', bubbles: 'Bubbles everywhere!', petals: 'Flower petals!', snow: 'Snow is falling!', notes: 'Music notes!', butterflies: 'So many butterflies!', rainbows: 'Rainbows everywhere!', gems: 'Shiny jewels!', moons: 'Moons and stars!', candy: 'Candy and treats!', sunflowers: 'Sunny sunflowers!', ladybugs: 'Lucky ladybugs!' };
   // crowns + patterns: data/studio.json
   const crownOf = k => PG.CROWN_DATA.find(c => c.k === k) || {};
   const CROWN_SAY = k => crownOf(k).say || 'A pretty hat!';
