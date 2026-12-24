@@ -1180,5 +1180,756 @@
   ],
   "trackSec": 127.1,
   "cover": "assets/songs/covers/sports.jpg"
+ },
+ {
+  "id": "pose_star",
+  "title": "Pose Like a Star",
+  "subtitle": "Shine From Head to Toes",
+  "topic": "Moving",
+  "genre": "Kids pop",
+  "bpm": 112,
+  "durationSec": 90,
+  "audioFile": "assets/songs/audio/07_pose_star.mp3",
+  "themeColor": "#C9B6F2",
+  "accentColor": "#F9C6D8",
+  "icon": "🌟",
+  "sections": [
+   {
+    "id": "S0",
+    "label": "Intro",
+    "startSec": 0,
+    "endSec": 16.97,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Lights on! Music on! Pose like a star!",
+      "cue": "show_star",
+      "pics": [
+       "star:🌟"
+      ],
+      "t0": 0,
+      "t1": 16.97
+     }
+    ]
+   },
+   {
+    "id": "S1",
+    "label": "Verse 1",
+    "startSec": 16.77,
+    "endSec": 28.77,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Hands on your hips, now give a big smile",
+      "cue": "show_smile",
+      "pics": [
+       "smile:😁"
+      ],
+      "t0": 16.77,
+      "t1": 19.13
+     },
+     {
+      "speaker": "leader",
+      "text": "Touch your head and touch your nose",
+      "cue": "show_nose",
+      "pics": [
+       "nose:👃"
+      ],
+      "t0": 18.93,
+      "t1": 21.29
+     },
+     {
+      "speaker": "leader",
+      "text": "Wiggle your fingers, wiggle your toes",
+      "cue": "show_fingers",
+      "pics": [
+       "fingers:🖐️",
+       "toes:🦶"
+      ],
+      "t0": 21.09,
+      "t1": 23.33
+     },
+     {
+      "speaker": "leader",
+      "text": "Spin around and here we go!",
+      "cue": "show_spin",
+      "pics": [
+       "spin:🌀"
+      ],
+      "t0": 23.13,
+      "t1": 28.77
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "label": "Chorus",
+    "startSec": 28.57,
+    "endSec": 47.03,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Pose like a star, pose like a star",
+      "cue": "show_star",
+      "pics": [
+       "star:🌟"
+      ],
+      "t0": 28.57,
+      "t1": 33.01
+     },
+     {
+      "speaker": "leader",
+      "text": "Shine, shine, shine, just the way you are",
+      "cue": "show_shine",
+      "pics": [
+       "shine:✨"
+      ],
+      "t0": 32.81,
+      "t1": 37.33
+     },
+     {
+      "speaker": "leader",
+      "text": "Pose like a star, pose like a star",
+      "cue": "show_star",
+      "pics": [
+       "star:🌟"
+      ],
+      "t0": 37.13,
+      "t1": 41.71
+     },
+     {
+      "speaker": "leader",
+      "text": "Everybody claps for the superstar!",
+      "cue": "show_clap",
+      "pics": [
+       "clap:👏"
+      ],
+      "t0": 41.51,
+      "t1": 47.03
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "label": "Verse 2",
+    "startSec": 46.83,
+    "endSec": 64.13,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Arms up high, reach up to the sky",
+      "cue": "show_up",
+      "pics": [
+       "up:🙌"
+      ],
+      "t0": 46.83,
+      "t1": 51.27
+     },
+     {
+      "speaker": "leader",
+      "text": "Bend down low and wave hi, hi",
+      "cue": "show_wave",
+      "pics": [
+       "wave:👋"
+      ],
+      "t0": 51.07,
+      "t1": 55.49
+     },
+     {
+      "speaker": "leader",
+      "text": "Stomp your feet, one, two, three",
+      "cue": "show_stomp",
+      "pics": [
+       "stomp:🦶"
+      ],
+      "t0": 55.29,
+      "t1": 59.59
+     },
+     {
+      "speaker": "leader",
+      "text": "Now blow a kiss, mwah, just like me!",
+      "cue": "show_kiss",
+      "pics": [
+       "kiss:😘"
+      ],
+      "t0": 59.39,
+      "t1": 64.13
+     }
+    ]
+   },
+   {
+    "id": "S4",
+    "label": "Chorus",
+    "startSec": 63.93,
+    "endSec": 83.15,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Pose like a star, pose like a star",
+      "cue": "show_star",
+      "pics": [
+       "star:🌟"
+      ],
+      "t0": 63.93,
+      "t1": 69.45
+     },
+     {
+      "speaker": "leader",
+      "text": "Shine, shine, shine, just the way you are",
+      "cue": "show_shine",
+      "pics": [
+       "shine:✨"
+      ],
+      "t0": 69.25,
+      "t1": 73.77
+     },
+     {
+      "speaker": "leader",
+      "text": "Pose like a star, pose like a star",
+      "cue": "show_star",
+      "pics": [
+       "star:🌟"
+      ],
+      "t0": 73.57,
+      "t1": 78.17
+     },
+     {
+      "speaker": "leader",
+      "text": "Everybody claps for the superstar!",
+      "cue": "show_clap",
+      "pics": [
+       "clap:👏"
+      ],
+      "t0": 77.97,
+      "t1": 83.15
+     }
+    ]
+   },
+   {
+    "id": "S5",
+    "label": "Outro",
+    "startSec": 82.95,
+    "endSec": 88.3,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "And freeze! Superstar!",
+      "cue": "show_freeze",
+      "pics": [
+       "freeze:🧊",
+       "superstar:⭐"
+      ],
+      "t0": 82.95,
+      "t1": 88.3
+     }
+    ]
+   }
+  ],
+  "trackSec": 90.0,
+  "trackNumber": 7
+ },
+ {
+  "id": "colors_closet",
+  "title": "Colors in My Closet",
+  "subtitle": "Red, Blue, Yellow, Green",
+  "topic": "Colors",
+  "genre": "Kids pop",
+  "bpm": 108,
+  "durationSec": 90,
+  "audioFile": "assets/songs/audio/08_colors_closet.mp3",
+  "themeColor": "#FFE08A",
+  "accentColor": "#A9D6F5",
+  "icon": "👗",
+  "sections": [
+   {
+    "id": "S0",
+    "label": "Intro",
+    "startSec": 6.63,
+    "endSec": 13.21,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Open the closet, what do we see?",
+      "cue": "show_closet",
+      "pics": [
+       "closet:🚪"
+      ],
+      "t0": 6.63,
+      "t1": 13.21
+     }
+    ]
+   },
+   {
+    "id": "S1",
+    "label": "Verse 1",
+    "startSec": 13.01,
+    "endSec": 30.15,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "A red, red dress, as red as can be",
+      "cue": "show_red",
+      "pics": [
+       "red:🔴",
+       "dress:👗"
+      ],
+      "t0": 13.01,
+      "t1": 17.65
+     },
+     {
+      "speaker": "leader",
+      "text": "A blue, blue hat, as blue as the sea",
+      "cue": "show_blue",
+      "pics": [
+       "blue:🔵",
+       "hat:🧢"
+      ],
+      "t0": 17.45,
+      "t1": 22.09
+     },
+     {
+      "speaker": "leader",
+      "text": "A yellow, yellow scarf, like the sunshine",
+      "cue": "show_yellow",
+      "pics": [
+       "yellow:🟡",
+       "scarf:🧣"
+      ],
+      "t0": 21.89,
+      "t1": 26.53
+     },
+     {
+      "speaker": "leader",
+      "text": "A green, green bag, it's mine, all mine!",
+      "cue": "show_green",
+      "pics": [
+       "green:🟢",
+       "bag:👜"
+      ],
+      "t0": 26.33,
+      "t1": 30.15
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "label": "Chorus",
+    "startSec": 29.95,
+    "endSec": 49.01,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Colors, colors in my closet",
+      "cue": "show_colors",
+      "pics": [
+       "colors:🌈"
+      ],
+      "t0": 29.95,
+      "t1": 34.59
+     },
+     {
+      "speaker": "leader",
+      "text": "Pick a color, now you got it",
+      "cue": "show_pick",
+      "pics": [
+       "pick:👆"
+      ],
+      "t0": 34.39,
+      "t1": 39.05
+     },
+     {
+      "speaker": "leader",
+      "text": "Red and blue and yellow and green",
+      "cue": "show_red",
+      "pics": [
+       "red:🔴",
+       "blue:🔵",
+       "yellow:🟡",
+       "green:🟢"
+      ],
+      "t0": 38.85,
+      "t1": 43.21
+     },
+     {
+      "speaker": "leader",
+      "text": "The prettiest colors you've ever seen!",
+      "cue": "show_pretty",
+      "pics": [
+       "pretty:✨"
+      ],
+      "t0": 43.01,
+      "t1": 49.01
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "label": "Verse 2",
+    "startSec": 48.81,
+    "endSec": 69.03,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Purple, purple shoes, I tap tap tap",
+      "cue": "show_purple",
+      "pics": [
+       "purple:🟣",
+       "shoes:👠"
+      ],
+      "t0": 48.81,
+      "t1": 53.53
+     },
+     {
+      "speaker": "leader",
+      "text": "Orange, orange gloves, I clap clap clap",
+      "cue": "show_orange",
+      "pics": [
+       "orange:🟠",
+       "gloves:🧤"
+      ],
+      "t0": 53.33,
+      "t1": 57.91
+     },
+     {
+      "speaker": "leader",
+      "text": "Pink, pink bows, I twirl around",
+      "cue": "show_pink",
+      "pics": [
+       "pink:🩷",
+       "bow:🎀"
+      ],
+      "t0": 57.71,
+      "t1": 62.37
+     },
+     {
+      "speaker": "leader",
+      "text": "White, white socks, I jump up and down!",
+      "cue": "show_white",
+      "pics": [
+       "white:⚪",
+       "socks:🧦"
+      ],
+      "t0": 62.17,
+      "t1": 69.03
+     }
+    ]
+   },
+   {
+    "id": "S4",
+    "label": "Chorus",
+    "startSec": 68.83,
+    "endSec": 84.31,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Colors, colors in my closet",
+      "cue": "show_colors",
+      "pics": [
+       "colors:🌈"
+      ],
+      "t0": 68.83,
+      "t1": 73.49
+     },
+     {
+      "speaker": "leader",
+      "text": "Pick a color, now you got it",
+      "cue": "show_pick",
+      "pics": [
+       "pick:👆"
+      ],
+      "t0": 73.29,
+      "t1": 77.93
+     },
+     {
+      "speaker": "leader",
+      "text": "Red and blue and yellow and green",
+      "cue": "show_red",
+      "pics": [
+       "red:🔴",
+       "blue:🔵",
+       "yellow:🟡",
+       "green:🟢"
+      ],
+      "t0": 77.73,
+      "t1": 80.97
+     },
+     {
+      "speaker": "leader",
+      "text": "The prettiest colors you've ever seen!",
+      "cue": "show_pretty",
+      "pics": [
+       "pretty:✨"
+      ],
+      "t0": 80.77,
+      "t1": 84.31
+     }
+    ]
+   },
+   {
+    "id": "S5",
+    "label": "Outro",
+    "startSec": 84.11,
+    "endSec": 89.46,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "What color will you wear today?",
+      "cue": "show_colors",
+      "pics": [
+       "colors:🌈"
+      ],
+      "t0": 84.11,
+      "t1": 89.46
+     }
+    ]
+   }
+  ],
+  "trackSec": 90.0,
+  "trackNumber": 8
+ },
+ {
+  "id": "kind_hearts",
+  "title": "Kind Hearts Shine",
+  "subtitle": "Be Kind and Shine",
+  "topic": "Kindness",
+  "genre": "Kids pop",
+  "bpm": 96,
+  "durationSec": 90,
+  "audioFile": "assets/songs/audio/09_kind_hearts.mp3",
+  "themeColor": "#F9C6D8",
+  "accentColor": "#FFE08A",
+  "icon": "💖",
+  "sections": [
+   {
+    "id": "S0",
+    "label": "Intro",
+    "startSec": 0.93,
+    "endSec": 11.41,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Let's make the world a little brighter!",
+      "cue": "show_world",
+      "pics": [
+       "world:🌍"
+      ],
+      "t0": 0.93,
+      "t1": 11.41
+     }
+    ]
+   },
+   {
+    "id": "S1",
+    "label": "Verse 1",
+    "startSec": 11.21,
+    "endSec": 28.89,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "When my friend is sad, I give a hug",
+      "cue": "show_hug",
+      "pics": [
+       "hug:🤗"
+      ],
+      "t0": 11.21,
+      "t1": 16.41
+     },
+     {
+      "speaker": "leader",
+      "text": "When my friend falls down, I help them up",
+      "cue": "show_help",
+      "pics": [
+       "help:🤝"
+      ],
+      "t0": 16.21,
+      "t1": 21.41
+     },
+     {
+      "speaker": "leader",
+      "text": "When I have a toy, I share with you",
+      "cue": "show_share",
+      "pics": [
+       "share:🧸"
+      ],
+      "t0": 21.21,
+      "t1": 23.89
+     },
+     {
+      "speaker": "leader",
+      "text": "Saying please and thank you, that's what I do!",
+      "cue": "show_thank_you",
+      "pics": [
+       "thank you:🙏"
+      ],
+      "t0": 23.69,
+      "t1": 28.89
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "label": "Chorus",
+    "startSec": 28.69,
+    "endSec": 46.47,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Kind hearts shine, kind hearts shine",
+      "cue": "show_heart",
+      "pics": [
+       "heart:💖"
+      ],
+      "t0": 28.69,
+      "t1": 33.47
+     },
+     {
+      "speaker": "leader",
+      "text": "Your heart and my heart, shining all the time",
+      "cue": "show_shine",
+      "pics": [
+       "shine:✨"
+      ],
+      "t0": 33.27,
+      "t1": 38.89
+     },
+     {
+      "speaker": "leader",
+      "text": "Kind hearts shine, kind hearts shine",
+      "cue": "show_heart",
+      "pics": [
+       "heart:💖"
+      ],
+      "t0": 38.69,
+      "t1": 40.81
+     },
+     {
+      "speaker": "leader",
+      "text": "Be kind, be kind, and you will shine!",
+      "cue": "show_kind",
+      "pics": [
+       "kind:😊"
+      ],
+      "t0": 40.61,
+      "t1": 46.47
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "label": "Verse 2",
+    "startSec": 46.27,
+    "endSec": 66.39,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "I can wait my turn, I can say hello",
+      "cue": "show_hello",
+      "pics": [
+       "hello:👋"
+      ],
+      "t0": 46.27,
+      "t1": 51.47
+     },
+     {
+      "speaker": "leader",
+      "text": "I can use soft hands everywhere I go",
+      "cue": "show_soft_hands",
+      "pics": [
+       "soft hands:🖐️"
+      ],
+      "t0": 51.27,
+      "t1": 56.45
+     },
+     {
+      "speaker": "leader",
+      "text": "I can say I'm sorry, I can make it right",
+      "cue": "show_sorry",
+      "pics": [
+       "sorry:🫶"
+      ],
+      "t0": 56.25,
+      "t1": 58.93
+     },
+     {
+      "speaker": "leader",
+      "text": "Being kind makes everybody bright!",
+      "cue": "show_bright",
+      "pics": [
+       "bright:🌟"
+      ],
+      "t0": 58.73,
+      "t1": 66.39
+     }
+    ]
+   },
+   {
+    "id": "S4",
+    "label": "Chorus",
+    "startSec": 66.19,
+    "endSec": 82.03,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "Kind hearts shine, kind hearts shine",
+      "cue": "show_heart",
+      "pics": [
+       "heart:💖"
+      ],
+      "t0": 66.19,
+      "t1": 70.99
+     },
+     {
+      "speaker": "leader",
+      "text": "Your heart and my heart, shining all the time",
+      "cue": "show_shine",
+      "pics": [
+       "shine:✨"
+      ],
+      "t0": 70.79,
+      "t1": 76.39
+     },
+     {
+      "speaker": "leader",
+      "text": "Kind hearts shine, kind hearts shine",
+      "cue": "show_heart",
+      "pics": [
+       "heart:💖"
+      ],
+      "t0": 76.19,
+      "t1": 78.29
+     },
+     {
+      "speaker": "leader",
+      "text": "Be kind, be kind, and you will shine!",
+      "cue": "show_kind",
+      "pics": [
+       "kind:😊"
+      ],
+      "t0": 78.09,
+      "t1": 82.03
+     }
+    ]
+   },
+   {
+    "id": "S5",
+    "label": "Outro",
+    "startSec": 81.83,
+    "endSec": 87.18,
+    "lines": [
+     {
+      "speaker": "leader",
+      "text": "You're a kind heart, and you shine!",
+      "cue": "show_heart",
+      "pics": [
+       "heart:💖"
+      ],
+      "t0": 81.83,
+      "t1": 87.18
+     }
+    ]
+   }
+  ],
+  "trackSec": 90.0,
+  "trackNumber": 9
  }
 ]
