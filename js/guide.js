@@ -1,7 +1,7 @@
 /* GUIDE — navigation help for ages 3-5 (content: data/guide.json).
    1. "Are you sure?": tapping a world, game, story, song or picture first opens a card that says what it is
       and asks if that's what they want. A big GREEN ✔ plays it; a big RED ✖ goes back. The voice says which color to tap.
-   2. Menu tours: the first time a menu opens (and from the ❓ button) Cam points at each button and says what it does.
+   2. Menu tours: the first time a menu opens (and from the ❓ button) Kam points at each button and says what it does.
    3. Idle help: if nothing is tapped for a while on a menu, a gentle reminder plays.
    Grown-ups can turn the "are you sure?" card off in Settings. */
 (function () {

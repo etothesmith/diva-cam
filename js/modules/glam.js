@@ -1,4 +1,4 @@
-/* MODULE — GLAM STUDIO (Diva Cam): 1 makeup on a face close-up, 2 dress up, 3 a runway fashion show.
+/* MODULE — GLAM STUDIO (Diva Kam): 1 makeup on a face close-up, 2 dress up, 3 a runway fashion show.
    Content: data/glam.json. Art: assets/glam/ (face, makeup items), assets/cam/diva_walk1-3/hip/kiss/twirl.png
    (dress color, pattern and crown are layered on by PG.char), assets/scenes/runway.jpg.
    Makeup is drawn on a canvas over the face and kept in the store, so it shows again in the fashion photo. */
@@ -41,7 +41,7 @@
   };
 
   /* ================= 1. MAKEUP ================= */
-  function faceSVG() { return `<img class="glam-face-img" src="${(G.face || {}).img}" alt="Diva Cam" draggable="false">`; }
+  function faceSVG() { return `<img class="glam-face-img" src="${(G.face || {}).img}" alt="Diva Kam" draggable="false">`; }
   function drawLook(cv, g) {
     const c = cv.getContext('2d'), W = cv.width, H = cv.height, F = G.face || {};
     const P = (x, y) => [x / 100 * W, y / 100 * H];

@@ -184,14 +184,14 @@
  "stories": [
   {
    "id": "story1",
-   "title": "Diva Cam and the Lost Songbird",
+   "title": "Diva Kam and the Lost Songbird",
    "cover": "🐦",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "castle",
      "pose": "idle_wave",
-     "text": "Once upon a time, Diva Cam woke up in her sunny Glam House. She stretched up high and sang, la la la!",
+     "text": "Once upon a time, Diva Kam woke up in her sunny Glam House. She stretched up high and sang, la la la!",
      "taps": [
       [
        "☀️",
@@ -225,7 +225,7 @@
      "scene": "castle",
      "pose": "thinking",
      "choice": {
-      "q": "Today is a special day! Should Diva Cam wear the sunny yellow outfit, or the starry blue outfit?",
+      "q": "Today is a special day! Should Diva Kam wear the sunny yellow outfit, or the starry blue outfit?",
       "key": "dress",
       "opts": [
        {
@@ -242,7 +242,7 @@
        }
       ]
      },
-     "text": "Today is a special day! Which outfit should Diva Cam wear?",
+     "text": "Today is a special day! Which outfit should Diva Kam wear?",
      "taps": [
       [
        "👜",
@@ -257,7 +257,7 @@
     {
      "scene": "garden",
      "pose": "thinking",
-     "text": "In the garden, Cam heard a tiny sound. Tweet... tweet... It was a little songbird. She lost her song!",
+     "text": "In the garden, Kam heard a tiny sound. Tweet... tweet... It was a little songbird. She lost her song!",
      "taps": [
       [
        "🐦",
@@ -290,7 +290,7 @@
     {
      "scene": "forest",
      "pose": "idle_wave",
-     "text": "\"Do not worry, little bird,\" said Cam. \"I will help you find your song!\" They followed the sparkly music notes.",
+     "text": "\"Do not worry, little bird,\" said Kam. \"I will help you find your song!\" They followed the sparkly music notes.",
      "taps": [
       [
        "🎵",
@@ -330,7 +330,7 @@
      "scene": "forest",
      "pose": "thinking",
      "choice": {
-      "q": "The songbird is shy. Should Cam sing loud like a lion, or soft like a lullaby?",
+      "q": "The songbird is shy. Should Kam sing loud like a lion, or soft like a lullaby?",
       "key": "voice",
       "opts": [
        {
@@ -349,7 +349,7 @@
        }
       ]
      },
-     "text": "How should Cam sing to the shy songbird?",
+     "text": "How should Kam sing to the shy songbird?",
      "taps": [
       [
        "🐦",
@@ -368,8 +368,8 @@
      "pose": "singing",
      "text": {
       "if": "voice",
-      "loud": "Cam sang LOUD like a brave lion! The songbird flapped her wings... and she sang too! Tweet tweet tweee!",
-      "soft": "Cam sang soft like a lullaby. The songbird listened... and she sang too! Tweet tweet tweee!"
+      "loud": "Kam sang LOUD like a brave lion! The songbird flapped her wings... and she sang too! Tweet tweet tweee!",
+      "soft": "Kam sang soft like a lullaby. The songbird listened... and she sang too! Tweet tweet tweee!"
      },
      "taps": [
       [
@@ -403,7 +403,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "All the forest friends came to dance! The songbird found her song, because Diva Cam was kind and brave.",
+     "text": "All the forest friends came to dance! The songbird found her song, because Diva Kam was kind and brave.",
      "taps": [
       [
        "🐰",
@@ -427,7 +427,7 @@
        80,
        64,
        "tweet",
-       "Thank you, Diva Cam!",
+       "Thank you, Diva Kam!",
        1.2,
        "hop"
       ],
@@ -445,20 +445,20 @@
      "scene": "castle",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she helped her friend?"
+     "text": "How did Kam feel when she helped her friend?"
     }
    ]
   },
   {
    "id": "story2",
-   "title": "Cam's Starlight Tea Party",
+   "title": "Kam's Starlight Tea Party",
    "cover": "🫖",
    "color": "var(--sky)",
    "pages": [
     {
      "scene": "tea",
      "pose": "idle_wave",
-     "text": "When the stars came out, Diva Cam made a starlight tea party for her friends!",
+     "text": "When the stars came out, Diva Kam made a starlight tea party for her friends!",
      "taps": [
       [
        "🌙",
@@ -492,7 +492,7 @@
      "scene": "tea",
      "pose": "thinking",
      "choice": {
-      "q": "What should Cam serve? Yummy cupcakes, or juicy strawberries?",
+      "q": "What should Kam serve? Yummy cupcakes, or juicy strawberries?",
       "key": "snack",
       "opts": [
        {
@@ -509,7 +509,7 @@
        }
       ]
      },
-     "text": "What should Cam serve at the party?",
+     "text": "What should Kam serve at the party?",
      "taps": [
       [
        "🐰",
@@ -526,8 +526,8 @@
      "pose": "reading",
      "text": {
       "if": "snack",
-      "cupcake": "Bunny came. Kitty came. Owl came too! Cam shared the cupcakes with everyone. Sharing is caring!",
-      "berry": "Bunny came. Kitty came. Owl came too! Cam shared the strawberries with everyone. Sharing is caring!"
+      "cupcake": "Bunny came. Kitty came. Owl came too! Kam shared the cupcakes with everyone. Sharing is caring!",
+      "berry": "Bunny came. Kitty came. Owl came too! Kam shared the strawberries with everyone. Sharing is caring!"
      },
      "taps": [
       [
@@ -595,20 +595,20 @@
      "scene": "tea",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she shared with her friends?"
+     "text": "How did Kam feel when she shared with her friends?"
     }
    ]
   },
   {
    "id": "story3",
-   "title": "Diva Cam Finds Her Singing Voice",
+   "title": "Diva Kam Finds Her Singing Voice",
    "cover": "🎤",
    "color": "var(--peach)",
    "pages": [
     {
      "scene": "stage",
      "pose": "thinking",
-     "text": "The big music show was today! But Diva Cam felt a little bit nervous. Her tummy felt wiggly.",
+     "text": "The big music show was today! But Diva Kam felt a little bit nervous. Her tummy felt wiggly.",
      "taps": [
       [
        "🎤",
@@ -631,7 +631,7 @@
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "Owl said, \"Take a big breath, superstar. Smell the flower... and blow out the candle.\" Cam took a big, slow breath.",
+     "text": "Owl said, \"Take a big breath, superstar. Smell the flower... and blow out the candle.\" Kam took a big, slow breath.",
      "taps": [
       [
        "🌸",
@@ -663,7 +663,7 @@
      "scene": "stage",
      "pose": "thinking",
      "choice": {
-      "q": "What should Cam sing at the show? A happy bouncy song, or a sweet sleepy song?",
+      "q": "What should Kam sing at the show? A happy bouncy song, or a sweet sleepy song?",
       "key": "song",
       "opts": [
        {
@@ -680,7 +680,7 @@
        }
       ]
      },
-     "text": "What kind of song should Cam sing?",
+     "text": "What kind of song should Kam sing?",
      "taps": []
     },
     {
@@ -688,8 +688,8 @@
      "pose": "singing",
      "text": {
       "if": "song",
-      "bouncy": "Cam stood on the big stage and sang her happy bouncy song. Her voice was beautiful! Everyone clapped!",
-      "sleepy": "Cam stood on the big stage and sang her sweet sleepy song. Her voice was beautiful! Everyone clapped!"
+      "bouncy": "Kam stood on the big stage and sang her happy bouncy song. Her voice was beautiful! Everyone clapped!",
+      "sleepy": "Kam stood on the big stage and sang her sweet sleepy song. Her voice was beautiful! Everyone clapped!"
      },
      "taps": [
       [
@@ -730,20 +730,20 @@
      "scene": "stage",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she sang on the big stage?"
+     "text": "How did Kam feel when she sang on the big stage?"
     }
    ]
   },
   {
    "id": "story4",
-   "title": "Diva Cam and the Rainbow Bridge",
+   "title": "Diva Kam and the Rainbow Bridge",
    "cover": "🌈",
    "color": "var(--mint)",
    "pages": [
     {
      "scene": "rainbow",
      "pose": "idle_wave",
-     "text": "After the rain, Diva Cam looked up at the sky. The rainbow bridge was there, but all of its colors were gone!",
+     "text": "After the rain, Diva Kam looked up at the sky. The rainbow bridge was there, but all of its colors were gone!",
      "taps": [
       [
        "☁️",
@@ -851,7 +851,7 @@
        50,
        18,
        "twinkle",
-       "Thank you, Diva Cam!",
+       "Thank you, Diva Kam!",
        1.6,
        "spin"
       ],
@@ -869,7 +869,7 @@
      "scene": "rainbow",
      "pose": "thinking",
      "choice": {
-      "q": "How should Cam cross the rainbow bridge? Walk with tiny steps, or slide down? Wheee!",
+      "q": "How should Kam cross the rainbow bridge? Walk with tiny steps, or slide down? Wheee!",
       "key": "way",
       "opts": [
        {
@@ -886,15 +886,15 @@
        }
       ]
      },
-     "text": "How should Cam cross the bridge?"
+     "text": "How should Kam cross the bridge?"
     },
     {
      "scene": "garden",
      "pose": "dancing",
      "text": {
       "if": "way",
-      "walk": "Tiptoe, tiptoe! Cam walked across the rainbow and waved to all her friends below!",
-      "slide": "Wheee! Cam slid down the rainbow and landed in a pile of soft flowers. Everyone laughed and clapped!"
+      "walk": "Tiptoe, tiptoe! Kam walked across the rainbow and waved to all her friends below!",
+      "slide": "Wheee! Kam slid down the rainbow and landed in a pile of soft flowers. Everyone laughed and clapped!"
      },
      "taps": [
       [
@@ -919,20 +919,20 @@
      "scene": "rainbow",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when the rainbow came back?"
+     "text": "How did Kam feel when the rainbow came back?"
     }
    ]
   },
   {
    "id": "story5",
-   "title": "Cam and the Missing Star Glasses",
+   "title": "Kam and the Missing Star Glasses",
    "cover": "🕶️",
    "color": "var(--butter)",
    "pages": [
     {
      "scene": "castle",
      "pose": "detective",
-     "text": "Oh no! Diva Cam woke up, and her star sunglasses were gone! Where could they be? Let us be detectives!",
+     "text": "Oh no! Diva Kam woke up, and her star sunglasses were gone! Where could they be? Let us be detectives!",
      "taps": [
       [
        "🔍",
@@ -958,7 +958,7 @@
      "scene": "castle",
      "pose": "detective",
      "find": {
-      "q": "Cam found sparkly footprints! They were shaped like stars. Tap the star!",
+      "q": "Kam found sparkly footprints! They were shaped like stars. Tap the star!",
       "opts": [
        {
         "e": "🔺",
@@ -982,7 +982,7 @@
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "The star footprints went to the garden. \"Bunny, have you seen my star sunglasses?\" asked Cam. \"Hop hop! Look by the flowers!\"",
+     "text": "The star footprints went to the garden. \"Bunny, have you seen my star sunglasses?\" asked Kam. \"Hop hop! Look by the flowers!\"",
      "taps": [
       [
        "🐰",
@@ -1034,14 +1034,14 @@
      "scene": "garden",
      "pose": "thinking",
      "choice": {
-      "q": "Kitty was playing dress up! Should Cam take turns with the sunglasses, or make Kitty a flower hat?",
+      "q": "Kitty was playing dress up! Should Kam take turns with the sunglasses, or make Kitty a flower hat?",
       "key": "share",
       "opts": [
        {
         "v": "turns",
         "icon": "🤝",
         "color": "#C9B6F2",
-        "say": "Taking turns! First Kitty, then Cam!"
+        "say": "Taking turns! First Kitty, then Kam!"
        },
        {
         "v": "make",
@@ -1051,15 +1051,15 @@
        }
       ]
      },
-     "text": "What should Cam do?"
+     "text": "What should Kam do?"
     },
     {
      "scene": "castle",
      "pose": "hug",
      "text": {
       "if": "share",
-      "turns": "Cam and Kitty took turns wearing the star sunglasses. Taking turns makes playing even more fun!",
-      "make": "Cam made the prettiest flower hat for Kitty. Now they both looked like superstars!"
+      "turns": "Kam and Kitty took turns wearing the star sunglasses. Taking turns makes playing even more fun!",
+      "make": "Kam made the prettiest flower hat for Kitty. Now they both looked like superstars!"
      },
      "taps": [
       [
@@ -1086,20 +1086,20 @@
      "scene": "castle",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she shared with Kitty?"
+     "text": "How did Kam feel when she shared with Kitty?"
     }
    ]
   },
   {
    "id": "story6",
-   "title": "Diva Cam and the Sleepy Moon",
+   "title": "Diva Kam and the Sleepy Moon",
    "cover": "🌙",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "bedroom",
      "pose": "idle_wave",
-     "text": "The stars were twinkling over the Glam House. Yawn! It was almost bedtime for Diva Cam.",
+     "text": "The stars were twinkling over the Glam House. Yawn! It was almost bedtime for Diva Kam.",
      "taps": [
       [
        "🌙",
@@ -1125,7 +1125,7 @@
      "scene": "bedroom",
      "pose": "thinking",
      "choice": {
-      "q": "First, bath time! Should Cam play with the rubber duck, or the bubbly bubbles?",
+      "q": "First, bath time! Should Kam play with the rubber duck, or the bubbly bubbles?",
       "key": "bath",
       "opts": [
        {
@@ -1149,8 +1149,8 @@
      "pose": "celebrate",
      "text": {
       "if": "bath",
-      "duck": "Splish splash, quack quack! Next, Cam brushed her teeth. Top teeth, bottom teeth, brush brush brush!",
-      "bubbles": "Pop, pop, pop went the bubbles! Next, Cam brushed her teeth. Top teeth, bottom teeth, brush brush brush!"
+      "duck": "Splish splash, quack quack! Next, Kam brushed her teeth. Top teeth, bottom teeth, brush brush brush!",
+      "bubbles": "Pop, pop, pop went the bubbles! Next, Kam brushed her teeth. Top teeth, bottom teeth, brush brush brush!"
      },
      "taps": [
       [
@@ -1180,7 +1180,7 @@
      "scene": "bedroom",
      "pose": "thinking",
      "choice": {
-      "q": "Which pajamas should Cam wear? Twinkly stars, or little hearts?",
+      "q": "Which pajamas should Kam wear? Twinkly stars, or little hearts?",
       "key": "pj",
       "opts": [
        {
@@ -1204,8 +1204,8 @@
      "pose": "reading",
      "text": {
       "if": "pj",
-      "stars": "In her cozy star pajamas, Cam picked a bedtime book and snuggled her teddy bear.",
-      "hearts": "In her cozy heart pajamas, Cam picked a bedtime book and snuggled her teddy bear."
+      "stars": "In her cozy star pajamas, Kam picked a bedtime book and snuggled her teddy bear.",
+      "hearts": "In her cozy heart pajamas, Kam picked a bedtime book and snuggled her teddy bear."
      },
      "taps": [
       [
@@ -1239,7 +1239,7 @@
        80,
        16,
        "lullaby",
-       "Goodnight, Cam.",
+       "Goodnight, Kam.",
        1.3
       ],
       [
@@ -1272,20 +1272,20 @@
        "say": "Happy! What a lovely day!"
       }
      ],
-     "text": "How does Cam feel at bedtime?"
+     "text": "How does Kam feel at bedtime?"
     }
    ]
   },
   {
    "id": "story7",
-   "title": "Diva Cam Under the Sea",
+   "title": "Diva Kam Under the Sea",
    "cover": "🐬",
    "color": "var(--sky)",
    "pages": [
     {
      "scene": "sea",
      "pose": "idle_wave",
-     "text": "Splash! Diva Cam put on her bubble helmet and swam down, down, down under the sea.",
+     "text": "Splash! Diva Kam put on her bubble helmet and swam down, down, down under the sea.",
      "taps": [
       [
        "🐬",
@@ -1318,7 +1318,7 @@
     {
      "scene": "sea",
      "pose": "thinking",
-     "text": "Dolphin was sad. \"My friend Sea Turtle is lost. Can you help me find her?\" \"Yes!\" said Cam. \"Let's look together!\"",
+     "text": "Dolphin was sad. \"My friend Sea Turtle is lost. Can you help me find her?\" \"Yes!\" said Kam. \"Let's look together!\"",
      "taps": [
       [
        "🐬",
@@ -1393,8 +1393,8 @@
      "pose": "celebrate",
      "text": {
       "if": "play",
-      "race": "Swish, swish! Cam, Dolphin, and Sea Turtle raced the seahorses. Everybody was a winner!",
-      "count": "One starfish, two starfish, three starfish! Cam counted all the starfish on the sand."
+      "race": "Swish, swish! Kam, Dolphin, and Sea Turtle raced the seahorses. Everybody was a winner!",
+      "count": "One starfish, two starfish, three starfish! Kam counted all the starfish on the sand."
      },
      "taps": [
       [
@@ -1430,7 +1430,7 @@
     {
      "scene": "sea",
      "pose": "singing",
-     "text": "Then Cam sang a bubbly song. Blub, blub, la la la! All the sea friends sang along.",
+     "text": "Then Kam sang a bubbly song. Blub, blub, la la la! All the sea friends sang along.",
      "taps": [
       [
        "🐠",
@@ -1462,20 +1462,20 @@
      "scene": "sea",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she helped Dolphin find his friend?"
+     "text": "How did Kam feel when she helped Dolphin find his friend?"
     }
    ]
   },
   {
    "id": "story8",
-   "title": "Diva Cam Blasts Off to Space",
+   "title": "Diva Kam Blasts Off to Space",
    "cover": "🚀",
    "color": "var(--lav)",
    "pages": [
     {
      "scene": "space",
      "pose": "idle_wave",
-     "text": "Diva Cam climbed into her sparkly rocket. Seat belt on! Helmet on! Ready to fly to the stars!",
+     "text": "Diva Kam climbed into her sparkly rocket. Seat belt on! Helmet on! Ready to fly to the stars!",
      "taps": [
       [
        "🚀",
@@ -1525,7 +1525,7 @@
     {
      "scene": "space",
      "pose": "celebrate",
-     "text": "Whoosh! The rocket flew past the moon and the stars. Then Cam saw a little green friend waving hello.",
+     "text": "Whoosh! The rocket flew past the moon and the stars. Then Kam saw a little green friend waving hello.",
      "taps": [
       [
        "👽",
@@ -1560,7 +1560,7 @@
     {
      "scene": "space",
      "pose": "thinking",
-     "text": "\"I'm Bleep,\" said the little alien. \"I'm new here, and I don't have a friend yet.\" Cam smiled. \"I'll be your friend!\"",
+     "text": "\"I'm Bleep,\" said the little alien. \"I'm new here, and I don't have a friend yet.\" Kam smiled. \"I'll be your friend!\"",
      "taps": [
       [
        "👽",
@@ -1578,7 +1578,7 @@
      "scene": "space",
      "pose": "thinking",
      "choice": {
-      "q": "What should Cam and Bleep do? Bounce on the moon, or ride a shooting star?",
+      "q": "What should Kam and Bleep do? Bounce on the moon, or ride a shooting star?",
       "key": "fun",
       "opts": [
        {
@@ -1602,8 +1602,8 @@
      "pose": "dancing",
      "text": {
       "if": "fun",
-      "bounce": "Boing! Boing! Cam and Bleep bounced so high on the soft moon. They giggled and giggled!",
-      "ride": "Wheee! Cam and Bleep rode a shooting star all the way around the planet!"
+      "bounce": "Boing! Boing! Kam and Bleep bounced so high on the soft moon. They giggled and giggled!",
+      "ride": "Wheee! Kam and Bleep rode a shooting star all the way around the planet!"
      },
      "taps": [
       [
@@ -1647,7 +1647,7 @@
        80,
        60,
        "chime",
-       "Bye bye, Diva Cam!",
+       "Bye bye, Diva Kam!",
        1.2,
        "hop"
       ],
@@ -1668,12 +1668,12 @@
       {
        "v": "happy",
        "icon": "😊",
-       "say": "Happy! Cam made a new friend!"
+       "say": "Happy! Kam made a new friend!"
       },
       {
        "v": "kind",
        "icon": "💜",
-       "say": "Kind! Cam was kind to Bleep!"
+       "say": "Kind! Kam was kind to Bleep!"
       },
       {
        "v": "excited",
@@ -1681,20 +1681,20 @@
        "say": "Excited! Space is so much fun!"
       }
      ],
-     "text": "How did Cam feel when she made a new friend?"
+     "text": "How did Kam feel when she made a new friend?"
     }
    ]
   },
   {
    "id": "story9",
-   "title": "Cam and the Snowy Day Surprise",
+   "title": "Kam and the Snowy Day Surprise",
    "cover": "⛄",
    "color": "var(--sky)",
    "pages": [
     {
      "scene": "winter",
      "pose": "idle_wave",
-     "text": "Diva Cam looked out the window. Snow! Soft, white snow was everywhere! She put on her warm coat and ran outside.",
+     "text": "Diva Kam looked out the window. Snow! Soft, white snow was everywhere! She put on her warm coat and ran outside.",
      "taps": [
       [
        "❄️",
@@ -1721,7 +1721,7 @@
     {
      "scene": "winter",
      "pose": "thinking",
-     "text": "\"Let's build a snowman!\" said Cam. She rolled a big ball, a middle ball, and a little ball. Roll, roll, roll!",
+     "text": "\"Let's build a snowman!\" said Kam. She rolled a big ball, a middle ball, and a little ball. Roll, roll, roll!",
      "taps": [
       [
        "⛄",
@@ -1747,7 +1747,7 @@
      "scene": "winter",
      "pose": "thinking",
      "choice": {
-      "q": "The snowman is cold! Should Cam give him a warm hat, or cozy mittens?",
+      "q": "The snowman is cold! Should Kam give him a warm hat, or cozy mittens?",
       "key": "warm",
       "opts": [
        {
@@ -1771,8 +1771,8 @@
      "pose": "celebrate",
      "text": {
       "if": "warm",
-      "hat": "Cam put the fuzzy hat on the snowman. He smiled a big smile! \"Thank you, Superstar!\"",
-      "mittens": "Cam put the cozy mittens on the snowman. He waved hello! \"Thank you, Superstar!\""
+      "hat": "Kam put the fuzzy hat on the snowman. He smiled a big smile! \"Thank you, Superstar!\"",
+      "mittens": "Kam put the cozy mittens on the snowman. He waved hello! \"Thank you, Superstar!\""
      },
      "taps": [
       [
@@ -1833,7 +1833,7 @@
     {
      "scene": "winter",
      "pose": "reading",
-     "text": "Brrr! It was time to warm up. Cam made hot cocoa for Penguin and Polar Bear. Blow, blow, it's hot! Sip, sip. Yum!",
+     "text": "Brrr! It was time to warm up. Kam made hot cocoa for Penguin and Polar Bear. Blow, blow, it's hot! Sip, sip. Yum!",
      "taps": [
       [
        "☕",
@@ -1880,23 +1880,23 @@
       {
        "v": "kind",
        "icon": "💜",
-       "say": "Kind! Cam helped the snowman stay warm!"
+       "say": "Kind! Kam helped the snowman stay warm!"
       }
      ],
-     "text": "How did Cam feel on the snowy day?"
+     "text": "How did Kam feel on the snowy day?"
     }
    ]
   },
   {
    "id": "story10",
-   "title": "Beach Day with Diva Cam",
+   "title": "Beach Day with Diva Kam",
    "cover": "🏖️",
    "color": "var(--butter)",
    "pages": [
     {
      "scene": "beach",
      "pose": "idle_wave",
-     "text": "The sun was shining! Diva Cam put on her sun hat and walked on the warm sand. Swish, swash, went the waves.",
+     "text": "The sun was shining! Diva Kam put on her sun hat and walked on the warm sand. Swish, swash, went the waves.",
      "taps": [
       [
        "☀️",
@@ -1930,7 +1930,7 @@
      "scene": "beach",
      "pose": "thinking",
      "choice": {
-      "q": "What should Cam build in the sand? A tall sand castle, or a big sand turtle?",
+      "q": "What should Kam build in the sand? A tall sand castle, or a big sand turtle?",
       "key": "build",
       "opts": [
        {
@@ -1947,15 +1947,15 @@
        }
       ]
      },
-     "text": "What should Cam build?"
+     "text": "What should Kam build?"
     },
     {
      "scene": "beach",
      "pose": "celebrate",
      "text": {
       "if": "build",
-      "castle": "Scoop, pat, pat! Cam built a tall sand castle with a flag on top. It was beautiful!",
-      "turtle": "Scoop, pat, pat! Cam built a big sand turtle with a shell made of seashells. It was beautiful!"
+      "castle": "Scoop, pat, pat! Kam built a tall sand castle with a flag on top. It was beautiful!",
+      "turtle": "Scoop, pat, pat! Kam built a big sand turtle with a shell made of seashells. It was beautiful!"
      },
      "taps": [
       [
@@ -1991,7 +1991,7 @@
     {
      "scene": "beach",
      "pose": "thinking",
-     "text": "Oh no! A big wave came. Swoosh! Crab's little sand house washed away. Crab felt sad. \"I can help,\" said Cam.",
+     "text": "Oh no! A big wave came. Swoosh! Crab's little sand house washed away. Crab felt sad. \"I can help,\" said Kam.",
      "taps": [
       [
        "🦀",
@@ -2033,7 +2033,7 @@
         "n": "umbrella"
        }
       ],
-      "yes": "The big rock! The waves can't reach here. Cam and Crab built a new house together!",
+      "yes": "The big rock! The waves can't reach here. Kam and Crab built a new house together!",
       "hint": "The waves would get that one wet! Find the big rock!"
      },
      "text": "Find a safe spot for Crab!"
@@ -2041,7 +2041,7 @@
     {
      "scene": "beach",
      "pose": "dancing",
-     "text": "Crab danced a happy dance. Snip, snip, side to side! Then Cam and Crab shared a cold, yummy ice cream.",
+     "text": "Crab danced a happy dance. Snip, snip, side to side! Then Kam and Crab shared a cold, yummy ice cream.",
      "taps": [
       [
        "🍦",
@@ -2069,7 +2069,7 @@
      "scene": "beach",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she helped Crab build a new house?"
+     "text": "How did Kam feel when she helped Crab build a new house?"
     }
    ]
   },
@@ -2082,7 +2082,7 @@
     {
      "scene": "library",
      "pose": "reading",
-     "text": "Diva Cam loved the Story Lounge. So many books! Owl the book helper waved hello. \"Hoo hoo! Welcome, Superstar!\"",
+     "text": "Diva Kam loved the Story Lounge. So many books! Owl the book helper waved hello. \"Hoo hoo! Welcome, Superstar!\"",
      "taps": [
       [
        "🦉",
@@ -2208,7 +2208,7 @@
      "scene": "library",
      "pose": "thinking",
      "choice": {
-      "q": "The alphabet book is fixed! Which story should Cam read next? The silly dinosaur, or the dancing pig?",
+      "q": "The alphabet book is fixed! Which story should Kam read next? The silly dinosaur, or the dancing pig?",
       "key": "book",
       "opts": [
        {
@@ -2232,8 +2232,8 @@
      "pose": "reading",
      "text": {
       "if": "book",
-      "dino": "Cam read the silly dinosaur story to Owl. The dinosaur danced and stomped and roared! Owl laughed and laughed.",
-      "pig": "Cam read the dancing pig story to Owl. The pig twirled and twirled in the mud! Owl laughed and laughed."
+      "dino": "Kam read the silly dinosaur story to Owl. The dinosaur danced and stomped and roared! Owl laughed and laughed.",
+      "pig": "Kam read the dancing pig story to Owl. The pig twirled and twirled in the mud! Owl laughed and laughed."
      },
      "taps": [
       [
@@ -2269,7 +2269,7 @@
       {
        "v": "proud",
        "icon": "🌟",
-       "say": "Proud! Cam knows her letters!"
+       "say": "Proud! Kam knows her letters!"
       },
       {
        "v": "happy",
@@ -2279,16 +2279,16 @@
       {
        "v": "helpful",
        "icon": "🤝",
-       "say": "Helpful! Cam helped Owl fix the book!"
+       "say": "Helpful! Kam helped Owl fix the book!"
       }
      ],
-     "text": "How did Cam feel when she fixed the alphabet book?"
+     "text": "How did Kam feel when she fixed the alphabet book?"
     }
    ]
   },
   {
    "id": "story12",
-   "title": "Cam and the Brave Little Bunny",
+   "title": "Kam and the Brave Little Bunny",
    "cover": "🐰",
    "color": "var(--mint)",
    "pages": [
@@ -2320,7 +2320,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "Cam sat close to Bunny. \"It's okay to feel scared,\" she said softly. \"I'm right here with you.\"",
+     "text": "Kam sat close to Bunny. \"It's okay to feel scared,\" she said softly. \"I'm right here with you.\"",
      "taps": [
       [
        "🐰",
@@ -2337,7 +2337,7 @@
     {
      "scene": "garden",
      "pose": "thinking",
-     "text": "\"Let's take a big breath,\" said Cam. \"Smell the flower... and blow out the candle.\" Bunny breathed in, and breathed out.",
+     "text": "\"Let's take a big breath,\" said Kam. \"Smell the flower... and blow out the candle.\" Bunny breathed in, and breathed out.",
      "taps": [
       [
        "🌸",
@@ -2387,7 +2387,7 @@
      "pose": "singing",
      "text": {
       "if": "brave",
-      "sing": "Cam and Bunny sang, \"I am brave, I am strong, I can sing my brave song!\" Bunny stopped shaking.",
+      "sing": "Kam and Bunny sang, \"I am brave, I am strong, I can sing my brave song!\" Bunny stopped shaking.",
       "count": "One drop, two drops, three drops, four, five! Bunny counted and counted, and she stopped shaking."
      },
      "taps": [
@@ -2463,7 +2463,7 @@
       {
        "v": "kind",
        "icon": "💜",
-       "say": "Kind! Cam stayed with her friend!"
+       "say": "Kind! Kam stayed with her friend!"
       }
      ],
      "text": "How did Bunny feel at the end?"
@@ -2472,14 +2472,14 @@
   },
   {
    "id": "story13",
-   "title": "Diva Cam's Big Birthday Party",
+   "title": "Diva Kam's Big Birthday Party",
    "cover": "🎂",
    "color": "var(--peach)",
    "pages": [
     {
      "scene": "stage",
      "pose": "celebrate",
-     "text": "Today was a very special day. It was Kitty's birthday! Diva Cam wanted to throw the best party ever.",
+     "text": "Today was a very special day. It was Kitty's birthday! Diva Kam wanted to throw the best party ever.",
      "taps": [
       [
        "🐱",
@@ -2515,7 +2515,7 @@
      "scene": "stage",
      "pose": "thinking",
      "choice": {
-      "q": "What kind of cake should Cam make? Chocolate, or strawberry?",
+      "q": "What kind of cake should Kam make? Chocolate, or strawberry?",
       "key": "cake",
       "opts": [
        {
@@ -2664,7 +2664,7 @@
       {
        "v": "kind",
        "icon": "💜",
-       "say": "Kind! Cam made Kitty's day special!"
+       "say": "Kind! Kam made Kitty's day special!"
       },
       {
        "v": "silly",
@@ -2678,14 +2678,14 @@
   },
   {
    "id": "story14",
-   "title": "Diva Cam Plants a Garden",
+   "title": "Diva Kam Plants a Garden",
    "cover": "🌻",
    "color": "var(--mint)",
    "pages": [
     {
      "scene": "garden",
      "pose": "idle_wave",
-     "text": "Diva Cam found a tiny seed. \"I'm going to plant a flower!\" she said. She dug a little hole and put the seed inside.",
+     "text": "Diva Kam found a tiny seed. \"I'm going to plant a flower!\" she said. She dug a little hole and put the seed inside.",
      "taps": [
       [
        "🌱",
@@ -2760,7 +2760,7 @@
     {
      "scene": "garden",
      "pose": "thinking",
-     "text": "Cam waited and waited. Waiting is hard! Every day she gave the seed water and sang it a little song. Grow, little seed, grow!",
+     "text": "Kam waited and waited. Waiting is hard! Every day she gave the seed water and sang it a little song. Grow, little seed, grow!",
      "taps": [
       [
        "🌱",
@@ -2847,12 +2847,12 @@
       {
        "v": "proud",
        "icon": "🌟",
-       "say": "Proud! Cam grew a flower!"
+       "say": "Proud! Kam grew a flower!"
       },
       {
        "v": "patient",
        "icon": "⏳",
-       "say": "Patient! Cam waited so nicely!"
+       "say": "Patient! Kam waited so nicely!"
       },
       {
        "v": "happy",
@@ -2860,20 +2860,20 @@
        "say": "Happy! Flowers make everyone smile!"
       }
      ],
-     "text": "How did Cam feel when her flower bloomed?"
+     "text": "How did Kam feel when her flower bloomed?"
     }
    ]
   },
   {
    "id": "story15",
-   "title": "Cam and the Magic Paintbrush",
+   "title": "Kam and the Magic Paintbrush",
    "cover": "🖌️",
    "color": "var(--butter)",
    "pages": [
     {
      "scene": "castle",
      "pose": "idle_wave",
-     "text": "Diva Cam found a sparkly paintbrush in the Design Studio. Whatever she painted came to life! Swish, swish, sparkle!",
+     "text": "Diva Kam found a sparkly paintbrush in the Design Studio. Whatever she painted came to life! Swish, swish, sparkle!",
      "taps": [
       [
        "🖌️",
@@ -2998,7 +2998,7 @@
        50,
        18,
        "twinkle",
-       "Thank you, Diva Cam!",
+       "Thank you, Diva Kam!",
        1.6,
        "spin"
       ],
@@ -3018,7 +3018,7 @@
      "scene": "rainbow",
      "pose": "thinking",
      "choice": {
-      "q": "What should Cam paint next? A friendly butterfly, or a happy sun?",
+      "q": "What should Kam paint next? A friendly butterfly, or a happy sun?",
       "key": "paint",
       "opts": [
        {
@@ -3035,15 +3035,15 @@
        }
       ]
      },
-     "text": "What should Cam paint?"
+     "text": "What should Kam paint?"
     },
     {
      "scene": "garden",
      "pose": "dancing",
      "text": {
       "if": "paint",
-      "butterfly": "Swish! The butterfly flew right off the paper and danced with Cam and Cloud!",
-      "sun": "Swish! The happy sun floated up into the sky and shined on Cam and Cloud!"
+      "butterfly": "Swish! The butterfly flew right off the paper and danced with Kam and Cloud!",
+      "sun": "Swish! The happy sun floated up into the sky and shined on Kam and Cloud!"
      },
      "taps": [
       [
@@ -3070,7 +3070,7 @@
      "scene": "garden",
      "pose": "celebrate",
      "feelings": true,
-     "text": "How did Cam feel when she helped Cloud?"
+     "text": "How did Kam feel when she helped Cloud?"
     }
    ]
   },
@@ -3083,7 +3083,7 @@
     {
      "scene": "forest",
      "pose": "idle_wave",
-     "text": "Diva Cam was walking in the forest when she heard a little voice. \"Hoo, hoo! Oh no! I can't see!\" It was Ollie the Owl.",
+     "text": "Diva Kam was walking in the forest when she heard a little voice. \"Hoo, hoo! Oh no! I can't see!\" It was Ollie the Owl.",
      "taps": [
       [
        "🦉",
@@ -3108,7 +3108,7 @@
     {
      "scene": "forest",
      "pose": "thinking",
-     "text": "\"I lost my glasses!\" said Ollie. \"Without them, everything looks blurry.\" \"Don't worry, Ollie,\" said Cam. \"I'll help you find them!\"",
+     "text": "\"I lost my glasses!\" said Ollie. \"Without them, everything looks blurry.\" \"Don't worry, Ollie,\" said Kam. \"I'll help you find them!\"",
      "taps": [
       [
        "🦉",
@@ -3126,7 +3126,7 @@
      "scene": "forest",
      "pose": "thinking",
      "choice": {
-      "q": "Where should Cam look first? Up in the tree, or down by the flowers?",
+      "q": "Where should Kam look first? Up in the tree, or down by the flowers?",
       "key": "look",
       "opts": [
        {
@@ -3143,15 +3143,15 @@
        }
       ]
      },
-     "text": "Where should Cam look?"
+     "text": "Where should Kam look?"
     },
     {
      "scene": "forest",
      "pose": "detective",
      "text": {
       "if": "look",
-      "tree": "Cam looked up, up, up in the tree. She found a nest, a leaf, and a sleepy squirrel. But no glasses!",
-      "flowers": "Cam looked down, down, down by the flowers. She found a bee, a ladybug, and a snail. But no glasses!"
+      "tree": "Kam looked up, up, up in the tree. She found a nest, a leaf, and a sleepy squirrel. But no glasses!",
+      "flowers": "Kam looked down, down, down by the flowers. She found a bee, a ladybug, and a snail. But no glasses!"
      },
      "taps": [
       [
@@ -3198,7 +3198,7 @@
     {
      "scene": "library",
      "pose": "reading",
-     "text": "\"Hoo hoo! I can see!\" Ollie laughed and laughed. \"Thank you, Diva Cam! Let's read a book together!\"",
+     "text": "\"Hoo hoo! I can see!\" Ollie laughed and laughed. \"Thank you, Diva Kam! Let's read a book together!\"",
      "taps": [
       [
        "🦉",
@@ -3237,7 +3237,7 @@
     {
      "scene": "winter",
      "pose": "idle_wave",
-     "text": "It snowed all night! Diva Cam and Pip the Penguin ran outside. \"Let's make the biggest snowball ever!\" said Pip.",
+     "text": "It snowed all night! Diva Kam and Pip the Penguin ran outside. \"Let's make the biggest snowball ever!\" said Pip.",
      "taps": [
       [
        "🐧",
@@ -3314,7 +3314,7 @@
     {
      "scene": "winter",
      "pose": "hug",
-     "text": "\"We can push it together!\" said Cam. One, two, three, PUSH! When friends work together, big jobs feel little.",
+     "text": "\"We can push it together!\" said Kam. One, two, three, PUSH! When friends work together, big jobs feel little.",
      "taps": [
       [
        "🐧",
@@ -3407,10 +3407,10 @@
       {
        "v": "helpful",
        "icon": "🤝",
-       "say": "Helpful! Cam helped her friend!"
+       "say": "Helpful! Kam helped her friend!"
       }
      ],
-     "text": "How did Pip and Cam feel?"
+     "text": "How did Pip and Kam feel?"
     }
    ]
   },
@@ -3466,7 +3466,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "Diva Cam sat with Leo. \"How do you think Benny feels?\" Leo looked at Benny. \"Sad,\" said Leo quietly.",
+     "text": "Diva Kam sat with Leo. \"How do you think Benny feels?\" Leo looked at Benny. \"Sad,\" said Leo quietly.",
      "taps": [
       [
        "🦁",
@@ -3546,7 +3546,7 @@
     {
      "scene": "stage",
      "pose": "singing",
-     "text": "Then all the friends came to play. Pip had a bell, Daisy had a shaker, and Cam sang! Sharing made a whole band!",
+     "text": "Then all the friends came to play. Pip had a bell, Daisy had a shaker, and Kam sang! Sharing made a whole band!",
      "taps": [
       [
        "🐧",
@@ -3661,7 +3661,7 @@
     {
      "scene": "castle",
      "pose": "hug",
-     "text": "\"Oh no, I'm sorry!\" said Ellie. \"Bless you!\" said Cam. \"It's okay! Accidents happen. Let's find everything together!\"",
+     "text": "\"Oh no, I'm sorry!\" said Ellie. \"Bless you!\" said Kam. \"It's okay! Accidents happen. Let's find everything together!\"",
      "taps": [
       [
        "🐘",
@@ -3800,7 +3800,7 @@
      "scene": "garden",
      "pose": "thinking",
      "find": {
-      "q": "Cam needs to stay dry too. What should she take? Tap the umbrella!",
+      "q": "Kam needs to stay dry too. What should she take? Tap the umbrella!",
       "opts": [
        {
         "e": "🕶️",
@@ -3824,7 +3824,7 @@
     {
      "scene": "garden",
      "pose": "dancing",
-     "text": "Look, a puddle! Tico and Cam jumped in! SPLASH! Splish, splash, splosh! The water went everywhere!",
+     "text": "Look, a puddle! Tico and Kam jumped in! SPLASH! Splish, splash, splosh! The water went everywhere!",
      "taps": [
       [
        "💦",
@@ -3876,7 +3876,7 @@
      "pose": "celebrate",
      "text": {
       "if": "rain",
-      "boat": "Cam folded a little paper boat. It floated across the big puddle! \"Ahoy!\" said Tico.",
+      "boat": "Kam folded a little paper boat. It floated across the big puddle! \"Ahoy!\" said Tico.",
       "worms": "They found three wiggly worms enjoying the rain! \"Hello, worms!\" said Tico."
      },
      "taps": [
@@ -3982,7 +3982,7 @@
     {
      "scene": "stage",
      "pose": "thinking",
-     "text": "\"I don't know how to dance,\" said Daisy. Diva Cam smiled. \"Dancing is just moving to the music. Any way you like!\"",
+     "text": "\"I don't know how to dance,\" said Daisy. Diva Kam smiled. \"Dancing is just moving to the music. Any way you like!\"",
      "taps": [
       [
        "🐥",
@@ -4185,7 +4185,7 @@
     {
      "scene": "bedroom",
      "pose": "hug",
-     "text": "\"It's okay to feel grumpy,\" said Diva Cam. \"Let's go to the Chill Lounge, where it is calm and cozy.\"",
+     "text": "\"It's okay to feel grumpy,\" said Diva Kam. \"Let's go to the Chill Lounge, where it is calm and cozy.\"",
      "taps": [
       [
        "🛋️",
@@ -4227,7 +4227,7 @@
      "text": {
       "if": "calm",
       "breathe": "Fifi breathed in slowly, like smelling a flower. Then she breathed out slowly, like blowing a bubble. In, and out.",
-      "hug": "Diva Cam gave Fifi a big, cozy hug. Squeeze! Fifi felt warm and safe."
+      "hug": "Diva Kam gave Fifi a big, cozy hug. Squeeze! Fifi felt warm and safe."
      },
      "taps": [
       [
@@ -4309,7 +4309,7 @@
     {
      "scene": "tea",
      "pose": "idle_wave",
-     "text": "One night, Diva Cam looked up at the sky. \"One little star is missing!\" she said. \"Where did it go?\"",
+     "text": "One night, Diva Kam looked up at the sky. \"One little star is missing!\" she said. \"Where did it go?\"",
      "taps": [
       [
        "🌙",
@@ -4375,7 +4375,7 @@
     {
      "scene": "garden",
      "pose": "hug",
-     "text": "The little star was sleepy and a bit scared. \"I want to go home to the sky,\" it whispered. \"We will help you!\" said Diva Cam.",
+     "text": "The little star was sleepy and a bit scared. \"I want to go home to the sky,\" it whispered. \"We will help you!\" said Diva Kam.",
      "taps": [
       [
        "⭐",
@@ -4444,7 +4444,7 @@
     {
      "scene": "bedroom",
      "pose": "sleepy",
-     "text": "The little star twinkled brighter than ever. \"Goodnight, Diva Cam!\" Goodnight, little star.",
+     "text": "The little star twinkled brighter than ever. \"Goodnight, Diva Kam!\" Goodnight, little star.",
      "taps": [
       [
        "⭐",
@@ -4516,7 +4516,7 @@
     {
      "scene": "beach",
      "pose": "thinking",
-     "text": "\"Time for a bath!\" said Diva Cam. Ellie filled her long trunk with water and sprayed it, whoosh!",
+     "text": "\"Time for a bath!\" said Diva Kam. Ellie filled her long trunk with water and sprayed it, whoosh!",
      "taps": [
       [
        "💦",
@@ -4623,7 +4623,7 @@
     {
      "scene": "beach",
      "pose": "celebrate",
-     "text": "Now Ellie was clean and shiny! \"Thank you, Cam!\" she said, and gave a happy trumpet. Toot, toot!",
+     "text": "Now Ellie was clean and shiny! \"Thank you, Kam!\" she said, and gave a happy trumpet. Toot, toot!",
      "taps": [
       [
        "🎺",

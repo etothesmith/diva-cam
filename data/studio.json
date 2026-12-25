@@ -5,7 +5,7 @@
    "id": "cam_wave",
    "e": "💃",
    "prop": "cam.idle_wave",
-   "name": "a Diva Cam"
+   "name": "a Diva Kam"
   },
   {
    "id": "star",
@@ -112,7 +112,7 @@
    "id": "cam_dance",
    "e": "💃",
    "prop": "cam.dancing",
-   "name": "a dancing Diva Cam"
+   "name": "a dancing Diva Kam"
   },
   {
    "id": "teddy",
@@ -133,7 +133,7 @@
    "id": "cam_sing",
    "e": "🎤",
    "prop": "cam.singing",
-   "name": "a singing Diva Cam"
+   "name": "a singing Diva Kam"
   },
   {
    "id": "fox",
@@ -149,7 +149,7 @@
    "id": "cam_cheer",
    "e": "🎉",
    "prop": "cam.celebrate",
-   "name": "a cheering Diva Cam"
+   "name": "a cheering Diva Kam"
   },
   {
    "id": "sun",

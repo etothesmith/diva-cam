@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Copy the narrator clips both princess apps share.
 
-Princess Genesis and Princess Cam speak the same lines except the ones with a name in them, so clips made
+Princess Genesis and Diva Kam speak the same lines except the ones with a name in them, so clips made
 for one work in the other. Usage: python3 tools/sync_shared_voice.py <folder of a princess-genesis checkout>
 Only copies clips for lines this app speaks, then refreshes index.json from the files on disk."""
 import json, os, shutil, sys

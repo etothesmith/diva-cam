@@ -1,7 +1,7 @@
-# Cam Learning App — Sing-Along Songs Module (Implementation Prompt for Claude)
+# Kam Learning App — Sing-Along Songs Module (Implementation Prompt for Claude)
 
 ## 1. Objective
-Implement a joyful, preschool-friendly **Sing-Along Songs** section into the **Cam Learning App** using the 6 educational call-and-repeat songs packaged in `data/songs_data.json` (and `data/singAlongModule.js`).
+Implement a joyful, preschool-friendly **Sing-Along Songs** section into the **Kam Learning App** using the 6 educational call-and-repeat songs packaged in `data/songs_data.json` (and `data/singAlongModule.js`).
 
 Every song is designed for a 3-year-old preschool learner, matching the app's **soft 2D pastel storybook cartoon** aesthetic (clean dark outlines, flat pastel colors: lavender, sky blue, butter yellow, mint, peach, soft gold).
 
@@ -19,7 +19,7 @@ Before finalizing all artwork hooks, **Claude must generate ready-to-paste image
   - Our app will chroma-key out `#FF00FF` at runtime (or slice the 3x3 grid into individual transparent PNG sprites).
 
 ### Deliverable Required From Claude:
-1. **Build the complete Sing-Along UI & Audio Engine** in the Cam Learning App (see Section 3 below) with clean fallback SVG/emoji/placeholder rendering so the module works immediately even before the final Gemini PNGs are dropped in.
+1. **Build the complete Sing-Along UI & Audio Engine** in the Kam Learning App (see Section 3 below) with clean fallback SVG/emoji/placeholder rendering so the module works immediately even before the final Gemini PNGs are dropped in.
 2. **Output a dedicated `GEMINI_ASSET_PROMPTS.md` checklist** (or print a copy-paste block at the end of your response) containing exact, copy-pasteable Gemini prompts for:
    - All **6 Song Background Scenes** (`bg_shapes_playroom.png`, `bg_numbers_parade.png`, `bg_letters_stage.png`, `bg_phonics_meadow.png`, `bg_self_esteem_rainbow.png`, `bg_sports_field.png`)
    - All **Song Sprite Sheets** on `#FF00FF` magenta (Shapes, Numbers, Letters, Phonics A–L across two 3x3 sheets, Self-Esteem badges, and Sports items)

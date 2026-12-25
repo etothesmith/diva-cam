@@ -1,5 +1,5 @@
-/* MODULE 2 — SING-ALONG STAGE: "Sing with Diva Cam!"
-   Call-and-response songs (Cam sings a line, then "Your turn!"), Web Audio melodies,
+/* MODULE 2 — SING-ALONG STAGE: "Sing with Diva Kam!"
+   Call-and-response songs (Kam sings a line, then "Your turn!"), Web Audio melodies,
    tappable instruments, and optional Mic Mode that reacts to loudness only (nothing recorded). */
 (function () {
   const { $, $$, wait } = PG.ui;
@@ -101,7 +101,7 @@
 
     for (let li = 0; li < song.lines.length && alive; li++) {
       const line = song.lines[li];
-      // 1) Cam sings
+      // 1) Kam sings
       await singLine(root, song, line, 'cam', li);
       if (!alive) break;
       // 2) Your turn
@@ -118,7 +118,7 @@
     const lyric = $('.lyric', root), badge = $('.turn-badge', root), vis = $('.song-visual', root), hero = $('.stage-hero', root);
     const words = line.text.split(/\s+/);
     lyric.innerHTML = words.map(w => `<span class="w">${w}</span>`).join(' ');
-    badge.innerHTML = who === 'cam' ? '⭐ Cam sings' : '🎤 Your turn!';
+    badge.innerHTML = who === 'cam' ? '⭐ Kam sings' : '🎤 Your turn!';
     badge.className = 'turn-badge ' + who;
     PG.setPose(hero, who === 'cam' ? 'singing' : 'thinking', { cls: 'cam-lg bob tappable' });
     $('.stage-hero', root).onclick = () => heroTap(root);

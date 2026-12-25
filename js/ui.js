@@ -120,7 +120,7 @@
       </div>`;
     document.body.appendChild(ov);
     UI.confetti(); PG.audio.fanfare(); if (PG.spr) (async () => { const h = $('.cele-hero', ov); while (h && h.isConnected && await PG.spr.play(h, PG.ui.shuffle(['jump', 'clap', 'twirl', 'dance']))) await UI.wait(500); })();
-    const opener = line || 'Hooray! You did it, Diva Cam!';
+    const opener = line || 'Hooray! You did it, Diva Kam!';
     const prize = s ? `You earned ${s.name} sticker!` : 'You are a superstar!';
     PG.app.setInstruction(prize + ' Tap the house to keep playing!', 'celebrate_generic');
     await PG.audio.say(opener);

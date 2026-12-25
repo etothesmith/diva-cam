@@ -1,4 +1,4 @@
-# ASSET_CHECKLIST.md — Princess Cam: Sing & Learn!
+# ASSET_CHECKLIST.md — Diva Kam: Sing & Learn!
 
 Drop each file into the folder shown, using the **exact filename**. No code changes needed. On load the app checks every slot, uses your file if it's there, and draws its built-in art if it isn't. The Grown-up Settings screen shows how many custom files it found.
 
@@ -6,11 +6,11 @@ Drop each file into the folder shown, using the **exact filename**. No code chan
 - PNG with a **transparent background** (or WebP). Animated slots can also take GIF / animated WebP.
 - Style: thick dark charcoal outlines (#2B2B2B), flat pastel colors with one soft shade tone, and no text, letters or numbers inside the art.
 - Palette: lavender #C9B6F2, sky blue #A9D6F5, butter yellow #FFE08A, mint #B6EBD3, peach #FFC9A8, soft pink #F9C6D8, gold #F7D774.
-- Put the subject in the center with a little padding. For Cam, keep the **same scale** in every pose: feet near the bottom edge, crown near the top.
+- Put the subject in the center with a little padding. For Kam, keep the **same scale** in every pose: feet near the bottom edge, crown near the top.
 
 ---
 
-## 1. Princess Cam poses — `assets/cam/`
+## 1. Diva Kam poses — `assets/cam/`
 
 Size: **720 × 900 px** (4:5 portrait, transparent), feet near the bottom edge, same scale in every pose. For each pose the app also uses a **dress layer** (`cam_<pose>_dress.png`) and a tiara position (`poses.js`), so dress-up can recolor the gown and swap crowns. I generate both from your art, so you never have to make them.
 
@@ -35,7 +35,7 @@ Every image slot is filled with Gemini art. The only open slots are the optional
 
 ## 2. Scenes — `assets/scenes/`
 
-Size: square (your Gemini scenes are 1024 × 1024, saved as JPEG), no transparency. The app fills the screen with them (`cover`) on both phones (portrait) and tablets (landscape), so keep the important parts in the **middle 60%** and keep the bottom third calm, because Cam and the buttons sit there.
+Size: square (your Gemini scenes are 1024 × 1024, saved as JPEG), no transparency. The app fills the screen with them (`cover`) on both phones (portrait) and tablets (landscape), so keep the important parts in the **middle 60%** and keep the bottom third calm, because Kam and the buttons sit there.
 
 | ✓ | Filename | Description |
 |---|---|---|
@@ -86,26 +86,26 @@ Size: **256 × 256 px**, transparent, one object centered (cut from your magenta
 | ✅ | `frog.png` | 🐸 | Sticker |
 | ✅ | `duck.png` | 🦆 | Bedtime story, sticker |
 
-Sticker extras (fox, whale, sun, ice cream) use their emoji. The four Princess Cam stickers use your pose art.
+Sticker extras (fox, whale, sun, ice cream) use their emoji. The four Diva Kam stickers use your pose art.
 
 ---
 
 ## 4. Coloring pages — `assets/coloring/`
 
-Size: **1024 × 1024 px**, **pure black line art on pure white**, thick even lines, closed shapes, no gray or shading. Each page already has built-in line art, so these are optional upgrades.
+Size: **900 × 1200 px portrait, a full scene from edge to edge**, **pure black line art on pure white**, thick even lines, closed shapes, no gray or shading. Each page already has built-in line art, so these are optional upgrades.
 
 | ✓ | Filename | Subject |
 |---|---|---|
-| ✅ | `coloring_01_princess.png` | Princess Cam waving |
-| ✅ | `coloring_02_castle.png` | Castle with towers and flags |
-| ✅ | `coloring_03_songbird.png` | Songbird on a branch with notes |
-| ✅ | `coloring_04_crown.png` | Royal crown with gems |
-| ✅ | `coloring_05_butterfly.png` | Butterfly and flowers |
-| ✅ | `coloring_06_cupcake.png` | Cupcake with hearts |
-| ✅ | `coloring_07_rainbow.png` | Rainbow, clouds and sun |
-| ✅ | `coloring_08_microphone.png` | Sparkle microphone with stars |
-| ✅ | `coloring_09_bunny.png` | Bunny with a carrot |
-| ✅ | `coloring_10_unicorn.png` | Unicorn face with stars |
+| ✅ | `full_princess.png` | Diva Kam waving |
+| ✅ | `full_castle.png` | Castle with towers and flags |
+| ✅ | `full_songbird.png` | Songbird on a branch with notes |
+| ✅ | `full_crown.png` | Royal crown with gems |
+| ✅ | `full_butterfly.png` | Butterfly and flowers |
+| ✅ | `full_cupcake.png` | Cupcake with hearts |
+| ✅ | `full_rainbow.png` | Rainbow, clouds and sun |
+| ✅ | `full_microphone.png` | Sparkle microphone with stars |
+| ✅ | `full_bunny.png` | Bunny with a carrot |
+| ✅ | `full_unicorn.png` | Unicorn face with stars |
 
 ## 5. Audio — `assets/audio/`
 
@@ -116,4 +116,4 @@ Size: **1024 × 1024 px**, **pure black line art on pure white**, thick even lin
 
 ## 6. App icons — `icons/`
 
-`icon-192.png` and `icon-512.png` are already generated from the built-in drawing. You can replace them with Gemini art: a square with Cam's face and crown centered on lavender, important parts inside the middle 80% (Android crops icons into a circle).
+`icon-192.png` and `icon-512.png` are already generated from the built-in drawing. You can replace them with Gemini art: a square with Kam's face and crown centered on lavender, important parts inside the middle 80% (Android crops icons into a circle).

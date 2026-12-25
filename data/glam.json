@@ -1,5 +1,5 @@
 {
- "_about": "Glam Studio (Cam): makeup on a face close-up, dress up, then a runway fashion show. face.* boxes are % of the face picture (x, y, w, h); cheeks are circles (x, y, r).",
+ "_about": "Glam Studio (Kam): makeup on a face close-up, dress up, then a runway fashion show. face.* boxes are % of the face picture (x, y, w, h); cheeks are circles (x, y, r).",
  "face": {
   "img": "assets/glam/diva_face.png",
   "lips": [
@@ -450,7 +450,7 @@
   "makeup": "Makeup time! Tap a makeup tool, then pick a color.",
   "dress": "Pick your outfit for the fashion show! Choose a color, a pattern, and a hat.",
   "showReady": "You look amazing! Are you ready for the fashion show? Tap the star!",
-  "intro": "Ladies and gentlemen, welcome to the fashion show! Here comes Diva Cam!",
+  "intro": "Ladies and gentlemen, welcome to the fashion show! Here comes Diva Kam!",
   "walk": "Walk, walk, walk down the runway!",
   "hip": "Strike a pose!",
   "kiss": "Blow a kiss to the crowd!",

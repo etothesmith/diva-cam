@@ -1,8 +1,8 @@
 name: Gemini narrator voice
 
 # Two jobs in one:
-#  1. Copy the clips Diva Cam shares with etothesmith/princess-genesis (no key needed).
-#  2. Make the lines only Diva Cam says with Gemini. This needs a repository secret named GEMINI_API_KEY
+#  1. Copy the clips Diva Kam shares with etothesmith/princess-genesis (no key needed).
+#  2. Make the lines only Diva Kam says with Gemini. This needs a repository secret named GEMINI_API_KEY
 #     (Settings → Secrets and variables → Actions). Without it, step 2 is skipped.
 on:
   schedule:
@@ -26,14 +26,14 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/etothesmith/princess-genesis "$RUNNER_TEMP/shared"
           python3 tools/sync_shared_voice.py "$RUNNER_TEMP/shared"
-          # lines only Cam says, made for Cam in the princess-genesis project ("cam-voice" branch)
+          # lines only Kam says, made for Kam in the princess-genesis project ("cam-voice" branch)
           if git clone -q --depth 1 --branch cam-voice https://github.com/etothesmith/princess-genesis "$RUNNER_TEMP/camonly"; then
             python3 tools/sync_shared_voice.py "$RUNNER_TEMP/camonly"
           fi
       - name: Install ffmpeg (prebuilt, fast)
         if: env.GEMINI_API_KEY != ''
         uses: FedericoCarboni/setup-ffmpeg@v3
-      - name: Make the lines only Diva Cam says
+      - name: Make the lines only Diva Kam says
         if: env.GEMINI_API_KEY != ''
         run: python3 tools/gemini_voice.py --mode full --voice Leda --pitch 1.06 --not-in "$RUNNER_TEMP/shared/assets/audio/voice/lines.json" --delay 1.5 --max-minutes 100
       - name: Save to the repo

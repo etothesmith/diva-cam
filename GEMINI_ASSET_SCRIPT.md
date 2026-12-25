@@ -1,10 +1,10 @@
 # GEMINI_ASSET_SCRIPT.md: what to ask Gemini for next
 
-**Status (Dec 22, 2026):** Cam is now **Diva Cam**. Poses, runway walk, cover, Glam House scenes, hats, fashion things and 4 coloring pages are done and in the app.
+**Status (Dec 22, 2026):** Kam is now **Diva Kam**. Poses, runway walk, cover, Glam House scenes, hats, fashion things and 4 coloring pages are done and in the app.
 
 **To add more:** attach `assets/cam/diva_idle_wave.png` and start with this:
 
-> Draw this exact same Diva Cam, a joyful little fashion superstar: same face, deep brown skin, one big fluffy coily puff on top and a small puff at the back, large purple ribbon bow, gold star sunglasses on top of her head, sparkly lavender bomber jacket with a gold star, lavender tutu skirt to her knees, white leggings, gold high-top sneakers. Soft 2D storybook cartoon, clean dark outlines, flat pastel colors, preschool-age and age-appropriate. No crown, no tiara, no castle, no text or logos.
+> Draw this exact same Diva Kam, a joyful little fashion superstar: same face, deep brown skin, one big fluffy coily puff on top and a small puff at the back, large purple ribbon bow, gold star sunglasses on top of her head, sparkly lavender bomber jacket with a gold star, lavender tutu skirt to her knees, white leggings, gold high-top sneakers. Soft 2D storybook cartoon, clean dark outlines, flat pastel colors, preschool-age and age-appropriate. No crown, no tiara, no castle, no text or logos.
 
 Rule for **every sprite or prop sheet**: *"Place everything on a completely flat pure #FF00FF magenta background, with lots of empty space between items, no shadows on the background, no grid lines, and never use magenta or hot pink inside the artwork."*
 
@@ -12,7 +12,7 @@ Rule for **every sprite or prop sheet**: *"Place everything on a completely flat
 
 ## Prompt C: three more poses (one sheet)
 
-> Using the style anchor, create a sprite sheet of Princess Cam in 3 new poses, full body, same scale as the attached sheet, side by side on flat #FF00FF magenta:
+> Using the style anchor, create a sprite sheet of Diva Kam in 3 new poses, full body, same scale as the attached sheet, side by side on flat #FF00FF magenta:
 > 1. **Sleepy**: in soft lavender star pajamas (no tiara), yawning sweetly with one hand over her mouth, holding a small cream teddy bear.
 > 2. **Detective**: in her lavender princess dress and tiara, holding a big gold magnifying glass up to one eye, curious happy face.
 > 3. **Hug**: in her lavender princess dress and tiara, arms wrapped in a warm hug around a small sky-blue songbird held to her chest, eyes closed and smiling.
@@ -26,7 +26,7 @@ App slots: `cam_sleepy.png` (bedtime story), `cam_detective.png` (crown-hunt sto
 Each one replaces an emoji in the app: story surprises, counting items, instruments, the sticker tray and rewards.
 
 **Prompt 2: animal friends sheet**
-> Using the style anchor (props only, no Cam), draw 9 separate cute storybook animals in a 3×3 arrangement on flat #FF00FF magenta, each one centered in its own space with lots of room between: a small sky-blue songbird, a white bunny, a grey kitty cat, a brown owl, a pastel unicorn with a gold horn, a green frog, a yellow rubber duck, a cream teddy bear, a little orange fox.
+> Using the style anchor (props only, no Kam), draw 9 separate cute storybook animals in a 3×3 arrangement on flat #FF00FF magenta, each one centered in its own space with lots of room between: a small sky-blue songbird, a white bunny, a grey kitty cat, a brown owl, a pastel unicorn with a gold horn, a green frog, a yellow rubber duck, a cream teddy bear, a little orange fox.
 
 **Prompt 3: royal treasures sheet**
 > Using the style anchor (props only), draw 9 separate items in a 3×3 arrangement on flat #FF00FF magenta: a gold royal crown with pastel gems, a sparkly lavender gem, a cupcake with lavender frosting and a cherry, a gold twinkle star, a lavender heart, a gold music note, a magic wand with a star tip, a woven royal basket (empty, seen from the front), a treasure chest (open lid, gold trim).
@@ -38,7 +38,7 @@ Each one replaces an emoji in the app: story surprises, counting items, instrume
 
 ## Prompt 5: scene backgrounds (one per chat message)
 
-Scenes are backgrounds only, with **no Cam in them**. Ask for **square, 2048×2048**, with the bottom third kept calm and simple because Cam and the big buttons sit there. Paste the style anchor, then:
+Scenes are backgrounds only, with **no Kam in them**. Ask for **square, 2048×2048**, with the bottom third kept calm and simple because Kam and the big buttons sit there. Paste the style anchor, then:
 
 > Create a square storybook background scene with no characters in it, soft pastel colors, gentle light, calm and simple in the bottom third, with no text. Scene: **___**
 
@@ -65,7 +65,7 @@ The app's paint bucket needs **pure black outlines on pure white**, with every a
 
 | Fill in the blank | App file (`assets/coloring/`) |
 |---|---|
-| Princess Cam (from the attached sheet) waving, full body, in her princess dress and tiara | `coloring_01_princess.png` |
+| Diva Kam (from the attached sheet) waving, full body, in her princess dress and tiara | `coloring_01_princess.png` |
 | a fairy-tale castle with three towers, flags, a door and a sun | `coloring_02_castle.png` |
 | a little songbird singing on a branch with music notes | `coloring_03_songbird.png` |
 | a big royal crown with gems, stars and diamonds around it | `coloring_04_crown.png` |
@@ -82,4 +82,4 @@ The app already has built-in line art for all 10, so these are upgrades. Any pag
 
 ## Optional: narrator voice clips
 
-If you want Cam or a narrator to sound like a real voice, generate MP3s for the lines in `AUDIO_SCRIPT.md`, naming each file after its line ID (example: `story1_p1.mp3`). Send them to me and I'll switch them on. Any line without a clip keeps the built-in voice.
+If you want Kam or a narrator to sound like a real voice, generate MP3s for the lines in `AUDIO_SCRIPT.md`, naming each file after its line ID (example: `story1_p1.mp3`). Send them to me and I'll switch them on. Any line without a clip keeps the built-in voice.

@@ -1,4 +1,4 @@
-/* MODULE 1 — ROYAL STORYTIME: "Cam's Enchanted Tales"
+/* MODULE 1 — ROYAL STORYTIME: "Kam's Enchanted Tales"
    Data-driven read-to-me stories with karaoke word highlighting, tap-to-animate surprises,
    gentle 2-way choices that change the scene, and an end-of-story feelings prompt. */
 (function () {
@@ -169,7 +169,7 @@
   async function showFeelings(root) {
     const box = $('.story-choices', root);
     const pg = story.pages[pageIdx];
-    const F = Array.isArray(pg.feelings) ? pg.feelings : [{ v: 'happy', icon: '😊', say: 'Happy! Cam felt so happy!' }, { v: 'kind', icon: '💜', say: 'Kind! Cam has a kind heart!' }, { v: 'proud', icon: '🌟', say: 'Proud! Cam felt proud of herself!' }];
+    const F = Array.isArray(pg.feelings) ? pg.feelings : [{ v: 'happy', icon: '😊', say: 'Happy! Kam felt so happy!' }, { v: 'kind', icon: '💜', say: 'Kind! Kam has a kind heart!' }, { v: 'proud', icon: '🌟', say: 'Proud! Kam felt proud of herself!' }];
     box.innerHTML = F.map(o => `<button class="choice-btn feel pop-in" data-v="${o.v}" aria-label="${o.v}">${o.icon}</button>`).join('');
     const ask = 'Was she ' + F.map(f => f.v).join('? ') + '? Tap a feeling!';
     PG.app.setInstruction(ask, `${story.id}_feelings`);

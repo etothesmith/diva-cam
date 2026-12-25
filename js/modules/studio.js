@@ -1,4 +1,4 @@
-/* MODULE 5 — ROYAL STICKER & DRESS-UP STUDIO: "Cam's Creation Castle"
+/* MODULE 5 — ROYAL STICKER & DRESS-UP STUDIO: "Kam's Creation Castle"
    Open-ended sticker canvas (place, drag, resize, spin, tap to wiggle/chime) + outfit & crown switcher */
 (function () {
   const { $, $$, pick } = PG.ui;
@@ -26,7 +26,7 @@
         <button class="sub-btn" data-a="dress" style="--c:var(--lav)" aria-label="Dress up"><span>👗</span><small>${PG.prop('handbag', '👜')}</small></button>
       </div></div>`;
     $$('.sub-btn', root).forEach(b => b.onclick = () => { A.sparkle(); PG.burst(b); (b.dataset.a === 'stickers' ? stickers : dress)(root); });
-    PG.app.instruct("It's the Design Studio! Tap the picture frame to play with your stickers, or the dress to dress up Diva Cam!", 'studio_menu');
+    PG.app.instruct("It's the Design Studio! Tap the picture frame to play with your stickers, or the dress to dress up Diva Kam!", 'studio_menu');
   }
 
   /* ---------------- STICKER CANVAS ---------------- */

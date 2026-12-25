@@ -89,13 +89,13 @@
 
   app.tour = (root, steps) => tour(root, steps);
   app.endTour = () => endTour();
-  const WELCOME = "Hi! I'm Diva Cam! Welcome to my Glam House! Tap a sparkly picture to play with me!";
+  const WELCOME = "Hi! I'm Diva Kam! Welcome to my Glam House! Tap a sparkly picture to play with me!";
 
   /* ------------------------- BUTTON TOUR -------------------------
-     After ▶ (and from the ❓ button on the castle), Cam points at each button and says what it does.
+     After ▶ (and from the ❓ button on the castle), Kam points at each button and says what it does.
      A tap anywhere moves to the next button; "Skip" ends the tour. Grown-ups can turn the start tour off in Settings. */
   const TOUR = [
-    { sel: '.hub-hero', id: 'tour_hello', say: "Hi! I'm Diva Cam! Let me show you what every button does!" },
+    { sel: '.hub-hero', id: 'tour_hello', say: "Hi! I'm Diva Kam! Let me show you what every button does!" },
     { sel: '.world-btn[data-w=story]', id: 'tour_story', say: "Storytime! Tap here, and I will read you fairy tales, and true stories about amazing women." },
     { sel: '.world-btn[data-w=stage]', id: 'tour_stage', say: "Sing-Along! Tap here to sing songs with me." },
     { sel: '.world-btn[data-w=abc]', id: 'tour_abc', say: "Sparkle ABCs! Tap here to play with letters and their sounds." },
@@ -137,7 +137,7 @@
       layer.onclick = () => { if (next) { PG.audio.pop && PG.audio.pop(); PG.audio.stopSpeech(); next(); } };
       const wait = ms => new Promise(r => setTimeout(r, ms));
       (async () => {
-        await wait(500);   // let the castle and Cam finish loading
+        await wait(500);   // let the castle and Kam finish loading
         for (const step of steps) {
           if (over) return;
           const el = step.el || document.querySelector(step.sel);
@@ -260,7 +260,7 @@
     $('#replayBtn').onclick = () => { PG.audio.xylo('G5'); app.speakInstruction(); };
     // Parent gate on the small gear (also requires a 3s hold inside)
     $('#gearBtn').onclick = async () => { PG.audio.stopSpeech(); if (await PG.ui.parentGate()) app.go('settings'); };
-    // keep a tiny pose sync: while narrator talks, Cam's mouth pulses (CSS on body.speaking)
+    // keep a tiny pose sync: while narrator talks, Kam's mouth pulses (CSS on body.speaking)
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       navigator.serviceWorker.register('sw.js').catch(() => {});
     }

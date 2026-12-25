@@ -1,4 +1,4 @@
-# AUDIO_SCRIPT.md — Princess Cam: Sing & Learn!
+# AUDIO_SCRIPT.md — Diva Kam: Sing & Learn!
 
 Every line the narrator speaks, with its **line ID**. To swap in a recorded / Gemini / ElevenLabs voice:
 
@@ -13,16 +13,16 @@ Voice direction: warm, smiley, storybook-narrator energy, about 10% slower than 
 
 | Line ID | Spoken line |
 |---|---|
-| `hub_welcome` | Hi! I'm Princess Cam! Welcome to my magic castle! Tap a sparkly picture to play with me! |
+| `hub_welcome` | Hi! I'm Diva Kam! Welcome to my magic castle! Tap a sparkly picture to play with me! |
 | `hub_story` | Royal Storytime! Let's read a magic story! |
 | `hub_stage` | The Sing-Along Stage! Let's sing together! |
 | `hub_abc` | The Letter Garden! Let's play with letters! |
 | `hub_count` | The Counting Castle! Let's count and sort! |
 | `hub_studio` | The Creation Castle! Let's make something beautiful! |
-| `(random tap on Cam)` | Hee hee! That tickles! / Hello, friend! I love to sing! / La la laaa! Pick a magic place to play! |
-| `celebrate_generic` | Hooray! You did it, Princess Cam! You earned *[sticker name]* sticker! Tap the castle to keep playing! *(dynamic — sticker name changes)* |
+| `(random tap on Kam)` | Hee hee! That tickles! / Hello, friend! I love to sing! / La la laaa! Pick a magic place to play! |
+| `celebrate_generic` | Hooray! You did it, Diva Kam! You earned *[sticker name]* sticker! Tap the castle to keep playing! *(dynamic — sticker name changes)* |
 | `(celebration openers)` | What a wonderful story! / What a beautiful singing voice! / You know your letter sounds! / Your tracing made the whole garden sparkle! / You are a super word builder! / You are a royal counting champion! / You know all your shapes! / You sorted all the colors of the rainbow! / You are a pattern princess! |
-| `(sticker names)` | a Princess Cam, a twinkly star, a purple heart, a royal crown, a music note, a little songbird, a bouncy bunny, a butterfly, a sparkle microphone, a yummy cupcake, a unicorn, a pretty flower, a shiny gem, a kitty cat, a wise owl, a fluffy cloud, a magic wand, a rainbow, a golden harp, a little drum, a sleepy moon, a dancing Princess Cam, a teddy bear, a rubber duck, a hoppy frog, a singing Princess Cam, a little fox, a happy whale, a cheering Princess Cam, a sunny sun, an ice cream |
+| `(sticker names)` | a Diva Kam, a twinkly star, a purple heart, a royal crown, a music note, a little songbird, a bouncy bunny, a butterfly, a sparkle microphone, a yummy cupcake, a unicorn, a pretty flower, a shiny gem, a kitty cat, a wise owl, a fluffy cloud, a magic wand, a rainbow, a golden harp, a little drum, a sleepy moon, a dancing Diva Kam, a teddy bear, a rubber duck, a hoppy frog, a singing Diva Kam, a little fox, a happy whale, a cheering Diva Kam, a sunny sun, an ice cream |
 
 ## Module 1 — Royal Storytime
 
@@ -30,51 +30,51 @@ Voice direction: warm, smiley, storybook-narrator energy, about 10% slower than 
 |---|---|
 | `story_shelf` | Welcome to the royal library! Pick a storybook, and I will read it to you! |
 | `story_turn` | Tap the arrow to turn the page! |
-| `story1_title` | Princess Cam and the Lost Songbird! |
-| `story1_p1` | Once upon a time, Princess Cam woke up in her sunny castle. She stretched up high and sang, la la la! |
+| `story1_title` | Diva Kam and the Lost Songbird! |
+| `story1_p1` | Once upon a time, Diva Kam woke up in her sunny castle. She stretched up high and sang, la la la! |
 | `(tap on page 1)` | Good morning, sunshine! |
 | `(tap on page 1)` | A pretty flower! |
 | `(tap on page 1)` | Meow! Good morning, Princess! |
-| `story1_p2` | Today is a special day! Should Princess Cam wear the sunny yellow gown, or the starry blue gown? |
+| `story1_p2` | Today is a special day! Should Diva Kam wear the sunny yellow gown, or the starry blue gown? |
 | `(story1_p2 choice: yellow)` | The sunny yellow gown! So bright and happy! |
 | `(story1_p2 choice: blue)` | The starry blue gown! It twinkles like the night sky! |
 | `(tap on page 2)` | A shiny crown! |
-| `story1_p3` | In the garden, Cam heard a tiny sound. Tweet... tweet... It was a little songbird. She lost her song! |
+| `story1_p3` | In the garden, Kam heard a tiny sound. Tweet... tweet... It was a little songbird. She lost her song! |
 | `(tap on page 3)` | Tweet... I lost my song... |
 | `(tap on page 3)` | Flutter flutter! |
 | `(tap on page 3)` | Sniff sniff! It smells sweet! |
-| `story1_p4` | "Do not worry, little bird," said Cam. "I will help you find your song!" They followed the sparkly music notes. |
+| `story1_p4` | "Do not worry, little bird," said Kam. "I will help you find your song!" They followed the sparkly music notes. |
 | `(tap on page 4)` | Ding! Ding! Ding! |
 | `(tap on page 4)` | Follow the music! |
 | `(tap on page 4)` | Hoo hoo! This way, Princess! |
 | `(tap on page 4)` | Hop hop hop! |
-| `story1_p5` | The songbird is shy. Should Cam sing loud like a lion, or soft like a lullaby? |
+| `story1_p5` | The songbird is shy. Should Kam sing loud like a lion, or soft like a lullaby? |
 | `(story1_p5 choice: loud)` | Loud like a lion! Roar-la-la! |
 | `(story1_p5 choice: soft)` | Soft like a lullaby. Shhh, la la la. |
 | `(tap on page 5)` | Tweet? |
-| `story1_p6 *(variant 1)*` | Cam sang LOUD like a brave lion! The songbird flapped her wings... and she sang too! Tweet tweet tweee! |
-| `story1_p6 *(variant 2)*` | Cam sang soft like a lullaby. The songbird listened... and she sang too! Tweet tweet tweee! |
+| `story1_p6 *(variant 1)*` | Kam sang LOUD like a brave lion! The songbird flapped her wings... and she sang too! Tweet tweet tweee! |
+| `story1_p6 *(variant 2)*` | Kam sang soft like a lullaby. The songbird listened... and she sang too! Tweet tweet tweee! |
 | `(tap on page 6)` | Tweet tweet tweee! I found my song! |
 | `(tap on page 6)` | La la laaa! |
 | `(tap on page 6)` | Twinkle twinkle! |
-| `story1_p7` | All the forest friends came to dance! The songbird found her song, because Princess Cam was kind and brave. |
+| `story1_p7` | All the forest friends came to dance! The songbird found her song, because Diva Kam was kind and brave. |
 | `(tap on page 7)` | Dance, dance! |
 | `(tap on page 7)` | Hooray, hooray! |
-| `(tap on page 7)` | Thank you, Princess Cam! |
+| `(tap on page 7)` | Thank you, Diva Kam! |
 | `(tap on page 7)` | Twirl, twirl! |
-| `story1_p8` | How did Cam feel when she helped her friend? |
+| `story1_p8` | How did Kam feel when she helped her friend? |
 | `story1_feelings` | Was she happy? kind? proud? Tap a feeling! |
-| `story2_title` | Cam's Starlight Tea Party! |
-| `story2_p1` | When the stars came out, Princess Cam made a starlight tea party for her friends! |
+| `story2_title` | Kam's Starlight Tea Party! |
+| `story2_p1` | When the stars came out, Diva Kam made a starlight tea party for her friends! |
 | `(tap on page 1)` | Hello, moon! |
 | `(tap on page 1)` | Twinkle! |
 | `(tap on page 1)` | Pour, pour, pour! |
-| `story2_p2` | What should Cam serve? Yummy cupcakes, or juicy strawberries? |
+| `story2_p2` | What should Kam serve? Yummy cupcakes, or juicy strawberries? |
 | `(story2_p2 choice: cupcake)` | Cupcakes! With sprinkles on top! |
 | `(story2_p2 choice: berry)` | Strawberries! Red and sweet! |
 | `(tap on page 2)` | I am hungry! |
-| `story2_p3 *(variant 1)*` | Bunny came. Kitty came. Owl came too! Cam shared the cupcakes with everyone. Sharing is caring! |
-| `story2_p3 *(variant 2)*` | Bunny came. Kitty came. Owl came too! Cam shared the strawberries with everyone. Sharing is caring! |
+| `story2_p3 *(variant 1)*` | Bunny came. Kitty came. Owl came too! Kam shared the cupcakes with everyone. Sharing is caring! |
+| `story2_p3 *(variant 2)*` | Bunny came. Kitty came. Owl came too! Kam shared the strawberries with everyone. Sharing is caring! |
 | `(tap on page 3)` | Thank you! |
 | `(tap on page 3)` | Meow, yummy! |
 | `(tap on page 3)` | Hoo! Delicious! |
@@ -82,29 +82,29 @@ Voice direction: warm, smiley, storybook-narrator energy, about 10% slower than 
 | `story2_p4` | Then they sang a starlight song together. Twinkle, twinkle, little star! |
 | `(tap on page 4)` | Twinkle, twinkle! |
 | `(tap on page 4)` | Little star! |
-| `story2_p5` | How did Cam feel when she shared with her friends? |
+| `story2_p5` | How did Kam feel when she shared with her friends? |
 | `story2_feelings` | Was she happy? kind? proud? Tap a feeling! |
-| `story3_title` | Princess Cam Finds Her Singing Voice! |
-| `story3_p1` | The royal music show was today! But Princess Cam felt a little bit nervous. Her tummy felt wiggly. |
+| `story3_title` | Diva Kam Finds Her Singing Voice! |
+| `story3_p1` | The royal music show was today! But Diva Kam felt a little bit nervous. Her tummy felt wiggly. |
 | `(tap on page 1)` | Testing, one, two! |
 | `(tap on page 1)` | Butterflies in my tummy! |
-| `story3_p2` | Owl said, "Take a big breath, Princess. Smell the flower... and blow out the candle." Cam took a big, slow breath. |
+| `story3_p2` | Owl said, "Take a big breath, Princess. Smell the flower... and blow out the candle." Kam took a big, slow breath. |
 | `(tap on page 2)` | Smell the flower... mmmm. |
 | `(tap on page 2)` | Blow out the candle... whoooo. |
 | `(tap on page 2)` | You can do it! |
-| `story3_p3` | What should Cam sing at the show? A happy bouncy song, or a sweet sleepy song? |
+| `story3_p3` | What should Kam sing at the show? A happy bouncy song, or a sweet sleepy song? |
 | `(story3_p3 choice: bouncy)` | A happy bouncy song! Boing boing! |
 | `(story3_p3 choice: sleepy)` | A sweet sleepy song. So gentle! |
-| `story3_p4 *(variant 1)*` | Cam stood on the big stage and sang her happy bouncy song. Her voice was beautiful! Everyone clapped! |
-| `story3_p4 *(variant 2)*` | Cam stood on the big stage and sang her sweet sleepy song. Her voice was beautiful! Everyone clapped! |
+| `story3_p4 *(variant 1)*` | Kam stood on the big stage and sang her happy bouncy song. Her voice was beautiful! Everyone clapped! |
+| `story3_p4 *(variant 2)*` | Kam stood on the big stage and sang her sweet sleepy song. Her voice was beautiful! Everyone clapped! |
 | `(tap on page 4)` | Clap clap clap! |
 | `(tap on page 4)` | You are a star! |
 | `(tap on page 4)` | Hooray! |
 | `(tap on page 4)` | Encore! |
-| `story3_p5` | How did Cam feel when she sang on the big stage? |
+| `story3_p5` | How did Kam feel when she sang on the big stage? |
 | `story3_feelings` | Was she happy? kind? proud? Tap a feeling! |
-| `story4_title` | Princess Cam and the Rainbow Bridge! |
-| `story4_p1` | After the rain, Princess Cam looked up at the sky. The rainbow bridge was there, but all of its colors were gone! |
+| `story4_title` | Diva Kam and the Rainbow Bridge! |
+| `story4_p1` | After the rain, Diva Kam looked up at the sky. The rainbow bridge was there, but all of its colors were gone! |
 | `(tap on page 1)` | Drip, drop! The rain is all done! |
 | `(tap on page 1)` | Peekaboo, sunshine! |
 | `story4_p2` | Let us find the colors to fix the bridge! First, red. Tap the red strawberry! |
@@ -117,67 +117,67 @@ Voice direction: warm, smiley, storybook-narrator energy, about 10% slower than 
 | `(story4_p4 right)` | Blue! Splash splash! |
 | `(story4_p4 hint)` | Ooh, that one is not blue. Find the big blue whale! |
 | `story4_p5` | Sparkle, sparkle! Red, orange, yellow, green, blue, and purple! The rainbow bridge was beautiful again! |
-| `(tap on page 5)` | Thank you, Princess Cam! |
+| `(tap on page 5)` | Thank you, Diva Kam! |
 | `(tap on page 5)` | Neigh! Hooray! |
-| `story4_p6` | How should Cam cross the rainbow bridge? Walk with tiny steps, or slide down? Wheee! |
+| `story4_p6` | How should Kam cross the rainbow bridge? Walk with tiny steps, or slide down? Wheee! |
 | `(story4_p6 choice: walk)` | Tiptoe, tiptoe, one step at a time! |
 | `(story4_p6 choice: slide)` | Wheeeee! Slide all the way down! |
-| `story4_p7 *(variant 1)*` | Tiptoe, tiptoe! Cam walked across the rainbow and waved to all her friends below! |
-| `story4_p7 *(variant 2)*` | Wheee! Cam slid down the rainbow and landed in a pile of soft flowers. Everyone laughed and clapped! |
+| `story4_p7 *(variant 1)*` | Tiptoe, tiptoe! Kam walked across the rainbow and waved to all her friends below! |
+| `story4_p7 *(variant 2)*` | Wheee! Kam slid down the rainbow and landed in a pile of soft flowers. Everyone laughed and clapped! |
 | `(tap on page 7)` | Again! Again! |
 | `(tap on page 7)` | So many colors! |
-| `story4_p8` | How did Cam feel when the rainbow came back? |
+| `story4_p8` | How did Kam feel when the rainbow came back? |
 | `story4_feelings` | Was she happy? kind? proud? Tap a feeling! |
-| `story5_title` | Cam and the Missing Crown! |
-| `story5_p1` | Oh no! Princess Cam woke up, and her sparkly tiara was gone! Where could it be? Let us be detectives! |
+| `story5_title` | Kam and the Missing Crown! |
+| `story5_p1` | Oh no! Diva Kam woke up, and her sparkly tiara was gone! Where could it be? Let us be detectives! |
 | `(tap on page 1)` | Let us look for clues! |
 | `(tap on page 1)` | Meow? Hee hee! |
-| `story5_p2` | Cam found sparkly footprints! They were shaped like stars. Tap the star! |
+| `story5_p2` | Kam found sparkly footprints! They were shaped like stars. Tap the star! |
 | `(story5_p2 right)` | A star! Let us follow the star footprints! |
 | `(story5_p2 hint)` | That is not a star. Find the pointy twinkly star! |
-| `story5_p3` | The star footprints went to the garden. "Bunny, have you seen my tiara?" asked Cam. "Hop hop! Look by the flowers!" |
+| `story5_p3` | The star footprints went to the garden. "Bunny, have you seen my tiara?" asked Kam. "Hop hop! Look by the flowers!" |
 | `(tap on page 3)` | Hop, hop! Look by the flowers! |
 | `(tap on page 3)` | Not here! |
 | `story5_p4` | Which flower has the sparkle? Tap the flower with the twinkle! |
 | `(story5_p4 right)` | Peek! Behind the pink flower was... Kitty! Wearing the tiara! |
 | `(story5_p4 hint)` | Look for the flower with the little sparkle! |
-| `story5_p5` | Kitty was playing dress up! Should Cam take turns with the tiara, or make Kitty a flower crown? |
-| `(story5_p5 choice: turns)` | Taking turns! First Kitty, then Cam! |
+| `story5_p5` | Kitty was playing dress up! Should Kam take turns with the tiara, or make Kitty a flower crown? |
+| `(story5_p5 choice: turns)` | Taking turns! First Kitty, then Kam! |
 | `(story5_p5 choice: make)` | A flower crown for Kitty! What a kind idea! |
-| `story5_p6 *(variant 1)*` | Cam and Kitty took turns wearing the tiara. Taking turns makes playing even more fun! |
-| `story5_p6 *(variant 2)*` | Cam made the prettiest flower crown for Kitty. Now they both looked like royal princesses! |
+| `story5_p6 *(variant 1)*` | Kam and Kitty took turns wearing the tiara. Taking turns makes playing even more fun! |
+| `story5_p6 *(variant 2)*` | Kam made the prettiest flower crown for Kitty. Now they both looked like royal princesses! |
 | `(tap on page 6)` | Thank you, Princess! Purrrr! |
 | `(tap on page 6)` | Sparkle sparkle! |
-| `story5_p7` | How did Cam feel when she shared with Kitty? |
+| `story5_p7` | How did Kam feel when she shared with Kitty? |
 | `story5_feelings` | Was she happy? kind? proud? Tap a feeling! |
-| `story6_title` | Princess Cam and the Sleepy Moon! |
-| `story6_p1` | The stars were twinkling over the castle. Yawn! It was almost bedtime for Princess Cam. |
+| `story6_title` | Diva Kam and the Sleepy Moon! |
+| `story6_p1` | The stars were twinkling over the castle. Yawn! It was almost bedtime for Diva Kam. |
 | `(tap on page 1)` | Goodnight, little princess! |
 | `(tap on page 1)` | Hoo hoo, sleepy time! |
-| `story6_p2` | First, bath time! Should Cam play with the rubber duck, or the bubbly bubbles? |
+| `story6_p2` | First, bath time! Should Kam play with the rubber duck, or the bubbly bubbles? |
 | `(story6_p2 choice: duck)` | Quack quack! The rubber duck! |
 | `(story6_p2 choice: bubbles)` | Pop pop pop! Bubbly bubbles! |
-| `story6_p3 *(variant 1)*` | Splish splash, quack quack! Next, Cam brushed her teeth. Top teeth, bottom teeth, brush brush brush! |
-| `story6_p3 *(variant 2)*` | Pop, pop, pop went the bubbles! Next, Cam brushed her teeth. Top teeth, bottom teeth, brush brush brush! |
+| `story6_p3 *(variant 1)*` | Splish splash, quack quack! Next, Kam brushed her teeth. Top teeth, bottom teeth, brush brush brush! |
+| `story6_p3 *(variant 2)*` | Pop, pop, pop went the bubbles! Next, Kam brushed her teeth. Top teeth, bottom teeth, brush brush brush! |
 | `(tap on page 3)` | Brush, brush, brush! Sparkly clean! |
 | `(tap on page 3)` | Splish splash! |
-| `story6_p4` | Which pajamas should Cam wear? Twinkly stars, or little hearts? |
+| `story6_p4` | Which pajamas should Kam wear? Twinkly stars, or little hearts? |
 | `(story6_p4 choice: stars)` | Twinkly star pajamas! |
 | `(story6_p4 choice: hearts)` | Little heart pajamas! |
-| `story6_p5 *(variant 1)*` | In her cozy star pajamas, Cam picked a bedtime book and snuggled her teddy bear. |
-| `story6_p5 *(variant 2)*` | In her cozy heart pajamas, Cam picked a bedtime book and snuggled her teddy bear. |
+| `story6_p5 *(variant 1)*` | In her cozy star pajamas, Kam picked a bedtime book and snuggled her teddy bear. |
+| `story6_p5 *(variant 2)*` | In her cozy heart pajamas, Kam picked a bedtime book and snuggled her teddy bear. |
 | `(tap on page 5)` | Snuggle, snuggle! |
 | `(tap on page 5)` | Once upon a time... |
 | `story6_p6` | Then she sang a soft lullaby. Goodnight moon. Goodnight stars. Goodnight castle. Goodnight, everyone. |
-| `(tap on page 6)` | Goodnight, Cam. |
+| `(tap on page 6)` | Goodnight, Kam. |
 | `(tap on page 6)` | Twinkle, twinkle. |
-| `story6_p7` | How does Cam feel at bedtime? |
+| `story6_p7` | How does Kam feel at bedtime? |
 | `(story6 feeling: cozy)` | Cozy! Warm and snuggly! |
 | `(story6 feeling: sleepy)` | Sleepy! Time to close our eyes! |
 | `(story6 feeling: happy)` | Happy! What a lovely day! |
 | `story6_feelings` | Was she cozy? sleepy? happy? Tap a feeling! |
-| `(feelings answers)` | Happy! Cam felt so happy! / Kind! Cam has a kind heart! / Proud! Cam felt proud of herself! … + "Every feeling is a good one to share. The end!" |
-| `(random tap on Cam)` | Hee hee! / La la la! / I love stories! / Tee hee, that tickles! |
+| `(feelings answers)` | Happy! Kam felt so happy! / Kind! Kam has a kind heart! / Proud! Kam felt proud of herself! … + "Every feeling is a good one to share. The end!" |
+| `(random tap on Kam)` | Hee hee! / La la la! / I love stories! / Tee hee, that tickles! |
 
 ## Module 2 — Sing-Along Stage (lyrics)
 
@@ -193,12 +193,12 @@ Voice direction: warm, smiley, storybook-narrator energy, about 10% slower than 
 | `song_abc_l3` | Q R S, T U V  *(melody: G5 G5 F5 E5 E5 D5)* |
 | `song_abc_l4` | W X, Y and Z  *(melody: G5 G5 F5 E5 D5)* |
 | `song_abc_l5` | Now I know my A B Cs  *(melody: C5 C5 G5 G5 A5 A5 G5)* |
-| `song_abc_l6` | Sing along with Cam!  *(melody: F5 F5 E5 E5 D5 D5 C5)* |
+| `song_abc_l6` | Sing along with Kam!  *(melody: F5 F5 E5 E5 D5 D5 C5)* |
 | `song_count_intro` | The Count to 10 Royal March! I sing first, then it's your turn! |
 | `song_count_l1` | One, two, three, four, five!  *(melody: C5 D5 E5 F5 G5)* |
 | `song_count_l2` | March, march, royal march!  *(melody: G5 G5 E5 C5 G4)* |
 | `song_count_l3` | Six, seven, eight, nine, ten!  *(melody: A4 B4 C5 D5 E5)* |
-| `song_count_l4` | Count with Cam again!  *(melody: G5 E5 D5 E5 C5)* |
+| `song_count_l4` | Count with Kam again!  *(melody: G5 E5 D5 E5 C5)* |
 | `song_rainbow_intro` | The Colors of the Rainbow! I sing first, then it's your turn! |
 | `song_rainbow_l1` | Red, orange, yellow too!  *(melody: C5 E5 G5 E5 C5)* |
 | `song_rainbow_l2` | Green and blue and purple, ooh!  *(melody: D5 F5 A5 G5 E5 C5)* |
@@ -339,7 +339,7 @@ All song lyrics are original to this app (the ABC melody is the traditional publ
 
 | Line ID | Spoken line |
 |---|---|
-| `studio_menu` | It's the Creation Castle! Tap the picture frame to play with your stickers, or the dress to dress up Princess Cam! |
+| `studio_menu` | It's the Creation Castle! Tap the picture frame to play with your stickers, or the dress to dress up Diva Kam! |
 | `studio_stickers` | Tap a sticker at the bottom to put it in your picture! Drag it anywhere. Tap it to make it wiggle! |
 | `studio_dress` | Dress up time! Tap a color to change the dress. Tap a crown to change the crown. Tap the sparkles to twirl! |
 | `(dress-up)` | The *[color]* dress! So beautiful! / A sparkly tiara! / A royal crown! / A flower crown! / A twinkle star crown! / Twirl, twirl, twirl! You look like a real princess! |
@@ -351,7 +351,7 @@ All song lyrics are original to this app (the ABC melody is the traditional publ
 |---|---|
 | `hub_color` | The Coloring Castle! Let's color a picture! |
 | `color_gallery` | Welcome to the Coloring Castle! Pick a picture, and let's color it together! |
-| `color_page01` | Let's color Princess Cam! Tap a crayon, then tap the picture to fill it with color! |
+| `color_page01` | Let's color Diva Kam! Tap a crayon, then tap the picture to fill it with color! |
 | `color_page02` | Let's color the castle! Tap a crayon, then tap the picture to fill it with color! |
 | `color_page03` | Let's color the little songbird! Tap a crayon, then tap the picture to fill it with color! |
 | `color_page04` | Let's color the royal crown! Tap a crayon, then tap the picture to fill it with color! |

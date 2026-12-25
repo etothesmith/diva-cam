@@ -1,4 +1,4 @@
-/* MODULE — MOVE & GROOVE: little workouts. Cam shows a move, says what to do, and counts it out
+/* MODULE — MOVE & GROOVE: little workouts. Kam shows a move, says what to do, and counts it out
    to a song (assets/workout/<file>.mp3, made with Gemini). Freeze Dance stops the music at surprise moments.
    Content: data/workout.json. If a song file is missing, a soft built-in beat plays instead. */
 (function () {

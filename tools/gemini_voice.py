@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Princess Cam narrator voice pack with Gemini text-to-speech.
+"""Generate the Diva Kam narrator voice pack with Gemini text-to-speech.
 
 Reads assets/audio/voice/lines.json (built by tools/build_voice_lines.js), calls the Gemini API
 for every line that doesn't have a clip yet, converts each to a small MP3 with ffmpeg, and
@@ -17,9 +17,9 @@ DEFAULT_STYLE = ("Read this aloud as a bright, bubbly, sweet storybook princess 
                  "warm, playful and smiling, gentle and clear, a little slow, with lots of happy expression")
 MODELS = ['gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-preview-tts', 'gemini-2.5-pro-preview-tts']
 SAMPLE_VOICES = ['Leda', 'Zephyr', 'Puck', 'Aoede', 'Autonoe', 'Laomedeia']
-SAMPLE_TEXTS = ["Hi! I'm Princess Cam! Welcome to my magic castle! Tap a sparkly picture to play with me!",
+SAMPLE_TEXTS = ["Hi! I'm Diva Kam! Welcome to my magic castle! Tap a sparkly picture to play with me!",
                 "B says buh! B is for butterfly and bear!",
-                "Hooray! You did it, Princess Cam!"]
+                "Hooray! You did it, Diva Kam!"]
 
 
 class Empty(Exception):
@@ -101,7 +101,7 @@ def main():
     ap.add_argument('--model', default='auto')
     ap.add_argument('--group', default='all', help='only lines in this group, e.g. Stories')
     ap.add_argument('--not-in', dest='not_in', default='', help='skip lines another app also speaks: path to its lines.json (those clips get copied instead)')
-    ap.add_argument('--containing', default='', help='only lines with this word, e.g. Cam (the rest are shared with Princess Genesis)')
+    ap.add_argument('--containing', default='', help='only lines with this word, e.g. Kam (the rest are shared with Princess Genesis)')
     ap.add_argument('--workers', type=int, default=1, help='requests at once (use 8-12 with GOOGLE_TTS_KEY)')
     ap.add_argument('--limit', type=int, default=0, help='stop after this many new clips (0 = no limit)')
     ap.add_argument('--max-minutes', type=float, default=0, help='stop cleanly (and save) after this many minutes')

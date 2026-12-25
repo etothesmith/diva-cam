@@ -176,7 +176,7 @@
     const legR = P === 'dancing' ? 'M110 232 L124 246' : 'M110 232 L110 252';
     const shoeL = P === 'dancing' ? [80, 256] : [87, 256]; const shoeR = P === 'dancing' ? [128, 248] : [113, 256];
 
-    return `<svg class="cam-svg pose-${P}" viewBox="-10 -10 220 280" xmlns="http://www.w3.org/2000/svg" aria-label="Diva Cam">
+    return `<svg class="cam-svg pose-${P}" viewBox="-10 -10 220 280" xmlns="http://www.w3.org/2000/svg" aria-label="Diva Kam">
       <g class="g-body" transform="translate(0 ${jump}) rotate(${tilt} 100 200)">
         ${capeSvg}
         ${back}
@@ -230,7 +230,7 @@
     if (src && !opts.forceSvg) {
       const hex = DRESS_HEX[outfit.dress];
       const layer = DRESS_LAYER.replace('POSE', pose).replace('.png', '.' + (((PG.POSE_META || {})[pose] || {}).ext || 'png'));
-      inner = `<div class="g-img">${PG.wearBehind ? PG.wearBehind(pose, outfit) : ''}<img src="${src}" alt="Diva Cam" draggable="false">` +
+      inner = `<div class="g-img">${PG.wearBehind ? PG.wearBehind(pose, outfit) : ''}<img src="${src}" alt="Diva Kam" draggable="false">` +
         (hex && PG.POSE_META && PG.POSE_META[pose] ? `<div class="g-dress" style="background:${hex};-webkit-mask-image:url(${layer});mask-image:url(${layer})"></div>` : '') +
         (outfit.pattern && outfit.pattern !== 'none' && PG.POSE_META && PG.POSE_META[pose] ? `<div class="g-dress g-pattern pat-${outfit.pattern}" style="-webkit-mask-image:url(${layer});mask-image:url(${layer})"></div>` : '') +
         (hex && PG.POSE_META && PG.POSE_META[pose] ? `<img class="g-shade" src="${layer}" alt="" draggable="false">` : '') +
@@ -248,7 +248,7 @@
     wrap.replaceWith(fresh.firstElementChild);
   };
 
-  /* Live model: Cam waves, struts in place, poses and jumps on a loop (stacked frames, so nothing flickers).
+  /* Live model: Kam waves, struts in place, poses and jumps on a loop (stacked frames, so nothing flickers).
      Stops by itself when the element leaves the page. */
   const STRUT = [['idle_wave', 3600], ['walk1', 230], ['walk2', 200], ['walk3', 230], ['walk2', 200], ['walk1', 230], ['walk2', 200], ['walk3', 230], ['walk2', 200],
     ['hip', 2200], ['point', 1900], ['idle_wave', 3200], ['jump', 420], ['idle_wave', 1400], ['twirl', 700], ['shades', 2600]];

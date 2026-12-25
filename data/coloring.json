@@ -1,7 +1,7 @@
 {
  "_about": "Coloring Studio pages. Pages 01-10 have built-in drawings (js/modules/coloring.js); file: true pages appear once their Gemini line art is in assets/coloring/.",
  "pages": [
-  {"id": "page01", "name": "Diva Cam", "icon": "💃"},
+  {"id": "page01", "name": "Diva Kam", "icon": "💃"},
   {"id": "page02", "name": "the Glam House", "icon": "🏬"},
   {"id": "page03", "name": "the little songbird", "icon": "🐦"},
   {"id": "page04", "name": "star sunglasses", "icon": "🕶️"},

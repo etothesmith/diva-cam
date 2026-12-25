@@ -29,14 +29,14 @@ for (const f of ['js/app.js', 'js/ui.js', ...fs.readdirSync(path.join(ROOT, 'js/
 
 // 2) home + rewards
 PG.voiceData.app.WORLDS.forEach(w => add('Home & rewards', w.say));
-add('Home & rewards', "Hi! I'm Diva Cam! Welcome to my Glam House! Tap a sparkly picture to play with me!");
+add('Home & rewards', "Hi! I'm Diva Kam! Welcome to my Glam House! Tap a sparkly picture to play with me!");
 PG.voiceData.glam.lines().forEach(t => add('Studio & coloring', t));
 PG.voiceData.guide.lines().forEach(t => add('Home & rewards', t));
 PG.voiceData.games2.lines().forEach(t => add('Counting & sorting', t));
 PG.voiceData.workout.lines().forEach(t => add('Home & rewards', t));
 PG.voiceData.chill.ACTS.forEach(a => add('Home & rewards', a.say)); PG.voiceData.chill.extra.forEach(t => add('Home & rewards', t));
 PG.voiceData.app.TOUR.forEach(t => { add('Home & rewards', t.say); if (t.noPet) add('Home & rewards', t.noPet.say); });
-add('Home & rewards', 'Hooray! You did it, Diva Cam!');
+add('Home & rewards', 'Hooray! You did it, Diva Kam!');
 add('Home & rewards', 'You are a superstar!');
 ['Flutter, flutter! Hello, butterfly!', 'Tweet tweet! I love to sing with you!', 'Hop, hop, hop! Hee hee!'].forEach(t => add('Home & rewards', t));
 for (let n = 1; n <= PG.STICKERS.length; n++) add('Home & rewards', `You have ${n} stickers! Let's play with them!`);
@@ -58,7 +58,7 @@ add('Stories', (PG.DB.heroes.shelf || {}).intro || '');
     else add('Stories', p.text);
     (p.taps || []).forEach(t => add('Stories', t.line));
     if (p.feelings) {
-      const F = Array.isArray(p.feelings) ? p.feelings : [{ v: 'happy', say: 'Happy! Cam felt so happy!' }, { v: 'kind', say: 'Kind! Cam has a kind heart!' }, { v: 'proud', say: 'Proud! Cam felt proud of herself!' }];
+      const F = Array.isArray(p.feelings) ? p.feelings : [{ v: 'happy', say: 'Happy! Kam felt so happy!' }, { v: 'kind', say: 'Kind! Kam has a kind heart!' }, { v: 'proud', say: 'Proud! Kam felt proud of herself!' }];
       add('Stories', 'Was she ' + F.map(f => f.v).join('? ') + '? Tap a feeling!');
       F.forEach(f => add('Stories', f.say + ' Every feeling is a good one to share. The end!'));
     }
