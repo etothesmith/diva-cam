@@ -26,6 +26,10 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/etothesmith/princess-genesis "$RUNNER_TEMP/shared"
           python3 tools/sync_shared_voice.py "$RUNNER_TEMP/shared"
+          # lines only Cam says, made for Cam in the princess-genesis project ("cam-voice" branch)
+          if git clone -q --depth 1 --branch cam-voice https://github.com/etothesmith/princess-genesis "$RUNNER_TEMP/camonly"; then
+            python3 tools/sync_shared_voice.py "$RUNNER_TEMP/camonly"
+          fi
       - name: Install ffmpeg (prebuilt, fast)
         if: env.GEMINI_API_KEY != ''
         uses: FedericoCarboni/setup-ffmpeg@v3
