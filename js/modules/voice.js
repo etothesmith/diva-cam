@@ -100,7 +100,7 @@
       };
       recorder.start(); btn.textContent = '⏹'; btn.closest('.vs-row').classList.add('recording');
     } catch (e) {
-      alertBox(root, 'The microphone is not available here. Open the app from its home-screen icon or etothesmith.github.io/diva-cam and allow the microphone.');
+      alertBox(root, 'The microphone is not available here. Open the app from its home-screen icon or etothesmith.github.io/diva-kam and allow the microphone.');
     }
   }
   function stopRec(discard) { if (recorder && recorder.state !== 'inactive') { recorder._discard = !!discard; recorder.stop(); } }

@@ -1,6 +1,6 @@
 # Diva Kam: Sing & Shine!
 
-Play: https://etothesmith.github.io/diva-cam/
+Play: https://etothesmith.github.io/diva-kam/
 
 Sister app of Princess Genesis. Saves, stickers and offline files are kept separate, so both can live on one device.
 
